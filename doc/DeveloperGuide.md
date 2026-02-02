@@ -15,6 +15,19 @@ For feature selection, use_* keys (e.g., use_KNN, use_XGB) take precedence over 
 2. **Run a sample extraction**:
    - `python scripts/run_sample_extraction.py user_1314`
    - Output: `data/extracted/...` (used by tests).
+   - For bulk extraction from a prefi report (downloads PDFs and runs canonical extractor):
+     - `python scripts/fetch_and_extract_pdfs.py --report data/prefi_report-20260201-slack20251218-1409.json --limit 100`
+
+   Quick PDF workflow (after bulk extraction completes):
+   - Regenerate feature reports (long / freq / wide):
+     - `python src/features/pdf_factors.py --extracted-dir data/extracted --out-dir data/reports`
+   - Build a canonical factor map (top-N=100):
+     - `python scripts/build_canonical_factor_map.py --top-n 100`
+   - Generate and apply column headers (conservative):
+     - `python scripts/generate_column_headers_from_pdf.py`
+     - `python scripts/apply_generated_column_headers.py`
+   - Run a quick deterministic minimal HPO baseline:
+     - `python scripts/minimal_hpo.py --input data/train_latest.csv --label final_contract_tier_label`
 
 3. **Run tests**:
    - Focused regression: `pytest -q tests/test_poc_fixes.py::test_user_1314_drop_bad_auth_preserved`

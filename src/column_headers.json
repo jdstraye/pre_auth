@@ -604,5 +604,2915 @@
     "X": "False",
     "Y": "False",
     "use_median_with": "AutomaticFinancing_Score"
+  },
+  {
+    "name": "total_factors_count",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "red_credit_factors_count",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "green_credit_factors_count",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "black_credit_factors_count",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1+_Closed_Rev_Accnts_amount",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1+_Closed_Rev_Accnts_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1+_Closed_Rev_Accnts_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1+_Closed_Rev_Accnts_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1+_Closed_Rev_Accnts_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_10k+_lines_amount",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_10k+_lines_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_10k+_lines_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_10k+_lines_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_10k+_lines_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_12k+_lines_amount",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_12k+_lines_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_12k+_lines_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_12k+_lines_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_12k+_lines_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_15k+_lines_amount",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_15k+_lines_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_15k+_lines_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_15k+_lines_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_15k+_lines_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Charged_Off_Acct_2-4_amount",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Charged_Off_Acct_2-4_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Charged_Off_Acct_2-4_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Charged_Off_Acct_2-4_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Charged_Off_Acct_2-4_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Charged_Off_Acct_amount",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Charged_Off_Acct_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Charged_Off_Acct_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Charged_Off_Acct_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Charged_Off_Acct_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Charged_Off_Accts_amount",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Charged_Off_Accts_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Charged_Off_Accts_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Charged_Off_Accts_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Charged_Off_Accts_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Chrgd_Off_Rev_Acct_amount",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Chrgd_Off_Rev_Acct_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Chrgd_Off_Rev_Acct_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Chrgd_Off_Rev_Acct_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Chrgd_Off_Rev_Acct_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Inq_Last_4-5_mo_amount",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Inq_Last_4-5_mo_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Inq_Last_4-5_mo_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Inq_Last_4-5_mo_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Inq_Last_4-5_mo_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Inq_Last_4_Mo_amount",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Inq_Last_4_Mo_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Inq_Last_4_Mo_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Inq_Last_4_Mo_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Inq_Last_4_Mo_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Inq_last_2-4_Mo_amount",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Inq_last_2-4_Mo_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Inq_last_2-4_Mo_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Inq_last_2-4_Mo_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Inq_last_2-4_Mo_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Inqs_Fall_Off_In_30_Days_amount",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Inqs_Fall_Off_In_30_Days_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Inqs_Fall_Off_In_30_Days_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Inqs_Fall_Off_In_30_Days_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Inqs_Fall_Off_In_30_Days_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Over_Limit_Accnt_amount",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Over_Limit_Accnt_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Over_Limit_Accnt_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Over_Limit_Accnt_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Over_Limit_Accnt_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Paid_Collection_amount",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Paid_Collection_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Paid_Collection_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Paid_Collection_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Paid_Collection_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_RE_Late_in_0-3_mo_amount",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_RE_Late_in_0-3_mo_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_RE_Late_in_0-3_mo_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_RE_Late_in_0-3_mo_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_RE_Late_in_0-3_mo_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_RE_Late_in_12-24_mo_amount",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_RE_Late_in_12-24_mo_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_RE_Late_in_12-24_mo_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_RE_Late_in_12-24_mo_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_RE_Late_in_12-24_mo_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_RE_Late_in_2-4_yrs_amount",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_RE_Late_in_2-4_yrs_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_RE_Late_in_2-4_yrs_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_RE_Late_in_2-4_yrs_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_RE_Late_in_2-4_yrs_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_RE_Late_in_4-6_mo_amount",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_RE_Late_in_4-6_mo_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_RE_Late_in_4-6_mo_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_RE_Late_in_4-6_mo_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_RE_Late_in_4-6_mo_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_RE_Late_in_6-12_mo_amount",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_RE_Late_in_6-12_mo_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_RE_Late_in_6-12_mo_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_RE_Late_in_6-12_mo_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_RE_Late_in_6-12_mo_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Rev_Late_in_0-3_mo_amount",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Rev_Late_in_0-3_mo_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Rev_Late_in_0-3_mo_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Rev_Late_in_0-3_mo_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Rev_Late_in_0-3_mo_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Rev_Late_in_12-24_mo_amount",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Rev_Late_in_12-24_mo_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Rev_Late_in_12-24_mo_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Rev_Late_in_12-24_mo_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Rev_Late_in_12-24_mo_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Rev_Late_in_2-4_yrs_amount",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Rev_Late_in_2-4_yrs_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Rev_Late_in_2-4_yrs_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Rev_Late_in_2-4_yrs_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Rev_Late_in_2-4_yrs_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Rev_Late_in_4-6_mo_amount",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Rev_Late_in_4-6_mo_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Rev_Late_in_4-6_mo_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Rev_Late_in_4-6_mo_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Rev_Late_in_4-6_mo_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Rev_Late_in_6-12_mo_amount",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Rev_Late_in_6-12_mo_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Rev_Late_in_6-12_mo_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Rev_Late_in_6-12_mo_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Rev_Late_in_6-12_mo_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Too_Many_Retail_Accounts_amount",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Too_Many_Retail_Accounts_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Too_Many_Retail_Accounts_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Too_Many_Retail_Accounts_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Too_Many_Retail_Accounts_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Total_Inq_0-2_Mo_amount",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Total_Inq_0-2_Mo_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Total_Inq_0-2_Mo_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Total_Inq_0-2_Mo_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Total_Inq_0-2_Mo_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Total_Inq_2-4_Mo_amount",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Total_Inq_2-4_Mo_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Total_Inq_2-4_Mo_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Total_Inq_2-4_Mo_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Total_Inq_2-4_Mo_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Total_Inqs_4-5_mo_amount",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Total_Inqs_4-5_mo_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Total_Inqs_4-5_mo_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Total_Inqs_4-5_mo_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Total_Inqs_4-5_mo_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Total_Inqs_5-6_mo_amount",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Total_Inqs_5-6_mo_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Total_Inqs_5-6_mo_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Total_Inqs_5-6_mo_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Total_Inqs_5-6_mo_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Unpaid_Collection_amount",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Unpaid_Collection_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Unpaid_Collection_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Unpaid_Collection_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_1_Unpaid_Collection_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_2+_Closed_Rev_Accnts_amount",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_2+_Closed_Rev_Accnts_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_2+_Closed_Rev_Accnts_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_2+_Closed_Rev_Accnts_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_2+_Closed_Rev_Accnts_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_20k+_lines_amount",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_20k+_lines_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_20k+_lines_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_20k+_lines_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_20k+_lines_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_2_Charged_Off_Accts_amount",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_2_Charged_Off_Accts_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_2_Charged_Off_Accts_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_2_Charged_Off_Accts_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_2_Charged_Off_Accts_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_2_Chrgd_Off_Rev_Accts_amount",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_2_Chrgd_Off_Rev_Accts_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_2_Chrgd_Off_Rev_Accts_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_2_Chrgd_Off_Rev_Accts_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_2_Chrgd_Off_Rev_Accts_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_2_Inq_Last_4_Mo_amount",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_2_Inq_Last_4_Mo_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_2_Inq_Last_4_Mo_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_2_Inq_Last_4_Mo_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_2_Inq_Last_4_Mo_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_2_Inqs_last_2-4_Mo_amount",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_2_Inqs_last_2-4_Mo_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_2_Inqs_last_2-4_Mo_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_2_Inqs_last_2-4_Mo_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_2_Inqs_last_2-4_Mo_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_2_Inqs_last_2_Months_amount",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_2_Inqs_last_2_Months_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_2_Inqs_last_2_Months_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_2_Inqs_last_2_Months_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_2_Inqs_last_2_Months_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_2_Over_Limit_Accnt_amount",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_2_Over_Limit_Accnt_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_2_Over_Limit_Accnt_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_2_Over_Limit_Accnt_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_2_Over_Limit_Accnt_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_2_RE_Lates_in_2-4_yrs_amount",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_2_RE_Lates_in_2-4_yrs_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_2_RE_Lates_in_2-4_yrs_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_2_RE_Lates_in_2-4_yrs_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_2_RE_Lates_in_2-4_yrs_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_2_RE_Lates_in_6-12_mo_amount",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_2_RE_Lates_in_6-12_mo_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_2_RE_Lates_in_6-12_mo_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_2_RE_Lates_in_6-12_mo_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_2_RE_Lates_in_6-12_mo_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_2_Rev_Lates_in_2-4_yrs_amount",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_2_Rev_Lates_in_2-4_yrs_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_2_Rev_Lates_in_2-4_yrs_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_2_Rev_Lates_in_2-4_yrs_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_2_Rev_Lates_in_2-4_yrs_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_2_Total_Inq_0-2_Mo_amount",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_2_Total_Inq_0-2_Mo_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_2_Total_Inq_0-2_Mo_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_2_Total_Inq_0-2_Mo_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_2_Total_Inq_0-2_Mo_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_2_Total_Inq_2-4_Mo_amount",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_2_Total_Inq_2-4_Mo_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_2_Total_Inq_2-4_Mo_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_2_Total_Inq_2-4_Mo_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_2_Total_Inq_2-4_Mo_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_2_Unpaid_Collection(s)_amount",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_2_Unpaid_Collection(s)_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_2_Unpaid_Collection(s)_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_2_Unpaid_Collection(s)_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_2_Unpaid_Collection(s)_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_3+_Closed_Rev_Accnts_amount",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_3+_Closed_Rev_Accnts_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_3+_Closed_Rev_Accnts_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_3+_Closed_Rev_Accnts_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_3+_Closed_Rev_Accnts_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_3_Charged_Off_Accts_amount",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_3_Charged_Off_Accts_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_3_Charged_Off_Accts_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_3_Charged_Off_Accts_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_3_Charged_Off_Accts_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_3_Chrgd_Off_Rev_Accts_amount",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_3_Chrgd_Off_Rev_Accts_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_3_Chrgd_Off_Rev_Accts_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_3_Chrgd_Off_Rev_Accts_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_3_Chrgd_Off_Rev_Accts_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_3_Inq_Last_4_Mo_amount",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_3_Inq_Last_4_Mo_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_3_Inq_Last_4_Mo_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_3_Inq_Last_4_Mo_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_3_Inq_Last_4_Mo_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_3_Over_Limit_Accnt_amount",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_3_Over_Limit_Accnt_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_3_Over_Limit_Accnt_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_3_Over_Limit_Accnt_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_3_Over_Limit_Accnt_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_3_RE_Lates_in_4-6_mo_amount",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_3_RE_Lates_in_4-6_mo_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_3_RE_Lates_in_4-6_mo_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_3_RE_Lates_in_4-6_mo_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_3_RE_Lates_in_4-6_mo_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_3_RE_Lates_in_6-12_mo_amount",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_3_RE_Lates_in_6-12_mo_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_3_RE_Lates_in_6-12_mo_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_3_RE_Lates_in_6-12_mo_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_3_RE_Lates_in_6-12_mo_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_3_Rev_Lates_in_12-24_mo_amount",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_3_Rev_Lates_in_12-24_mo_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_3_Rev_Lates_in_12-24_mo_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_3_Rev_Lates_in_12-24_mo_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_3_Rev_Lates_in_12-24_mo_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_3_Rev_Lates_in_2-4_yrs_amount",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_3_Rev_Lates_in_2-4_yrs_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_3_Rev_Lates_in_2-4_yrs_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_3_Rev_Lates_in_2-4_yrs_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_3_Rev_Lates_in_2-4_yrs_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_3_Unpaid_Collection(s)_amount",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_3_Unpaid_Collection(s)_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_3_Unpaid_Collection(s)_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_3_Unpaid_Collection(s)_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_3_Unpaid_Collection(s)_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_4_Over_Limit_Accnt_amount",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_4_Over_Limit_Accnt_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_4_Over_Limit_Accnt_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_4_Over_Limit_Accnt_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_4_Over_Limit_Accnt_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_4_Rev_Lates_in_2-4_yrs_amount",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_4_Rev_Lates_in_2-4_yrs_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_4_Rev_Lates_in_2-4_yrs_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_4_Rev_Lates_in_2-4_yrs_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_4_Rev_Lates_in_2-4_yrs_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_6+_Closed_RE_Accounts_amount",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_6+_Closed_RE_Accounts_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_6+_Closed_RE_Accounts_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_6+_Closed_RE_Accounts_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_6+_Closed_RE_Accounts_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_7+_Closed_RE_Accounts_amount",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_7+_Closed_RE_Accounts_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_7+_Closed_RE_Accounts_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_7+_Closed_RE_Accounts_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_7+_Closed_RE_Accounts_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_7k+_line_for_10+yrs_amount",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_7k+_line_for_10+yrs_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_7k+_line_for_10+yrs_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_7k+_line_for_10+yrs_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_7k+_line_for_10+yrs_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_7k+_line_for_12+yrs_amount",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_7k+_line_for_12+yrs_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_7k+_line_for_12+yrs_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_7k+_line_for_12+yrs_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_7k+_line_for_12+yrs_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_7k+_line_for_4+yrs_amount",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_7k+_line_for_4+yrs_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_7k+_line_for_4+yrs_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_7k+_line_for_4+yrs_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_7k+_line_for_4+yrs_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_7k+_line_for_8+yrs_amount",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_7k+_line_for_8+yrs_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_7k+_line_for_8+yrs_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_7k+_line_for_8+yrs_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_7k+_line_for_8+yrs_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_7k+_lines_amount",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_7k+_lines_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_7k+_lines_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_7k+_lines_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_7k+_lines_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_8+_Closed_RE_Accounts_amount",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_8+_Closed_RE_Accounts_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_8+_Closed_RE_Accounts_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_8+_Closed_RE_Accounts_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_8+_Closed_RE_Accounts_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_8+_Rev_Accnts_with_Balances_amount",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_8+_Rev_Accnts_with_Balances_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_8+_Rev_Accnts_with_Balances_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_8+_Rev_Accnts_with_Balances_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_8+_Rev_Accnts_with_Balances_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Accounts_Too_New_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Accounts_Too_New_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Accounts_Too_New_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Accounts_Too_New_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Avg_Age_Open_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Avg_Age_Open_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Avg_Age_Open_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Avg_Age_Open_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_BK_w__Neg_Credit_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_BK_w__Neg_Credit_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_BK_w__Neg_Credit_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_BK_w__Neg_Credit_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Closed_Accnts_Over_10k_amount",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Closed_Accnts_Over_10k_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Closed_Accnts_Over_10k_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Closed_Accnts_Over_10k_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Closed_Accnts_Over_10k_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Closed_Accnts_Over_5k_amount",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Closed_Accnts_Over_5k_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Closed_Accnts_Over_5k_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Closed_Accnts_Over_5k_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Closed_Accnts_Over_5k_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Closed_Accnts_Over_7.5k_amount",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Closed_Accnts_Over_7.5k_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Closed_Accnts_Over_7.5k_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Closed_Accnts_Over_7.5k_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Closed_Accnts_Over_7.5k_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Existing_Open_Mortgage_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Existing_Open_Mortgage_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Existing_Open_Mortgage_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Existing_Open_Mortgage_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Fraud_Alert_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Fraud_Alert_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Fraud_Alert_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Fraud_Alert_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Good_Closed_Rev_Depth_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Good_Closed_Rev_Depth_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Good_Closed_Rev_Depth_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Good_Closed_Rev_Depth_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Great_Closed_Rev_Depth_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Great_Closed_Rev_Depth_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Great_Closed_Rev_Depth_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Great_Closed_Rev_Depth_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Less_than_5_yrs_amount",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Less_than_5_yrs_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Less_than_5_yrs_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Less_than_5_yrs_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Less_than_5_yrs_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Light_Closed_Rev_Depth_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Light_Closed_Rev_Depth_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Light_Closed_Rev_Depth_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Light_Closed_Rev_Depth_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Light_Open_Rev_Depth_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Light_Open_Rev_Depth_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Light_Open_Rev_Depth_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Light_Open_Rev_Depth_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Military_Affiliated_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Military_Affiliated_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Military_Affiliated_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Military_Affiliated_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_No_3k+_Lines_amount",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_No_3k+_Lines_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_No_3k+_Lines_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_No_3k+_Lines_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_No_3k+_Lines_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_No_5k+_Lines_amount",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_No_5k+_Lines_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_No_5k+_Lines_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_No_5k+_Lines_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_No_5k+_Lines_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_No_7.5k+_Lines_amount",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_No_7.5k+_Lines_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_No_7.5k+_Lines_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_No_7.5k+_Lines_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_No_7.5k+_Lines_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_No_Closed_Rev_Depth_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_No_Closed_Rev_Depth_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_No_Closed_Rev_Depth_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_No_Closed_Rev_Depth_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_No_Open_1k+_Lines_amount",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_No_Open_1k+_Lines_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_No_Open_1k+_Lines_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_No_Open_1k+_Lines_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_No_Open_1k+_Lines_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_No_Open_Mortgage_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_No_Open_Mortgage_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_No_Open_Mortgage_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_No_Open_Mortgage_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_No_Open_Rev_Credit_Lines_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_No_Open_Rev_Credit_Lines_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_No_Open_Rev_Credit_Lines_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_No_Open_Rev_Credit_Lines_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_No_Rev_Acct_Open_10K_2yr_amount",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_No_Rev_Acct_Open_10K_2yr_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_No_Rev_Acct_Open_10K_2yr_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_No_Rev_Acct_Open_10K_2yr_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_No_Rev_Acct_Open_10K_2yr_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_No_Revolving_Accounts_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_No_Revolving_Accounts_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_No_Revolving_Accounts_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_No_Revolving_Accounts_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Ok_Closed_Rev_Depth_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Ok_Closed_Rev_Depth_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Ok_Closed_Rev_Depth_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Ok_Closed_Rev_Depth_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Ok_Open_Rev_Depth_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Ok_Open_Rev_Depth_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Ok_Open_Rev_Depth_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Ok_Open_Rev_Depth_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Paid_Off_100k+_RE_RE_amount",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Paid_Off_100k+_RE_RE_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Paid_Off_100k+_RE_RE_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Paid_Off_100k+_RE_RE_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Paid_Off_100k+_RE_RE_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Paid_Off_150k+_RE_RE_amount",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Paid_Off_150k+_RE_RE_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Paid_Off_150k+_RE_RE_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Paid_Off_150k+_RE_RE_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Paid_Off_150k+_RE_RE_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Paid_Off_200k+_RE_RE_amount",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Paid_Off_200k+_RE_RE_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Paid_Off_200k+_RE_RE_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Paid_Off_200k+_RE_RE_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Paid_Off_200k+_RE_RE_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Past_Due_Not_Late_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Past_Due_Not_Late_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Past_Due_Not_Late_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Past_Due_Not_Late_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Seasoned_Closed_Accounts_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Seasoned_Closed_Accounts_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Seasoned_Closed_Accounts_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Seasoned_Closed_Accounts_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Too_Few_Open_Rev_Accounts_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Too_Few_Open_Rev_Accounts_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Too_Few_Open_Rev_Accounts_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Too_Few_Open_Rev_Accounts_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Total_Rev_Usage_>_40%_amount",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Total_Rev_Usage_>_40%_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Total_Rev_Usage_>_40%_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Total_Rev_Usage_>_40%_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Total_Rev_Usage_>_40%_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Total_Rev_Usage_>_55%_amount",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Total_Rev_Usage_>_55%_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Total_Rev_Usage_>_55%_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Total_Rev_Usage_>_55%_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Total_Rev_Usage_>_55%_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Total_Rev_Usage_>_75%_amount",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Total_Rev_Usage_>_75%_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Total_Rev_Usage_>_75%_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Total_Rev_Usage_>_75%_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Total_Rev_Usage_>_75%_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Total_Rev_Usage_>_90%_amount",
+    "categorical": "False",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Total_Rev_Usage_>_90%_is_black",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Total_Rev_Usage_>_90%_is_green",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Total_Rev_Usage_>_90%_is_red",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
+  },
+  {
+    "name": "factor_Total_Rev_Usage_>_90%_present",
+    "categorical": "True",
+    "X": "True",
+    "Y": "False"
   }
 ]
