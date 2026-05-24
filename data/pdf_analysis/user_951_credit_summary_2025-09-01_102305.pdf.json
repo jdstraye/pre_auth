@@ -1,0 +1,86 @@
+{
+  "credit_score": 629,
+  "credit_score_color": "red",
+  "monthly_payments_color": null,
+  "monthly_payments": 471,
+  "credit_freeze": 0,
+  "fraud_alert": 0,
+  "deceased": 0,
+  "age": 25,
+  "address": [
+    "107 Lone Oak Dr, Eminence, KY 40019"
+  ],
+  "credit_card_open_totals": {
+    "balance": 12296,
+    "limit": 13000,
+    "Payment": 471
+  },
+  "revolving_open_count": 5,
+  "revolving_open_total": 12296,
+  "real_estate_open_count": 0,
+  "real_estate_open_total": 0,
+  "line_of_credit_accounts_open_count": 0,
+  "line_of_credit_accounts_open_total": 0,
+  "installment_open_count": 0,
+  "installment_open_total": 0,
+  "miscellaneous_accounts_open_count": 0,
+  "miscellaneous_accounts_open_total": 0,
+  "public_records": 0,
+  "collections_open": 0,
+  "collections_closed": 0,
+  "inquiries_lt6mo": 0,
+  "late_pays_lt2yr": 0,
+  "late_pays_gt2yr": 2,
+  "credit_factors": [
+    {
+      "factor": "Total Rev Usage > 90%",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Pay $7096 so Accts < 40%",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "No Closed Rev Depth",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "Avg Age Open",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "No 7.5k+ Lines",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "2 Rev Lates in 4+ yrs",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "Ok Open Rev Depth",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "No Open Mortgage",
+      "hex": "#212529",
+      "color": "black"
+    },
+    {
+      "factor": "No Rev Acct Open 10K 2yr",
+      "hex": "#212529",
+      "color": "black"
+    }
+  ],
+  "red_credit_factors_count": 5,
+  "green_credit_factors_count": 2,
+  "black_credit_factors_count": 2,
+  "source": "data/pdf_analysis/user_951_credit_summary_2025-09-01_102305.pdf",
+  "filename": "user_951_credit_summary_2025-09-01_102305.pdf"
+}

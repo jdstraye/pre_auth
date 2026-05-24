@@ -1,0 +1,112 @@
+{
+  "credit_score": 747,
+  "credit_score_color": "neutral",
+  "monthly_payments_color": null,
+  "monthly_payments": 193,
+  "credit_freeze": 0,
+  "fraud_alert": 0,
+  "deceased": 0,
+  "age": 50,
+  "address": [
+    "5718 Westheimer Rd Ste 1000, Houston, TX 77057",
+    "14026 Merry Meadow Dr, Houston, TX 77049"
+  ],
+  "credit_card_open_totals": {
+    "balance": 12278,
+    "limit": 26737,
+    "Payment": 193
+  },
+  "revolving_open_count": 0,
+  "revolving_open_total": 0,
+  "real_estate_open_count": 0,
+  "real_estate_open_total": 0,
+  "line_of_credit_accounts_open_count": 0,
+  "line_of_credit_accounts_open_total": 0,
+  "installment_open_count": 0,
+  "installment_open_total": 0,
+  "miscellaneous_accounts_open_count": 0,
+  "miscellaneous_accounts_open_total": 0,
+  "public_records": 0,
+  "collections_open": 2,
+  "collections_closed": 0,
+  "inquiries_lt6mo": 0,
+  "late_pays_lt2yr": 0,
+  "late_pays_gt2yr": 0,
+  "credit_factors": [
+    {
+      "factor": "1 Unpaid Collection",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "$6367 Unpaid Collection(s)",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "1 Over Limit Accnt",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Total Rev Usage > 40%",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Past Due Not Late",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Pay $3967 so Accts < 40%",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "1 Chrgd Off Rev Acct",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "$11253 Unpaid Collections",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "No Closed Rev Depth",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "No 7.5k+ Lines",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "1 Paid Collection",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "Ok Open Rev Depth",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "7+ Closed RE Accounts",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "No Rev Acct Open 10K 2yr",
+      "hex": "#212529",
+      "color": "black"
+    }
+  ],
+  "red_credit_factors_count": 6,
+  "green_credit_factors_count": 7,
+  "black_credit_factors_count": 1,
+  "source": "data/pdf_analysis/user_2176_credit_summary_2025-10-06_183409.pdf",
+  "filename": "user_2176_credit_summary_2025-10-06_183409.pdf"
+}

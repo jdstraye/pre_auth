@@ -1,0 +1,82 @@
+{
+  "credit_score": 804,
+  "credit_score_color": "green",
+  "monthly_payments_color": null,
+  "monthly_payments": 45,
+  "credit_freeze": 0,
+  "fraud_alert": 0,
+  "deceased": 0,
+  "age": 39,
+  "address": [
+    "2280 S Monaco Pkwy, Denver, CO 80222",
+    "1001 E 62nd Ave Unit 1020, Denver, CO 80216"
+  ],
+  "credit_card_open_totals": {
+    "balance": 2012,
+    "limit": 31200,
+    "Payment": 45
+  },
+  "revolving_open_count": 3,
+  "revolving_open_total": 2012,
+  "real_estate_open_count": 0,
+  "real_estate_open_total": 0,
+  "line_of_credit_accounts_open_count": 0,
+  "line_of_credit_accounts_open_total": 0,
+  "installment_open_count": 5,
+  "installment_open_total": 40545,
+  "miscellaneous_accounts_open_count": 0,
+  "miscellaneous_accounts_open_total": 0,
+  "public_records": 0,
+  "collections_open": 0,
+  "collections_closed": 0,
+  "inquiries_lt6mo": 0,
+  "late_pays_lt2yr": 0,
+  "late_pays_gt2yr": 0,
+  "credit_factors": [
+    {
+      "factor": "20k+ lines",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Ok Open Rev Depth",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Good Closed Rev Depth",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Seasoned Closed Accounts",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "1+ Closed Rev Accnts",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "10+ Closed RE Accounts",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Closed Accnts Over 5k",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "No Open Mortgage",
+      "hex": "#212529",
+      "color": "black"
+    }
+  ],
+  "red_credit_factors_count": 0,
+  "green_credit_factors_count": 7,
+  "black_credit_factors_count": 1,
+  "source": "data/pdf_analysis/user_2133_credit_summary_2025-10-02_163431.pdf",
+  "filename": "user_2133_credit_summary_2025-10-02_163431.pdf"
+}

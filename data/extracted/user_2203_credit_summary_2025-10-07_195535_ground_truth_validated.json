@@ -1,0 +1,72 @@
+{
+  "credit_score": 787,
+  "credit_score_color": "green",
+  "monthly_payments_color": null,
+  "monthly_payments": 2077,
+  "credit_freeze": 0,
+  "fraud_alert": 0,
+  "deceased": 0,
+  "age": 23,
+  "address": [
+    "3027 Early Rise Ave, Indian Trail, NC 28079",
+    "4122 Melrose Club Dr, Matthews, NC 28105"
+  ],
+  "credit_card_open_totals": {
+    "balance": 437,
+    "limit": 18500,
+    "Payment": 60
+  },
+  "revolving_open_count": 3,
+  "revolving_open_total": 437,
+  "real_estate_open_count": 0,
+  "real_estate_open_total": 0,
+  "line_of_credit_accounts_open_count": 0,
+  "line_of_credit_accounts_open_total": 0,
+  "installment_open_count": 11,
+  "installment_open_total": 104374,
+  "miscellaneous_accounts_open_count": 0,
+  "miscellaneous_accounts_open_total": 0,
+  "public_records": 0,
+  "collections_open": 0,
+  "collections_closed": 0,
+  "inquiries_lt6mo": 0,
+  "late_pays_lt2yr": 0,
+  "late_pays_gt2yr": 0,
+  "credit_factors": [
+    {
+      "factor": "Less than 5 yrs",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "7k+ line for 4+yrs",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Ok Open Rev Depth",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "No Open Mortgage",
+      "hex": "#212529",
+      "color": "black"
+    },
+    {
+      "factor": "Seasoned Closed Accounts",
+      "hex": "#212529",
+      "color": "black"
+    },
+    {
+      "factor": "Light Closed Rev Depth",
+      "hex": "#212529",
+      "color": "black"
+    }
+  ],
+  "red_credit_factors_count": 1,
+  "green_credit_factors_count": 2,
+  "black_credit_factors_count": 3,
+  "source": "https://assets.shifi.ai/prefi-credit-summaries/2025/10/user_2203_credit_summary_2025-10-07_195535.pdf",
+  "filename": "user_2203_credit_summary_2025-10-07_195535.pdf"
+}

@@ -1,0 +1,565 @@
+{
+  "source_gt": "data/pdf_analysis/user_211_credit_summary_2025-09-01_090557.pdf.tmp_unvalidated.json",
+  "mapped": [
+    {
+      "input_file": "data/pdf_analysis/user_211_credit_summary_2025-09-01_090557.pdf.tmp_unvalidated.json",
+      "filename": "user_211_credit_summary_2025-09-01_090557.pdf",
+      "credit_score": 567,
+      "age": 49,
+      "address": [
+        "4450 Nw 30th St, Coconut Creek, FL 33066",
+        "4450 Nw 30th St Apt 315, Coconut Creek, FL 33066"
+      ],
+      "factor": "$47992 Unpaid Collection(s)",
+      "color": "#428f4e",
+      "canonical_key": "47992_unpaid_collection_s--3191d8e42c",
+      "page": 0,
+      "bbox": [
+        382,
+        165,
+        521,
+        180
+      ],
+      "spans": [
+        {
+          "text": "$47992 Unpaid Collection(s)",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_211_credit_summary_2025-09-01_090557.pdf.tmp_unvalidated.json",
+      "filename": "user_211_credit_summary_2025-09-01_090557.pdf",
+      "credit_score": 567,
+      "age": 49,
+      "address": [
+        "4450 Nw 30th St, Coconut Creek, FL 33066",
+        "4450 Nw 30th St Apt 315, Coconut Creek, FL 33066"
+      ],
+      "factor": "2 Over Limit Accnt",
+      "color": "#428f4e",
+      "canonical_key": "2_over_limit_accnt--2a103e3f1f",
+      "page": 0,
+      "bbox": [
+        382,
+        182,
+        472,
+        197
+      ],
+      "spans": [
+        {
+          "text": "2 Over Limit Accnt",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_211_credit_summary_2025-09-01_090557.pdf.tmp_unvalidated.json",
+      "filename": "user_211_credit_summary_2025-09-01_090557.pdf",
+      "credit_score": 567,
+      "age": 49,
+      "address": [
+        "4450 Nw 30th St, Coconut Creek, FL 33066",
+        "4450 Nw 30th St Apt 315, Coconut Creek, FL 33066"
+      ],
+      "factor": "Total Rev Usage > 90%",
+      "color": "#428f4e",
+      "canonical_key": "total_rev_usage_90--217ef38a5f",
+      "page": 0,
+      "bbox": [
+        382,
+        199,
+        499,
+        214
+      ],
+      "spans": [
+        {
+          "text": "Total Rev Usage > 90%",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_211_credit_summary_2025-09-01_090557.pdf.tmp_unvalidated.json",
+      "filename": "user_211_credit_summary_2025-09-01_090557.pdf",
+      "credit_score": 567,
+      "age": 49,
+      "address": [
+        "4450 Nw 30th St, Coconut Creek, FL 33066",
+        "4450 Nw 30th St Apt 315, Coconut Creek, FL 33066"
+      ],
+      "factor": "Past Due Not Late",
+      "color": "#428f4e",
+      "canonical_key": "past_due_not_late--30baf3a877",
+      "page": 0,
+      "bbox": [
+        382,
+        216,
+        472,
+        231
+      ],
+      "spans": [
+        {
+          "text": "Past Due Not Late",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_211_credit_summary_2025-09-01_090557.pdf.tmp_unvalidated.json",
+      "filename": "user_211_credit_summary_2025-09-01_090557.pdf",
+      "credit_score": 567,
+      "age": 49,
+      "address": [
+        "4450 Nw 30th St, Coconut Creek, FL 33066",
+        "4450 Nw 30th St Apt 315, Coconut Creek, FL 33066"
+      ],
+      "factor": "Pay $29709 so Accts < 40%",
+      "color": "#dc3545",
+      "canonical_key": "pay_29709_so_accts_40--37bd6a690e",
+      "page": 0,
+      "bbox": [
+        382,
+        233,
+        520,
+        248
+      ],
+      "spans": [
+        {
+          "text": "Pay $29709 so Accts < 40%",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_211_credit_summary_2025-09-01_090557.pdf.tmp_unvalidated.json",
+      "filename": "user_211_credit_summary_2025-09-01_090557.pdf",
+      "credit_score": 567,
+      "age": 49,
+      "address": [
+        "4450 Nw 30th St, Coconut Creek, FL 33066",
+        "4450 Nw 30th St Apt 315, Coconut Creek, FL 33066"
+      ],
+      "factor": "5 Chrgd Off Rev Accts",
+      "color": "#dc3545",
+      "canonical_key": "5_chrgd_off_rev_accts--605ac1cdff",
+      "page": 0,
+      "bbox": [
+        382,
+        250,
+        492,
+        265
+      ],
+      "spans": [
+        {
+          "text": "5 Chrgd Off Rev Accts",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_211_credit_summary_2025-09-01_090557.pdf.tmp_unvalidated.json",
+      "filename": "user_211_credit_summary_2025-09-01_090557.pdf",
+      "credit_score": 567,
+      "age": 49,
+      "address": [
+        "4450 Nw 30th St, Coconut Creek, FL 33066",
+        "4450 Nw 30th St Apt 315, Coconut Creek, FL 33066"
+      ],
+      "factor": "1 Charged Off Acct 2-4",
+      "color": "#dc3545",
+      "canonical_key": "1_charged_off_acct_2_4--0b338f6317",
+      "page": 0,
+      "bbox": [
+        382,
+        267,
+        495,
+        282
+      ],
+      "spans": [
+        {
+          "text": "1 Charged Off Acct 2-4",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_211_credit_summary_2025-09-01_090557.pdf.tmp_unvalidated.json",
+      "filename": "user_211_credit_summary_2025-09-01_090557.pdf",
+      "credit_score": 567,
+      "age": 49,
+      "address": [
+        "4450 Nw 30th St, Coconut Creek, FL 33066",
+        "4450 Nw 30th St Apt 315, Coconut Creek, FL 33066"
+      ],
+      "factor": "7k+ line for 8+yrs",
+      "color": "#428f4e",
+      "canonical_key": "7k_line_for_8_yrs--fcd8da119a",
+      "page": 0,
+      "bbox": [
+        382,
+        284,
+        467,
+        299
+      ],
+      "spans": [
+        {
+          "text": "7k+ line for 8+yrs",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_211_credit_summary_2025-09-01_090557.pdf.tmp_unvalidated.json",
+      "filename": "user_211_credit_summary_2025-09-01_090557.pdf",
+      "credit_score": 567,
+      "age": 49,
+      "address": [
+        "4450 Nw 30th St, Coconut Creek, FL 33066",
+        "4450 Nw 30th St Apt 315, Coconut Creek, FL 33066"
+      ],
+      "factor": "Great Closed Rev Depth",
+      "color": "#428f4e",
+      "canonical_key": "great_closed_rev_depth--01b74bb769",
+      "page": 0,
+      "bbox": [
+        382,
+        301,
+        502,
+        316
+      ],
+      "spans": [
+        {
+          "text": "Great Closed Rev Depth",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_211_credit_summary_2025-09-01_090557.pdf.tmp_unvalidated.json",
+      "filename": "user_211_credit_summary_2025-09-01_090557.pdf",
+      "credit_score": 567,
+      "age": 49,
+      "address": [
+        "4450 Nw 30th St, Coconut Creek, FL 33066",
+        "4450 Nw 30th St Apt 315, Coconut Creek, FL 33066"
+      ],
+      "factor": "Ok Open Rev Depth",
+      "color": "#428f4e",
+      "canonical_key": "ok_open_rev_depth--edf7078316",
+      "page": 0,
+      "bbox": [
+        382,
+        318,
+        481,
+        333
+      ],
+      "spans": [
+        {
+          "text": "Ok Open Rev Depth",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_211_credit_summary_2025-09-01_090557.pdf.tmp_unvalidated.json",
+      "filename": "user_211_credit_summary_2025-09-01_090557.pdf",
+      "credit_score": 567,
+      "age": 49,
+      "address": [
+        "4450 Nw 30th St, Coconut Creek, FL 33066",
+        "4450 Nw 30th St Apt 315, Coconut Creek, FL 33066"
+      ],
+      "factor": "3+ Closed Rev Accnts",
+      "color": "#428f4e",
+      "canonical_key": "3_closed_rev_accnts--b607705a41",
+      "page": 0,
+      "bbox": [
+        382,
+        335,
+        491,
+        350
+      ],
+      "spans": [
+        {
+          "text": "3+ Closed Rev Accnts",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_211_credit_summary_2025-09-01_090557.pdf.tmp_unvalidated.json",
+      "filename": "user_211_credit_summary_2025-09-01_090557.pdf",
+      "credit_score": 567,
+      "age": 49,
+      "address": [
+        "4450 Nw 30th St, Coconut Creek, FL 33066",
+        "4450 Nw 30th St Apt 315, Coconut Creek, FL 33066"
+      ],
+      "factor": "Closed Accnts Over 10k",
+      "color": "#428f4e",
+      "canonical_key": "closed_accnts_over_10k--f836399f79",
+      "page": 0,
+      "bbox": [
+        382,
+        352,
+        500,
+        368
+      ],
+      "spans": [
+        {
+          "text": "Closed Accnts Over 10k",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_211_credit_summary_2025-09-01_090557.pdf.tmp_unvalidated.json",
+      "filename": "user_211_credit_summary_2025-09-01_090557.pdf",
+      "credit_score": 567,
+      "age": 49,
+      "address": [
+        "4450 Nw 30th St, Coconut Creek, FL 33066",
+        "4450 Nw 30th St Apt 315, Coconut Creek, FL 33066"
+      ],
+      "factor": "Seasoned Closed Accounts",
+      "color": "#428f4e",
+      "canonical_key": "seasoned_closed_accounts--de9556a1be",
+      "page": 0,
+      "bbox": [
+        382,
+        369,
+        517,
+        385
+      ],
+      "spans": [
+        {
+          "text": "Seasoned Closed Accounts",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_211_credit_summary_2025-09-01_090557.pdf.tmp_unvalidated.json",
+      "filename": "user_211_credit_summary_2025-09-01_090557.pdf",
+      "credit_score": 567,
+      "age": 49,
+      "address": [
+        "4450 Nw 30th St, Coconut Creek, FL 33066",
+        "4450 Nw 30th St Apt 315, Coconut Creek, FL 33066"
+      ],
+      "factor": "No Open Mortgage",
+      "color": "#212529",
+      "canonical_key": "no_open_mortgage--ebe5b24987",
+      "page": 0,
+      "bbox": [
+        382,
+        386,
+        476,
+        402
+      ],
+      "spans": [
+        {
+          "text": "No Open Mortgage",
+          "rgb": [
+            33,
+            37,
+            41
+          ],
+          "hex": "#212529"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_211_credit_summary_2025-09-01_090557.pdf.tmp_unvalidated.json",
+      "filename": "user_211_credit_summary_2025-09-01_090557.pdf",
+      "credit_score": 567,
+      "age": 49,
+      "address": [
+        "4450 Nw 30th St, Coconut Creek, FL 33066",
+        "4450 Nw 30th St Apt 315, Coconut Creek, FL 33066"
+      ],
+      "factor": "1 Inqs Fall Off In 30 Days",
+      "color": "#212529",
+      "canonical_key": "1_inqs_fall_off_in_30_days--5b15f481a2",
+      "page": 0,
+      "bbox": [
+        382,
+        403,
+        506,
+        419
+      ],
+      "spans": [
+        {
+          "text": "1 Inqs Fall Off In 30 Days",
+          "rgb": [
+            33,
+            37,
+            41
+          ],
+          "hex": "#212529"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_211_credit_summary_2025-09-01_090557.pdf.tmp_unvalidated.json",
+      "filename": "user_211_credit_summary_2025-09-01_090557.pdf",
+      "credit_score": 567,
+      "age": 49,
+      "address": [
+        "4450 Nw 30th St, Coconut Creek, FL 33066",
+        "4450 Nw 30th St Apt 315, Coconut Creek, FL 33066"
+      ],
+      "factor": "1 Total Inqs 5-6 mo",
+      "color": "#212529",
+      "canonical_key": "1_total_inqs_5_6_mo--30b89942cc",
+      "page": 0,
+      "bbox": [
+        382,
+        420,
+        477,
+        436
+      ],
+      "spans": [
+        {
+          "text": "1 Total Inqs 5-6 mo",
+          "rgb": [
+            33,
+            37,
+            41
+          ],
+          "hex": "#212529"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    }
+  ]
+}

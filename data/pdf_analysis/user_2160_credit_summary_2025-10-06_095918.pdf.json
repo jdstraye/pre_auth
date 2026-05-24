@@ -1,0 +1,136 @@
+{
+  "credit_score": 650,
+  "credit_score_color": "neutral",
+  "monthly_payments_color": null,
+  "monthly_payments": 5172,
+  "credit_freeze": 0,
+  "fraud_alert": 0,
+  "deceased": 0,
+  "age": 60,
+  "address": [
+    "9302 Gauguin Ln, Missouri City, TX 77459"
+  ],
+  "credit_card_open_totals": {
+    "balance": 54605,
+    "limit": 59340,
+    "Payment": 690
+  },
+  "revolving_open_count": 3,
+  "revolving_open_total": 38616,
+  "real_estate_open_count": 1,
+  "real_estate_open_total": 216080,
+  "line_of_credit_accounts_open_count": 0,
+  "line_of_credit_accounts_open_total": 0,
+  "installment_open_count": 3,
+  "installment_open_total": 31837,
+  "miscellaneous_accounts_open_count": 0,
+  "miscellaneous_accounts_open_total": 0,
+  "public_records": 0,
+  "collections_open": 2,
+  "collections_closed": 2,
+  "inquiries_lt6mo": 0,
+  "late_pays_lt2yr": 11,
+  "late_pays_gt2yr": 0,
+  "credit_factors": [
+    {
+      "factor": "$4124 Unpaid Collection(s)",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "6 Rev Lates in 6-12 mo",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "2 Over Limit Accnt",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Total Rev Usage > 90%",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Past Due Not Late",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Pay $39329 so Accts < 40%",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "4 Chrgd Off Rev Accts",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "2 Rev Lates in 4-6 mo",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "3 Rev Lates in 12-24 mo",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "Rev Bal > $50,000",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "1 Too Many Retail Accounts",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "7k+ line for 12+yrs",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Great Closed Rev Depth",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Ok Open Rev Depth",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "3+ Closed Rev Accnts",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Seasoned Closed Accounts",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Closed Accnts Over 10k",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "8+ Closed RE Accounts",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Paid Off 200k+ RE/RE",
+      "hex": "#428f4e",
+      "color": "green"
+    }
+  ],
+  "red_credit_factors_count": 6,
+  "green_credit_factors_count": 13,
+  "black_credit_factors_count": 0,
+  "source": "data/pdf_analysis/user_2160_credit_summary_2025-10-06_095918.pdf",
+  "filename": "user_2160_credit_summary_2025-10-06_095918.pdf"
+}

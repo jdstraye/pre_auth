@@ -1,0 +1,132 @@
+{
+  "credit_score": 640,
+  "credit_score_color": "red",
+  "monthly_payments_color": null,
+  "monthly_payments": 1515,
+  "credit_freeze": 0,
+  "fraud_alert": 0,
+  "deceased": 0,
+  "age": 28,
+  "address": [
+    "1100 E Bell Rd, Phoenix, AZ 85022",
+    "1100 E Bell Rd Apt 1082, Phoenix, AZ 85022"
+  ],
+  "credit_card_open_totals": {
+    "balance": 0,
+    "limit": 3800,
+    "Payment": 0
+  },
+  "revolving_open_count": 1,
+  "revolving_open_total": 21190,
+  "real_estate_open_count": 0,
+  "real_estate_open_total": 0,
+  "line_of_credit_accounts_open_count": 0,
+  "line_of_credit_accounts_open_total": 0,
+  "installment_open_count": 8,
+  "installment_open_total": 44411,
+  "miscellaneous_accounts_open_count": 1,
+  "miscellaneous_accounts_open_total": 0,
+  "public_records": 0,
+  "collections_open": 2,
+  "collections_closed": 0,
+  "inquiries_lt6mo": 0,
+  "late_pays_lt2yr": 21,
+  "late_pays_gt2yr": 0,
+  "credit_factors": [
+    {
+      "factor": "1 Unpaid Collection",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "$1231 Unpaid Collection(s)",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "3 RE Lates in 6-12 mo",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "3 Over Limit Accnt",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Past Due Not Late",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "1 Chrgd Off Rev Acct",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "5 RE Lates in 12-24 mo",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "1 Charged Off Accts",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "Too Few Open Rev Accounts",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "No Closed Rev Depth",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "$1231 Unpaid Collections",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "No 5k+ Lines",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "Less than 5 yrs",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "Ok Open Rev Depth",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "3+ Closed Rev Accnts",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "No Open Mortgage",
+      "hex": "#212529",
+      "color": "black"
+    },
+    {
+      "factor": "Drop Bad Auth User (JPMCB CARD SERVICES",
+      "hex": "#212529",
+      "color": "black"
+    },
+    {
+      "factor": "No Rev Acct Open 10K 2yr",
+      "hex": "#212529",
+      "color": "black"
+    }
+  ],
+  "red_credit_factors_count": 8,
+  "green_credit_factors_count": 7,
+  "black_credit_factors_count": 3,
+  "source": "https://assets.shifi.ai/prefi-credit-summaries/2025/09/user_1972_credit_summary_2025-09-23_123113.pdf",
+  "filename": "user_1972_credit_summary_2025-09-23_123113.pdf"
+}

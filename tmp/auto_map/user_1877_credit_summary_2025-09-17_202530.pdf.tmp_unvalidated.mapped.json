@@ -1,0 +1,355 @@
+{
+  "source_gt": "data/pdf_analysis/user_1877_credit_summary_2025-09-17_202530.pdf.tmp_unvalidated.json",
+  "mapped": [
+    {
+      "input_file": "data/pdf_analysis/user_1877_credit_summary_2025-09-17_202530.pdf.tmp_unvalidated.json",
+      "filename": "user_1877_credit_summary_2025-09-17_202530.pdf",
+      "credit_score": 551,
+      "age": 19,
+      "address": [
+        "901 Flint Ave, Lubbock, TX 79406",
+        "514 Hillside Ct, San Antonio, TX 78258"
+      ],
+      "factor": "Total Rev Usage > 75%",
+      "color": "#428f4e",
+      "canonical_key": "total_rev_usage_75--b8486f74de",
+      "page": 0,
+      "bbox": [
+        382,
+        165,
+        499,
+        180
+      ],
+      "spans": [
+        {
+          "text": "Total Rev Usage > 75%",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1877_credit_summary_2025-09-17_202530.pdf.tmp_unvalidated.json",
+      "filename": "user_1877_credit_summary_2025-09-17_202530.pdf",
+      "credit_score": 551,
+      "age": 19,
+      "address": [
+        "901 Flint Ave, Lubbock, TX 79406",
+        "514 Hillside Ct, San Antonio, TX 78258"
+      ],
+      "factor": "Pay $545 so Accts < 40%",
+      "color": "#dc3545",
+      "canonical_key": "pay_545_so_accts_40--123d5ef45c",
+      "page": 0,
+      "bbox": [
+        382,
+        182,
+        508,
+        197
+      ],
+      "spans": [
+        {
+          "text": "Pay $545 so Accts < 40%",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1877_credit_summary_2025-09-17_202530.pdf.tmp_unvalidated.json",
+      "filename": "user_1877_credit_summary_2025-09-17_202530.pdf",
+      "credit_score": 551,
+      "age": 19,
+      "address": [
+        "901 Flint Ave, Lubbock, TX 79406",
+        "514 Hillside Ct, San Antonio, TX 78258"
+      ],
+      "factor": "No Open Rev Credit Lines",
+      "color": "#dc3545",
+      "canonical_key": "no_open_rev_credit_lines--2b0765cfbd",
+      "page": 0,
+      "bbox": [
+        382,
+        199,
+        511,
+        214
+      ],
+      "spans": [
+        {
+          "text": "No Open Rev Credit Lines",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1877_credit_summary_2025-09-17_202530.pdf.tmp_unvalidated.json",
+      "filename": "user_1877_credit_summary_2025-09-17_202530.pdf",
+      "credit_score": 551,
+      "age": 19,
+      "address": [
+        "901 Flint Ave, Lubbock, TX 79406",
+        "514 Hillside Ct, San Antonio, TX 78258"
+      ],
+      "factor": "No 3k+ Lines",
+      "color": "#dc3545",
+      "canonical_key": "no_3k_lines--b92861114e",
+      "page": 0,
+      "bbox": [
+        382,
+        216,
+        447,
+        231
+      ],
+      "spans": [
+        {
+          "text": "No 3k+ Lines",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1877_credit_summary_2025-09-17_202530.pdf.tmp_unvalidated.json",
+      "filename": "user_1877_credit_summary_2025-09-17_202530.pdf",
+      "credit_score": 551,
+      "age": 19,
+      "address": [
+        "901 Flint Ave, Lubbock, TX 79406",
+        "514 Hillside Ct, San Antonio, TX 78258"
+      ],
+      "factor": "Too Few Open Rev Accounts",
+      "color": "#dc3545",
+      "canonical_key": "too_few_open_rev_accounts--ec1b6ece80",
+      "page": 0,
+      "bbox": [
+        382,
+        233,
+        526,
+        248
+      ],
+      "spans": [
+        {
+          "text": "Too Few Open Rev Accounts",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1877_credit_summary_2025-09-17_202530.pdf.tmp_unvalidated.json",
+      "filename": "user_1877_credit_summary_2025-09-17_202530.pdf",
+      "credit_score": 551,
+      "age": 19,
+      "address": [
+        "901 Flint Ave, Lubbock, TX 79406",
+        "514 Hillside Ct, San Antonio, TX 78258"
+      ],
+      "factor": "Avg Age Open",
+      "color": "#dc3545",
+      "canonical_key": "avg_age_open--8f2357d36a",
+      "page": 0,
+      "bbox": [
+        382,
+        250,
+        454,
+        265
+      ],
+      "spans": [
+        {
+          "text": "Avg Age Open",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1877_credit_summary_2025-09-17_202530.pdf.tmp_unvalidated.json",
+      "filename": "user_1877_credit_summary_2025-09-17_202530.pdf",
+      "credit_score": 551,
+      "age": 19,
+      "address": [
+        "901 Flint Ave, Lubbock, TX 79406",
+        "514 Hillside Ct, San Antonio, TX 78258"
+      ],
+      "factor": "No Closed Rev Depth",
+      "color": "#dc3545",
+      "canonical_key": "no_closed_rev_depth--fd24789bc0",
+      "page": 0,
+      "bbox": [
+        382,
+        267,
+        489,
+        282
+      ],
+      "spans": [
+        {
+          "text": "No Closed Rev Depth",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1877_credit_summary_2025-09-17_202530.pdf.tmp_unvalidated.json",
+      "filename": "user_1877_credit_summary_2025-09-17_202530.pdf",
+      "credit_score": 551,
+      "age": 19,
+      "address": [
+        "901 Flint Ave, Lubbock, TX 79406",
+        "514 Hillside Ct, San Antonio, TX 78258"
+      ],
+      "factor": "Accounts Too New",
+      "color": "#dc3545",
+      "canonical_key": "accounts_too_new--7cd91ff6ba",
+      "page": 0,
+      "bbox": [
+        382,
+        284,
+        474,
+        299
+      ],
+      "spans": [
+        {
+          "text": "Accounts Too New",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1877_credit_summary_2025-09-17_202530.pdf.tmp_unvalidated.json",
+      "filename": "user_1877_credit_summary_2025-09-17_202530.pdf",
+      "credit_score": 551,
+      "age": 19,
+      "address": [
+        "901 Flint Ave, Lubbock, TX 79406",
+        "514 Hillside Ct, San Antonio, TX 78258"
+      ],
+      "factor": "No Open Mortgage",
+      "color": "#212529",
+      "canonical_key": "no_open_mortgage--ebe5b24987",
+      "page": 0,
+      "bbox": [
+        382,
+        301,
+        476,
+        316
+      ],
+      "spans": [
+        {
+          "text": "No Open Mortgage",
+          "rgb": [
+            33,
+            37,
+            41
+          ],
+          "hex": "#212529"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1877_credit_summary_2025-09-17_202530.pdf.tmp_unvalidated.json",
+      "filename": "user_1877_credit_summary_2025-09-17_202530.pdf",
+      "credit_score": 551,
+      "age": 19,
+      "address": [
+        "901 Flint Ave, Lubbock, TX 79406",
+        "514 Hillside Ct, San Antonio, TX 78258"
+      ],
+      "factor": "No Rev Acct Open 10K 2yr",
+      "color": "#212529",
+      "canonical_key": "no_rev_acct_open_10k_2yr--52bc04a72c",
+      "page": 0,
+      "bbox": [
+        382,
+        318,
+        514,
+        333
+      ],
+      "spans": [
+        {
+          "text": "No Rev Acct Open 10K 2yr",
+          "rgb": [
+            33,
+            37,
+            41
+          ],
+          "hex": "#212529"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "credit_score": 584,
+  "credit_score_color": "red",
+  "monthly_payments_color": null,
+  "monthly_payments": 117,
+  "credit_freeze": 0,
+  "fraud_alert": 0,
+  "deceased": 0,
+  "age": 52,
+  "credit_card_open_totals": {
+    "balance": 3426,
+    "Percent": 111,
+    "limit": 3100,
+    "Payment": 53
+  },
+  "revolving_open_count": 2,
+  "revolving_open_total": 3426,
+  "real_estate_open_count": 0,
+  "real_estate_open_total": 0,
+  "line_of_credit_accounts_open_count": 0,
+  "line_of_credit_accounts_open_total": 0,
+  "installment_open_count": 8,
+  "installment_open_total": 1685,
+  "miscellaneous_accounts_open_count": 0,
+  "miscellaneous_accounts_open_total": 0,
+  "public_records": 1,
+  "public_records_details": {
+    "detail": "Bankruptcy Discharged CH-7 Discharged CH-7",
+    "date": "2024-05-07",
+    "color": "red"
+  },
+  "collections_open": 0,
+  "collections_closed": 1,
+  "inquiries_lt6mo": 4,
+  "late_pays_lt2yr": 0,
+  "late_pays_gt2yr": 1,
+  "credit_factors": [
+    {
+      "factor": "1 Over Limit Accnt",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Total Rev Usage > 90%",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "C-7/11 BK in Last 7 yrs",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Pay $2186 so Accts < 40%",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "3 Inq Last 4 Mo",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "No Open Rev Credit Lines",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "1 Charged Off Acct",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "No 3k+ Lines",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "BK w/ Neg Credit",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "Avg Age Open",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "No Closed Rev Depth",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "Too Few Open Rev Accounts",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "3 Inqs last 2-4 Mo",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "Accounts Too New",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "3 Total Inq 2-4 Mo",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "1 RE Late in 2-4 yrs",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "1+ Closed Rev Accnts",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "No Open Mortgage",
+      "hex": "#212529",
+      "color": "black"
+    },
+    {
+      "factor": "Fraud Alert",
+      "hex": "#212529",
+      "color": "black"
+    },
+    {
+      "factor": "No Rev Acct Open 10K 2yr",
+      "hex": "#212529",
+      "color": "black"
+    },
+    {
+      "factor": "1 Inqs Fall Off In 30 Days",
+      "hex": "#212529",
+      "color": "black"
+    },
+    {
+      "factor": "1 Total Inqs 5-6 mo",
+      "hex": "#212529",
+      "color": "black"
+    }
+  ],
+  "red_credit_factors_count": 13,
+  "green_credit_factors_count": 4,
+  "black_credit_factors_count": 5,
+  "source": "data/pdf_analysis/user_1283_credit_summary_2025-09-01_092540.pdf",
+  "filename": "user_1283_credit_summary_2025-09-01_092540.pdf"
+}

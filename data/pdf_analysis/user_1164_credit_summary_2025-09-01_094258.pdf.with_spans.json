@@ -1,0 +1,364 @@
+{
+  "credit_score": 723,
+  "credit_score_color": "neutral",
+  "credit_score_bbox": [
+    53,
+    71,
+    77,
+    90
+  ],
+  "credit_score_page": 0,
+  "credit_score_spans": [
+    {
+      "text": "723",
+      "rgb": [
+        247,
+        205,
+        71
+      ],
+      "hex": "#f7cd47"
+    }
+  ],
+  "monthly_payments_color": "#212529",
+  "monthly_payments": 48,
+  "monthly_payments_bbox": [
+    167,
+    71,
+    215,
+    90
+  ],
+  "credit_freeze": 0,
+  "credit_freeze_color": "neutral",
+  "credit_freeze_bbox": [
+    53,
+    71,
+    77,
+    90
+  ],
+  "credit_freeze_page": 0,
+  "credit_freeze_spans": [
+    {
+      "text": "723",
+      "rgb": [
+        247,
+        205,
+        71
+      ],
+      "hex": "#f7cd47"
+    }
+  ],
+  "fraud_alert": 0,
+  "fraud_alert_color": "neutral",
+  "fraud_alert_bbox": [
+    53,
+    71,
+    77,
+    90
+  ],
+  "fraud_alert_page": 0,
+  "fraud_alert_spans": [
+    {
+      "text": "723",
+      "rgb": [
+        247,
+        205,
+        71
+      ],
+      "hex": "#f7cd47"
+    }
+  ],
+  "deceased": 0,
+  "deceased_color": "neutral",
+  "deceased_bbox": [
+    53,
+    71,
+    77,
+    90
+  ],
+  "deceased_page": 0,
+  "deceased_spans": [
+    {
+      "text": "723",
+      "rgb": [
+        247,
+        205,
+        71
+      ],
+      "hex": "#f7cd47"
+    }
+  ],
+  "age": 67,
+  "credit_card_open_totals_page": 1,
+  "address": [
+    "201 Congress St, Portland, ME 04101",
+    "4 Yarmouth St, Boston, MA 02116"
+  ],
+  "credit_card_open_totals": {
+    "balance": 0,
+    "limit": 8,
+    "Payment": 0
+  },
+  "credit_card_open_totals_color": "black",
+  "credit_card_open_totals_bbox": [
+    358,
+    117,
+    368,
+    130
+  ],
+  "credit_card_open_totals_spans": [
+    {
+      "text": "$0",
+      "rgb": [
+        33,
+        37,
+        41
+      ],
+      "hex": "#212529"
+    }
+  ],
+  "revolving_open_count": 0,
+  "revolving_open_total": 0,
+  "real_estate_open_count": 0,
+  "real_estate_open_total": 0,
+  "line_of_credit_accounts_open_count": 0,
+  "line_of_credit_accounts_open_total": 0,
+  "installment_open_count": 1,
+  "installment_open_total": 950,
+  "miscellaneous_accounts_open_count": 0,
+  "miscellaneous_accounts_open_total": 0,
+  "public_records": 0,
+  "collections_open": 0,
+  "collections_closed": 0,
+  "inquiries_lt6mo": 2024,
+  "late_pays_lt2yr": 0,
+  "late_pays_gt2yr": 0,
+  "credit_factors": [
+    {
+      "factor": "No Open 1k+ Lines",
+      "hex": "#dc3545",
+      "color": "red",
+      "page": 0,
+      "bbox": [
+        382,
+        165,
+        477,
+        180
+      ],
+      "spans": [
+        {
+          "text": "No Open 1k+ Lines",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "canonical_key": "no_open_1k_lines--2ec57c8e70"
+    },
+    {
+      "factor": "No Open Rev Credit Lines",
+      "hex": "#dc3545",
+      "color": "red",
+      "page": 0,
+      "bbox": [
+        382,
+        182,
+        511,
+        197
+      ],
+      "spans": [
+        {
+          "text": "No Open Rev Credit Lines",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "canonical_key": "no_open_rev_credit_lines--2b0765cfbd"
+    },
+    {
+      "factor": "Too Few Open Rev Accounts",
+      "hex": "#dc3545",
+      "color": "red",
+      "page": 0,
+      "bbox": [
+        382,
+        199,
+        526,
+        214
+      ],
+      "spans": [
+        {
+          "text": "Too Few Open Rev Accounts",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "canonical_key": "too_few_open_rev_accounts--ec1b6ece80"
+    },
+    {
+      "factor": "Avg Age Open",
+      "hex": "#dc3545",
+      "color": "red",
+      "page": 0,
+      "bbox": [
+        382,
+        216,
+        454,
+        231
+      ],
+      "spans": [
+        {
+          "text": "Avg Age Open",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "canonical_key": "avg_age_open--8f2357d36a"
+    },
+    {
+      "factor": "No Closed Rev Depth",
+      "hex": "#dc3545",
+      "color": "red",
+      "page": 0,
+      "bbox": [
+        382,
+        233,
+        489,
+        248
+      ],
+      "spans": [
+        {
+          "text": "No Closed Rev Depth",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "canonical_key": "no_closed_rev_depth--fd24789bc0"
+    },
+    {
+      "factor": "Accounts Too New",
+      "hex": "#dc3545",
+      "color": "red",
+      "page": 0,
+      "bbox": [
+        382,
+        250,
+        474,
+        265
+      ],
+      "spans": [
+        {
+          "text": "Accounts Too New",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "canonical_key": "accounts_too_new--7cd91ff6ba"
+    },
+    {
+      "factor": "No Open Mortgage",
+      "hex": "#212529",
+      "color": "black",
+      "page": 0,
+      "bbox": [
+        382,
+        267,
+        476,
+        282
+      ],
+      "spans": [
+        {
+          "text": "No Open Mortgage",
+          "rgb": [
+            33,
+            37,
+            41
+          ],
+          "hex": "#212529"
+        }
+      ],
+      "canonical_key": "no_open_mortgage--ebe5b24987"
+    },
+    {
+      "factor": "No Rev Acct Open 10K 2yr",
+      "hex": "#212529",
+      "color": "black",
+      "page": 0,
+      "bbox": [
+        382,
+        284,
+        514,
+        299
+      ],
+      "spans": [
+        {
+          "text": "No Rev Acct Open 10K 2yr",
+          "rgb": [
+            33,
+            37,
+            41
+          ],
+          "hex": "#212529"
+        }
+      ],
+      "canonical_key": "no_rev_acct_open_10k_2yr--52bc04a72c"
+    }
+  ],
+  "red_credit_factors_count": 6,
+  "green_credit_factors_count": 0,
+  "black_credit_factors_count": 2,
+  "source": "data/pdf_analysis/user_1164_credit_summary_2025-09-01_094258.pdf",
+  "filename": "user_1164_credit_summary_2025-09-01_094258.pdf",
+  "monthly_payments_page": 0,
+  "monthly_payments_spans": [
+    {
+      "text": "$48/mo",
+      "rgb": [
+        33,
+        37,
+        41
+      ],
+      "hex": "#212529"
+    }
+  ],
+  "inquiries_lt6mo_bbox": [
+    541,
+    95,
+    561,
+    107
+  ],
+  "inquiries_lt6mo_page": 1,
+  "inquiries_lt6mo_spans": [
+    {
+      "text": "2024",
+      "rgb": [
+        33,
+        37,
+        41
+      ],
+      "hex": "#212529"
+    }
+  ]
+}

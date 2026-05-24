@@ -1,0 +1,82 @@
+{
+  "credit_score": 659,
+  "credit_score_color": "neutral",
+  "monthly_payments_color": null,
+  "monthly_payments": 7826,
+  "credit_freeze": 0,
+  "fraud_alert": 0,
+  "deceased": 0,
+  "age": 47,
+  "address": [
+    "506 First On Dr, Las Vegas, NV 89148",
+    "9408 Low Tide Ct, Las Vegas, NV 89117"
+  ],
+  "credit_card_open_totals": {
+    "balance": 88749,
+    "limit": 115083,
+    "Payment": 1810
+  },
+  "revolving_open_count": 0,
+  "revolving_open_total": 0,
+  "real_estate_open_count": 0,
+  "real_estate_open_total": 0,
+  "line_of_credit_accounts_open_count": 0,
+  "line_of_credit_accounts_open_total": 0,
+  "installment_open_count": 3,
+  "installment_open_total": 96118,
+  "miscellaneous_accounts_open_count": 0,
+  "miscellaneous_accounts_open_total": 0,
+  "public_records": 0,
+  "collections_open": 0,
+  "collections_closed": 0,
+  "inquiries_lt6mo": 0,
+  "late_pays_lt2yr": 0,
+  "late_pays_gt2yr": 0,
+  "credit_factors": [
+    {
+      "factor": "1 Over Limit Accnt",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Total Rev Usage > 75%",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Rev Bal > $70,000",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Pay $41836 so Accts < 40%",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "No Closed Rev Depth",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "Avg Age Open",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "20k+ lines",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Ok Open Rev Depth",
+      "hex": "#428f4e",
+      "color": "green"
+    }
+  ],
+  "red_credit_factors_count": 3,
+  "green_credit_factors_count": 5,
+  "black_credit_factors_count": 0,
+  "source": "data/pdf_analysis/user_1775_credit_summary_2025-09-10_160847.pdf",
+  "filename": "user_1775_credit_summary_2025-09-10_160847.pdf"
+}

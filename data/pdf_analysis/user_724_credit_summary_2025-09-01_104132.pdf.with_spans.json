@@ -1,0 +1,664 @@
+{
+  "credit_score": 637,
+  "credit_score_color": "red",
+  "credit_score_bbox": [
+    53,
+    71,
+    77,
+    90
+  ],
+  "credit_score_page": 0,
+  "credit_score_spans": [
+    {
+      "text": "637",
+      "rgb": [
+        221,
+        84,
+        53
+      ],
+      "hex": "#dd5435"
+    }
+  ],
+  "monthly_payments_color": "#212529",
+  "monthly_payments": 2119,
+  "monthly_payments_bbox": [
+    167,
+    71,
+    234,
+    90
+  ],
+  "credit_freeze": 0,
+  "credit_freeze_color": "red",
+  "credit_freeze_bbox": [
+    53,
+    71,
+    77,
+    90
+  ],
+  "credit_freeze_page": 0,
+  "credit_freeze_spans": [
+    {
+      "text": "637",
+      "rgb": [
+        221,
+        84,
+        53
+      ],
+      "hex": "#dd5435"
+    }
+  ],
+  "fraud_alert": 0,
+  "fraud_alert_color": "red",
+  "fraud_alert_bbox": [
+    53,
+    71,
+    77,
+    90
+  ],
+  "fraud_alert_page": 0,
+  "fraud_alert_spans": [
+    {
+      "text": "637",
+      "rgb": [
+        221,
+        84,
+        53
+      ],
+      "hex": "#dd5435"
+    }
+  ],
+  "deceased": 0,
+  "deceased_color": "red",
+  "deceased_bbox": [
+    53,
+    71,
+    77,
+    90
+  ],
+  "deceased_page": 0,
+  "deceased_spans": [
+    {
+      "text": "637",
+      "rgb": [
+        221,
+        84,
+        53
+      ],
+      "hex": "#dd5435"
+    }
+  ],
+  "age": 38,
+  "credit_card_open_totals_page": 2,
+  "address": [
+    "3309 N 2nd St, Ocean Springs, MS 39564",
+    "706 Holly Hills Dr, Biloxi, MS 39532"
+  ],
+  "credit_card_open_totals": {
+    "balance": 10209,
+    "limit": 20770,
+    "Payment": 270
+  },
+  "credit_card_open_totals_color": "red",
+  "credit_card_open_totals_bbox": [
+    335,
+    185,
+    368,
+    198
+  ],
+  "credit_card_open_totals_spans": [
+    {
+      "text": "$10,209",
+      "rgb": [
+        220,
+        53,
+        69
+      ],
+      "hex": "#dc3545"
+    }
+  ],
+  "revolving_open_count": 3,
+  "revolving_open_total": 10209,
+  "real_estate_open_count": 0,
+  "real_estate_open_total": 0,
+  "line_of_credit_accounts_open_count": 0,
+  "line_of_credit_accounts_open_total": 0,
+  "installment_open_count": 7,
+  "installment_open_total": 334195,
+  "miscellaneous_accounts_open_count": 0,
+  "miscellaneous_accounts_open_total": 0,
+  "public_records": 0,
+  "collections_open": 0,
+  "collections_closed": 0,
+  "inquiries_lt6mo": 2022,
+  "late_pays_lt2yr": 16,
+  "late_pays_gt2yr": 6,
+  "credit_factors": [
+    {
+      "factor": "2 RE Lates in 0-3 mo",
+      "hex": "#428f4e",
+      "color": "green",
+      "page": 0,
+      "bbox": [
+        382,
+        165,
+        486,
+        180
+      ],
+      "spans": [
+        {
+          "text": "2 RE Lates in 0-3 mo",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "canonical_key": "2_re_lates_in_0_3_mo--6eb0478dd8"
+    },
+    {
+      "factor": "Current Lates (M&T BANK)",
+      "hex": "#428f4e",
+      "color": "green",
+      "page": 0,
+      "bbox": [
+        382,
+        182,
+        515,
+        197
+      ],
+      "spans": [
+        {
+          "text": "Current Lates (M&T BANK)",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "canonical_key": "current_lates_m_t_bank--df47942f0a"
+    },
+    {
+      "factor": "5 Rev Lates in 12-24 mo",
+      "hex": "#428f4e",
+      "color": "green",
+      "page": 0,
+      "bbox": [
+        382,
+        199,
+        502,
+        214
+      ],
+      "spans": [
+        {
+          "text": "5 Rev Lates in 12-24 mo",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "canonical_key": "5_rev_lates_in_12_24_mo--074fa45da9"
+    },
+    {
+      "factor": "Current Lates (REPUBLIC FINANCE)",
+      "hex": "#428f4e",
+      "color": "green",
+      "page": 0,
+      "bbox": [
+        382,
+        216,
+        566,
+        231
+      ],
+      "spans": [
+        {
+          "text": "Current Lates (REPUBLIC FINANCE)",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "canonical_key": "current_lates_republic_finance--1021f6241c"
+    },
+    {
+      "factor": "Total Rev Usage > 90%",
+      "hex": "#428f4e",
+      "color": "green",
+      "page": 0,
+      "bbox": [
+        382,
+        233,
+        499,
+        248
+      ],
+      "spans": [
+        {
+          "text": "Total Rev Usage > 90%",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "canonical_key": "total_rev_usage_90--217ef38a5f"
+    },
+    {
+      "factor": "Pay $8809 so Accts < 40%",
+      "hex": "#dc3545",
+      "color": "red",
+      "page": 0,
+      "bbox": [
+        382,
+        250,
+        514,
+        265
+      ],
+      "spans": [
+        {
+          "text": "Pay $8809 so Accts < 40%",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "canonical_key": "pay_8809_so_accts_40--18558e3ad5"
+    },
+    {
+      "factor": "No Open Rev Credit Lines",
+      "hex": "#dc3545",
+      "color": "red",
+      "page": 0,
+      "bbox": [
+        382,
+        267,
+        511,
+        282
+      ],
+      "spans": [
+        {
+          "text": "No Open Rev Credit Lines",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "canonical_key": "no_open_rev_credit_lines--2b0765cfbd"
+    },
+    {
+      "factor": "7 RE Lates in 12-24 mo",
+      "hex": "#dc3545",
+      "color": "red",
+      "page": 0,
+      "bbox": [
+        382,
+        284,
+        498,
+        299
+      ],
+      "spans": [
+        {
+          "text": "7 RE Lates in 12-24 mo",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "canonical_key": "7_re_lates_in_12_24_mo--f560563f79"
+    },
+    {
+      "factor": "2 RE Lates in 4-6 mo",
+      "hex": "#dc3545",
+      "color": "red",
+      "page": 0,
+      "bbox": [
+        382,
+        301,
+        486,
+        316
+      ],
+      "spans": [
+        {
+          "text": "2 RE Lates in 4-6 mo",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "canonical_key": "2_re_lates_in_4_6_mo--0e74c42815"
+    },
+    {
+      "factor": "No 5k+ Lines",
+      "hex": "#dc3545",
+      "color": "red",
+      "page": 0,
+      "bbox": [
+        382,
+        318,
+        447,
+        333
+      ],
+      "spans": [
+        {
+          "text": "No 5k+ Lines",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "canonical_key": "no_5k_lines--b5977f5b70"
+    },
+    {
+      "factor": "3 RE Lates in 2-4 yrs",
+      "hex": "#dc3545",
+      "color": "red",
+      "page": 0,
+      "bbox": [
+        382,
+        335,
+        485,
+        350
+      ],
+      "spans": [
+        {
+          "text": "3 RE Lates in 2-4 yrs",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "canonical_key": "3_re_lates_in_2_4_yrs--1e48558d22"
+    },
+    {
+      "factor": "1 Rev Late in 2-4 yrs",
+      "hex": "#dc3545",
+      "color": "red",
+      "page": 0,
+      "bbox": [
+        382,
+        352,
+        484,
+        368
+      ],
+      "spans": [
+        {
+          "text": "1 Rev Late in 2-4 yrs",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "canonical_key": "1_rev_late_in_2_4_yrs--b5252648e6"
+    },
+    {
+      "factor": "2 RE Lates in 4+ yrs",
+      "hex": "#dc3545",
+      "color": "red",
+      "page": 0,
+      "bbox": [
+        382,
+        369,
+        482,
+        385
+      ],
+      "spans": [
+        {
+          "text": "2 RE Lates in 4+ yrs",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "canonical_key": "2_re_lates_in_4_yrs--767405791f"
+    },
+    {
+      "factor": "Less than 5 yrs",
+      "hex": "#dc3545",
+      "color": "red",
+      "page": 0,
+      "bbox": [
+        382,
+        386,
+        457,
+        402
+      ],
+      "spans": [
+        {
+          "text": "Less than 5 yrs",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "canonical_key": "less_than_5_yrs--49d01eded4"
+    },
+    {
+      "factor": "Seasoned Closed Accounts",
+      "hex": "#428f4e",
+      "color": "green",
+      "page": 0,
+      "bbox": [
+        382,
+        403,
+        517,
+        419
+      ],
+      "spans": [
+        {
+          "text": "Seasoned Closed Accounts",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "canonical_key": "seasoned_closed_accounts--de9556a1be"
+    },
+    {
+      "factor": "Great Closed Rev Depth",
+      "hex": "#428f4e",
+      "color": "green",
+      "page": 0,
+      "bbox": [
+        382,
+        420,
+        502,
+        436
+      ],
+      "spans": [
+        {
+          "text": "Great Closed Rev Depth",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "canonical_key": "great_closed_rev_depth--01b74bb769"
+    },
+    {
+      "factor": "3+ Closed Rev Accnts",
+      "hex": "#428f4e",
+      "color": "green",
+      "page": 0,
+      "bbox": [
+        382,
+        437,
+        491,
+        453
+      ],
+      "spans": [
+        {
+          "text": "3+ Closed Rev Accnts",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "canonical_key": "3_closed_rev_accnts--b607705a41"
+    },
+    {
+      "factor": "Closed Accnts Over 10k",
+      "hex": "#428f4e",
+      "color": "green",
+      "page": 0,
+      "bbox": [
+        382,
+        454,
+        500,
+        470
+      ],
+      "spans": [
+        {
+          "text": "Closed Accnts Over 10k",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "canonical_key": "closed_accnts_over_10k--f836399f79"
+    },
+    {
+      "factor": "Paid Off 200k+ RE/RE",
+      "hex": "#428f4e",
+      "color": "green",
+      "page": 0,
+      "bbox": [
+        382,
+        471,
+        492,
+        487
+      ],
+      "spans": [
+        {
+          "text": "Paid Off 200k+ RE/RE",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "canonical_key": "paid_off_200k_re_re--737322e983"
+    },
+    {
+      "factor": "No Open Mortgage",
+      "hex": "#212529",
+      "color": "black",
+      "page": 0,
+      "bbox": [
+        382,
+        488,
+        476,
+        504
+      ],
+      "spans": [
+        {
+          "text": "No Open Mortgage",
+          "rgb": [
+            33,
+            37,
+            41
+          ],
+          "hex": "#212529"
+        }
+      ],
+      "canonical_key": "no_open_mortgage--ebe5b24987"
+    },
+    {
+      "factor": "No Rev Acct Open 10K 2yr",
+      "hex": "#212529",
+      "color": "black",
+      "page": 0,
+      "bbox": [
+        382,
+        505,
+        514,
+        521
+      ],
+      "spans": [
+        {
+          "text": "No Rev Acct Open 10K 2yr",
+          "rgb": [
+            33,
+            37,
+            41
+          ],
+          "hex": "#212529"
+        }
+      ],
+      "canonical_key": "no_rev_acct_open_10k_2yr--52bc04a72c"
+    }
+  ],
+  "red_credit_factors_count": 9,
+  "green_credit_factors_count": 10,
+  "black_credit_factors_count": 2,
+  "source": "data/pdf_analysis/user_724_credit_summary_2025-09-01_104132.pdf",
+  "filename": "user_724_credit_summary_2025-09-01_104132.pdf",
+  "inquiries_lt6mo_bbox": [
+    541,
+    95,
+    561,
+    107
+  ],
+  "inquiries_lt6mo_page": 2,
+  "inquiries_lt6mo_spans": [
+    {
+      "text": "2022",
+      "rgb": [
+        33,
+        37,
+        41
+      ],
+      "hex": "#212529"
+    }
+  ]
+}

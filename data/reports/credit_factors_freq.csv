@@ -1,0 +1,971 @@
+canonical_key,count,example_text,avg_amount_found
+No Open Mortgage,370,No Open Mortgage,
+No Rev Acct Open 10K 2yr,351,No Rev Acct Open 10K 2yr,10.0
+Seasoned Closed Accounts,300,Seasoned Closed Accounts,
+No Closed Rev Depth,278,No Closed Rev Depth,
+Ok Open Rev Depth,271,Ok Open Rev Depth,
+3+ Closed Rev Accnts,241,3+ Closed Rev Accnts,3.0
+Avg Age Open,191,Avg Age Open,
+No Open Rev Credit Lines,183,No Open Rev Credit Lines,
+Past Due Not Late,181,Past Due Not Late,
+Total Rev Usage > 90%,148,Total Rev Usage > 90%,90.0
+Too Few Open Rev Accounts,140,Too Few Open Rev Accounts,
+Less than 5 yrs,138,Less than 5 yrs,5.0
+No Open 1k+ Lines,102,No Open 1k+ Lines,1.0
+1 Chrgd Off Rev Acct,93,1 Chrgd Off Rev Acct,1.0
+Good Closed Rev Depth,93,Good Closed Rev Depth,
+No 3k+ Lines,87,No 3k+ Lines,3.0
+1 Over Limit Accnt,82,1 Over Limit Accnt,1.0
+1 Inq Last 4 Mo,78,1 Inq Last 4 Mo,1.0
+Paid Off 200k+ RE/RE,78,Paid Off 200k+ RE/RE,200.0
+Closed Accnts Over 10k,69,Closed Accnts Over 10k,10.0
+1 Charged Off Accts,67,1 Charged Off Accts,1.0
+No 7.5k+ Lines,64,No 7.5k+ Lines,7.5
+No 5k+ Lines,64,No 5k+ Lines,5.0
+1+ Closed Rev Accnts,64,1+ Closed Rev Accnts,1.0
+Great Closed Rev Depth,61,Great Closed Rev Depth,
+1 Unpaid Collection,61,1 Unpaid Collection,1.0
+Existing Open Mortgage,60,Existing Open Mortgage,
+Accounts Too New,58,Accounts Too New,
+1 Total Inq 0-2 Mo,56,1 Total Inq 0-2 Mo,1.0
+1 Inq last 2-4 Mo,55,1 Inq last 2-4 Mo,1.0
+1 Total Inq 2-4 Mo,55,1 Total Inq 2-4 Mo,1.0
+Total Rev Usage > 75%,54,Total Rev Usage > 75%,75.0
+7k+ line for 4+yrs,53,7k+ line for 4+yrs,7.0
+Total Rev Usage > 55%,50,Total Rev Usage > 55%,55.0
+2+ Closed Rev Accnts,48,2+ Closed Rev Accnts,2.0
+2 Over Limit Accnt,48,2 Over Limit Accnt,2.0
+Closed Accnts Over 5k,47,Closed Accnts Over 5k,5.0
+Light Open Rev Depth,46,Light Open Rev Depth,
+1 RE Late in 0-3 mo,41,1 RE Late in 0-3 mo,1.0
+1 Charged Off Acct,41,1 Charged Off Acct,1.0
+1 Inqs Fall Off In 30 Days,40,1 Inqs Fall Off In 30 Days,1.0
+1 Total Inqs 5-6 mo,40,1 Total Inqs 5-6 mo,1.0
+2 Chrgd Off Rev Accts,38,2 Chrgd Off Rev Accts,2.0
+1 Rev Late in 2-4 yrs,38,1 Rev Late in 2-4 yrs,1.0
+Closed Accnts Over 7.5k,38,Closed Accnts Over 7.5k,7.5
+7k+ line for 12+yrs,38,7k+ line for 12+yrs,7.0
+8+ Rev Accnts with Balances,37,8+ Rev Accnts with Balances,8.0
+Light Closed Rev Depth,34,Light Closed Rev Depth,
+Total Rev Usage > 40%,33,Total Rev Usage > 40%,40.0
+1 Inq Last 4-5 mo,33,1 Inq Last 4-5 mo,1.0
+1 Total Inqs 4-5 mo,33,1 Total Inqs 4-5 mo,1.0
+Military Affiliated,31,Military Affiliated,
+2 Unpaid Collection(s),30,2 Unpaid Collection(s),2.0
+6+ Closed RE Accounts,29,6+ Closed RE Accounts,6.0
+Paid Off 150k+ RE/RE,29,Paid Off 150k+ RE/RE,150.0
+2 Inq Last 4 Mo,28,2 Inq Last 4 Mo,2.0
+1 Rev Late in 6-12 mo,28,1 Rev Late in 6-12 mo,1.0
+2 Charged Off Accts,27,2 Charged Off Accts,2.0
+1 Rev Late in 12-24 mo,27,1 Rev Late in 12-24 mo,1.0
+1 Too Many Retail Accounts,26,1 Too Many Retail Accounts,1.0
+Ok Closed Rev Depth,26,Ok Closed Rev Depth,
+Paid Off 100k+ RE/RE,25,Paid Off 100k+ RE/RE,100.0
+1 Rev Late in 0-3 mo,24,1 Rev Late in 0-3 mo,1.0
+1 RE Late in 2-4 yrs,23,1 RE Late in 2-4 yrs,1.0
+2 Rev Lates in 2-4 yrs,23,2 Rev Lates in 2-4 yrs,2.0
+3 Over Limit Accnt,22,3 Over Limit Accnt,3.0
+3 Unpaid Collection(s),22,3 Unpaid Collection(s),3.0
+7k+ line for 10+yrs,21,7k+ line for 10+yrs,7.0
+7k+ line for 8+yrs,20,7k+ line for 8+yrs,7.0
+8+ Closed RE Accounts,20,8+ Closed RE Accounts,8.0
+1 Paid Collection,20,1 Paid Collection,1.0
+2 RE Lates in 2-4 yrs,19,2 RE Lates in 2-4 yrs,2.0
+BK w/ Neg Credit,19,BK w/ Neg Credit,
+1 RE Late in 4-6 mo,18,1 RE Late in 4-6 mo,1.0
+20k+ lines,18,20k+ lines,20.0
+3 RE Lates in 4-6 mo,18,3 RE Lates in 4-6 mo,3.0
+1 RE Late in 12-24 mo,17,1 RE Late in 12-24 mo,1.0
+No Revolving Accounts,17,No Revolving Accounts,
+1 RE Late in 6-12 mo,16,1 RE Late in 6-12 mo,1.0
+7k+ lines,16,7k+ lines,7.0
+3 Charged Off Accts,16,3 Charged Off Accts,3.0
+2 Inqs last 2-4 Mo,15,2 Inqs last 2-4 Mo,2.0
+2 Total Inq 2-4 Mo,15,2 Total Inq 2-4 Mo,2.0
+7+ Closed RE Accounts,15,7+ Closed RE Accounts,7.0
+2 RE Lates in 6-12 mo,15,2 RE Lates in 6-12 mo,2.0
+1 Rev Late in 4-6 mo,15,1 Rev Late in 4-6 mo,1.0
+Fraud Alert,15,Fraud Alert,
+3 Chrgd Off Rev Accts,14,3 Chrgd Off Rev Accts,3.0
+2 Inqs last 2 Months,14,2 Inqs last 2 Months,2.0
+2 Total Inq 0-2 Mo,14,2 Total Inq 0-2 Mo,2.0
+10k+ lines,13,10k+ lines,10.0
+3 Rev Lates in 12-24 mo,13,3 Rev Lates in 12-24 mo,3.0
+3 Inq Last 4 Mo,13,3 Inq Last 4 Mo,3.0
+15k+ lines,13,15k+ lines,15.0
+1 Charged Off Acct 2-4,12,1 Charged Off Acct 2-4,1.0
+3 Rev Lates in 2-4 yrs,12,3 Rev Lates in 2-4 yrs,3.0
+4 Over Limit Accnt,12,4 Over Limit Accnt,4.0
+12k+ lines,11,12k+ lines,12.0
+3 RE Lates in 6-12 mo,11,3 RE Lates in 6-12 mo,3.0
+4 Rev Lates in 2-4 yrs,11,4 Rev Lates in 2-4 yrs,4.0
+C-7/11 BK in Last 7 yrs,11,C-7/11 BK in Last 7 yrs,-7.0
+2 RE Lates in 0-3 mo,11,2 RE Lates in 0-3 mo,2.0
+5 Over Limit Accnt,11,5 Over Limit Accnt,5.0
+1 RE Late in 4+ yrs,11,1 RE Late in 4+ yrs,1.0
+2 RE Lates in 4-6 mo,11,2 RE Lates in 4-6 mo,2.0
+4 Unpaid Collection(s),10,4 Unpaid Collection(s),4.0
+4 Chrgd Off Rev Accts,10,4 Chrgd Off Rev Accts,4.0
+2 Rev Lates in 12-24 mo,10,2 Rev Lates in 12-24 mo,2.0
+Drop Bad Auth User (CAPITAL ONE BANK US,10,Drop Bad Auth User (CAPITAL ONE BANK US,
+5 Rev Lates in 2-4 yrs,9,5 Rev Lates in 2-4 yrs,5.0
+2 Rev Lates in 6-12 mo,9,2 Rev Lates in 6-12 mo,2.0
+3 RE Lates in 2-4 yrs,9,3 RE Lates in 2-4 yrs,3.0
+4 Rev Lates in 12-24 mo,9,4 Rev Lates in 12-24 mo,4.0
+Drop Bad Auth User (JPMCB CARD SERVICES,9,Drop Bad Auth User (JPMCB CARD SERVICES,
+2 Inqs Fall Off In 30 Days,9,2 Inqs Fall Off In 30 Days,2.0
+2 Total Inqs 5-6 mo,9,2 Total Inqs 5-6 mo,2.0
+3 Rev Lates in 0-3 mo,8,3 Rev Lates in 0-3 mo,3.0
+12 RE Lates in 12-24 mo,8,12 RE Lates in 12-24 mo,12.0
+1 Chrgd Off RE Acct,8,1 Chrgd Off RE Acct,1.0
+2 RE Late in 12-24 mo,8,2 RE Late in 12-24 mo,2.0
+5 Charged Off Accts,8,5 Charged Off Accts,5.0
+4 Charged Off Accts,8,4 Charged Off Accts,4.0
+Light Closed RevDepth,8,Light Closed RevDepth,
+8+ New Accnts Last 2yrs,7,8+ New Accnts Last 2yrs,8.0
+5 Rev Lates in 12-24 mo,7,5 Rev Lates in 12-24 mo,5.0
+4 Rev Lates in 6-12 mo,7,4 Rev Lates in 6-12 mo,4.0
+11+ Closed RE Accounts,7,11+ Closed RE Accounts,11.0
+1 Rev Late in 4+ yrs,7,1 Rev Late in 4+ yrs,1.0
+5 Chrgd Off Rev Accts,7,5 Chrgd Off Rev Accts,5.0
+2 Rev Lates in 0-3 mo,7,2 Rev Lates in 0-3 mo,2.0
+Rev Bal > $70 000,7,Rev Bal > $70 000,70000.0
+2 RE Lates in 4+ yrs,7,2 RE Lates in 4+ yrs,2.0
+C-13 BK in Last 6yrs,7,C-13 BK in Last 6yrs,-13.0
+6 RE Lates in 2-4 yrs,7,6 RE Lates in 2-4 yrs,6.0
+6 RE Lates in 6-12 mo,6,6 RE Lates in 6-12 mo,6.0
+9+ Closed RE Accounts,6,9+ Closed RE Accounts,9.0
+12+ Closed RE Accounts,6,12+ Closed RE Accounts,12.0
+2 Rev Lates in 4-6 mo,6,2 Rev Lates in 4-6 mo,2.0
+3 Rev Lates in 6-12 mo,6,3 Rev Lates in 6-12 mo,3.0
+Drop Bad Auth User (CITICARDS CBNA),6,Drop Bad Auth User (CITICARDS CBNA),
+2 New Accnts Last 60 Days,6,2 New Accnts Last 60 Days,2.0
+4 RE Lates in 4+ yrs,6,4 RE Lates in 4+ yrs,4.0
+2 Rev Lates in 4+ yrs,6,2 Rev Lates in 4+ yrs,2.0
+3 Inqs last 2 Months,6,3 Inqs last 2 Months,3.0
+3 Total Inq 0-2 Mo,6,3 Total Inq 0-2 Mo,3.0
+3 RE Lates in 12-24 mo,6,3 RE Lates in 12-24 mo,3.0
+5 RE Lates in 12-24 mo,6,5 RE Lates in 12-24 mo,5.0
+4 RE Lates in 4-6 mo,6,4 RE Lates in 4-6 mo,4.0
+4 RE Lates in 6-12 mo,5,4 RE Lates in 6-12 mo,4.0
+3 Rev Lates in 4-6 mo,5,3 Rev Lates in 4-6 mo,3.0
+Current Lates (CAPITAL ONE BANK USA),5,Current Lates (CAPITAL ONE BANK USA),
+Current Lates (CREDIT ONE BANK),5,Current Lates (CREDIT ONE BANK),
+10+ Closed RE Accounts,5,10+ Closed RE Accounts,10.0
+6 Chrgd Off Rev Accts,5,6 Chrgd Off Rev Accts,6.0
+5 RE Lates in 6-12 mo,5,5 RE Lates in 6-12 mo,5.0
+5 Inq Last 4 Mo,5,5 Inq Last 4 Mo,5.0
+14+ Closed RE Accounts,5,14+ Closed RE Accounts,14.0
+5 Unpaid Collection(s),5,5 Unpaid Collection(s),5.0
+Drop Bad Auth User (Bank of America),5,Drop Bad Auth User (Bank of America),
+Drop Bad Auth User (AMERICAN EXPRESS),5,Drop Bad Auth User (AMERICAN EXPRESS),
+Rev Bal > $50 000,5,Rev Bal > $50 000,50000.0
+6 RE Lates in 4-6 mo,4,6 RE Lates in 4-6 mo,6.0
+3 Inqs Fall Off In 30 Days,4,3 Inqs Fall Off In 30 Days,3.0
+3 Total Inqs 5-6 mo,4,3 Total Inqs 5-6 mo,3.0
+6 Rev Lates in 6-12 mo,4,6 Rev Lates in 6-12 mo,6.0
+5 Rev Lates in 0-3 mo,4,5 Rev Lates in 0-3 mo,5.0
+7 Rev Lates in 2-4 yrs,4,7 Rev Lates in 2-4 yrs,7.0
+6 RE Lates in 12-24 mo,4,6 RE Lates in 12-24 mo,6.0
+Rev Bal > $60 000,4,Rev Bal > $60 000,60000.0
+C-7/11 BK in Last 9yrs,4,C-7/11 BK in Last 9yrs,-7.0
+9 RE Lates in 6-12 mo,4,9 RE Lates in 6-12 mo,9.0
+10 RE Lates in 2-4 yrs,4,10 RE Lates in 2-4 yrs,10.0
+2 Too Many Retail Accounts,4,2 Too Many Retail Accounts,2.0
+8 Rev Lates in 2-4 yrs,4,8 Rev Lates in 2-4 yrs,8.0
+4 RE Lates in 12-24 mo,4,4 RE Lates in 12-24 mo,4.0
+9 Rev Lates in 2-4 yrs,3,9 Rev Lates in 2-4 yrs,9.0
+4 Rev Lates in 0-3 mo,3,4 Rev Lates in 0-3 mo,4.0
+7 Rev Lates in 12-24 mo,3,7 Rev Lates in 12-24 mo,7.0
+11 RE Lates in 2-4 yrs,3,11 RE Lates in 2-4 yrs,11.0
+3 Inqs last 2-4 Mo,3,3 Inqs last 2-4 Mo,3.0
+3 Total Inq 2-4 Mo,3,3 Total Inq 2-4 Mo,3.0
+6 Charged Off Accts,3,6 Charged Off Accts,6.0
+In Credit Counseling,3,In Credit Counseling,
+6 Rev Lates in 2-4 yrs,3,6 Rev Lates in 2-4 yrs,6.0
+3 Rev Lates in 4+ yrs,3,3 Rev Lates in 4+ yrs,3.0
+14 RE Lates in 2-4 yrs,3,14 RE Lates in 2-4 yrs,14.0
+3 RE Lates in 0-3 mo,3,3 RE Lates in 0-3 mo,3.0
+4 Rev Lates in 4+ yrs,3,4 Rev Lates in 4+ yrs,4.0
+6 Over Limit Accnt,3,6 Over Limit Accnt,6.0
+5 Inqs last 2 Months,3,5 Inqs last 2 Months,5.0
+5 Total Inq 0-2 Mo,3,5 Total Inq 0-2 Mo,5.0
+13 Rev Lates in 2-4 yrs,3,13 Rev Lates in 2-4 yrs,13.0
+7 RE Lates in 2-4 yrs,3,7 RE Lates in 2-4 yrs,7.0
+3 Inq Last 4-5 mo,3,3 Inq Last 4-5 mo,3.0
+3 Total Inqs 4-5 mo,3,3 Total Inqs 4-5 mo,3.0
+8 RE Lates in 2-4 yrs,3,8 RE Lates in 2-4 yrs,8.0
+4 RE Lates in 2-4 yrs,3,4 RE Lates in 2-4 yrs,4.0
+13+ Closed RE Accounts,3,13+ Closed RE Accounts,13.0
+4 Inq Last 4 Mo,3,4 Inq Last 4 Mo,4.0
+4 Inqs last 2 Months,3,4 Inqs last 2 Months,4.0
+4 Total Inq 0-2 Mo,3,4 Total Inq 0-2 Mo,4.0
+Pay $248 so Accts < 40%,2,Pay $248 so Accts < 40%,248.0
+11 RE Lates in 12-24 mo,2,11 RE Lates in 12-24 mo,11.0
+13 RE Lates in 2-4 yrs,2,13 RE Lates in 2-4 yrs,13.0
+9 RE Lates in 2-4 yrs,2,9 RE Lates in 2-4 yrs,9.0
+6 Rev Lates in 4-6 mo,2,6 Rev Lates in 4-6 mo,6.0
+Current Lates (SYNCB/PAYPAL),2,Current Lates (SYNCB/PAYPAL),
+5 Rev Lates in 6-12 mo,2,5 Rev Lates in 6-12 mo,5.0
+16 Rev Lates in 2-4 yrs,2,16 Rev Lates in 2-4 yrs,16.0
+1 Open Collection,2,1 Open Collection,1.0
+7 Unpaid Collection(s),2,7 Unpaid Collection(s),7.0
+11 Rev Lates in 2-4 yrs,2,11 Rev Lates in 2-4 yrs,11.0
+19 RE Lates in 2-4 yrs,2,19 RE Lates in 2-4 yrs,19.0
+Wait for 6yr C-13 BK to be 7 yrs,2,Wait for 6yr C-13 BK to be 7 yrs,6.0
+Pay $331 so Accts < 40%,2,Pay $331 so Accts < 40%,331.0
+$672 Unpaid Collection(s),2,$672 Unpaid Collection(s),672.0
+12 Rev Lates in 2-4 yrs,2,12 Rev Lates in 2-4 yrs,12.0
+$672 Unpaid Collections,2,$672 Unpaid Collections,672.0
+Current Lates (CREDIT ACCEPTANCE CO),2,Current Lates (CREDIT ACCEPTANCE CO),
+10 Over Limit Accnt,2,10 Over Limit Accnt,10.0
+9 Unpaid Collection(s),2,9 Unpaid Collection(s),9.0
+32 RE Lates in 2-4 yrs,2,32 RE Lates in 2-4 yrs,32.0
+9 RE Lates in 4+ yrs,2,9 RE Lates in 4+ yrs,9.0
+2 Inq Last 4-5 mo,2,2 Inq Last 4-5 mo,2.0
+2 Total Inqs 4-5 mo,2,2 Total Inqs 4-5 mo,2.0
+7 Over Limit Accnt,2,7 Over Limit Accnt,7.0
+12 RE Lates in 2-4 yrs,2,12 RE Lates in 2-4 yrs,12.0
+$1915 Unpaid Collections,2,$1915 Unpaid Collections,191.0
+3 New Accnts Last 60 Days,2,3 New Accnts Last 60 Days,3.0
+6 Rev Lates in 4+ yrs,2,6 Rev Lates in 4+ yrs,6.0
+6 Rev Lates in 0-3 mo,2,6 Rev Lates in 0-3 mo,6.0
+Pay $2904 so Accts < 40%,2,Pay $2904 so Accts < 40%,290.0
+7 Chrgd Off Rev Accts,2,7 Chrgd Off Rev Accts,7.0
+15+ Closed RE Accounts,2,15+ Closed RE Accounts,15.0
+$647 Unpaid Collection(s),2,$647 Unpaid Collection(s),647.0
+7 RE Lates in 12-24 mo,2,7 RE Lates in 12-24 mo,7.0
+5 Rev Lates in 4-6 mo,2,5 Rev Lates in 4-6 mo,5.0
+8 RE Lates in 12-24 mo,2,8 RE Lates in 12-24 mo,8.0
+6 Unpaid Collection(s),2,6 Unpaid Collection(s),6.0
+$200 Unpaid 1 Collection,2,$200 Unpaid 1 Collection,200.0
+5 Rev Lates in 4+ yrs,2,5 Rev Lates in 4+ yrs,5.0
+3 RE Lates in 4+ yrs,2,3 RE Lates in 4+ yrs,3.0
+In Credit Counseling?,2,In Credit Counseling?,
+10 Rev Lates in 2-4 yrs,2,10 Rev Lates in 2-4 yrs,10.0
+Pay $1998 so Accts < 40%,2,Pay $1998 so Accts < 40%,199.0
+2 Charged Off Accts 2-4,2,2 Charged Off Accts 2-4,2.0
+Drop Bad Auth User (DISCOVER CARD),2,Drop Bad Auth User (DISCOVER CARD),
+12 Rev Lates in 4-6 mo,2,12 Rev Lates in 4-6 mo,12.0
+Current Lates (JPMCB CARD SERVICES  and,2,Current Lates (JPMCB CARD SERVICES  and,
+Current Lates (SYNCB/VENMO),2,Current Lates (SYNCB/VENMO),
+Drop Bad Auth User (WELLS FARGO CARD S,2,Drop Bad Auth User (WELLS FARGO CARD S,
+5 RE Lates in 2-4 yrs,2,5 RE Lates in 2-4 yrs,5.0
+Drop Bad Auth User (SYNCB/LOWES),2,Drop Bad Auth User (SYNCB/LOWES),
+4 RE Lates in 0-3 mo,2,4 RE Lates in 0-3 mo,4.0
+Drop Bad Auth User (AMERICAN EXPRESS  a,2,Drop Bad Auth User (AMERICAN EXPRESS  a,
+$18314 Unpaid Collection(s),1,$18314 Unpaid Collection(s),183.0
+Pay $13966 so Accts < 40%,1,Pay $13966 so Accts < 40%,139.0
+Pay $1349 so Accts < 40%,1,Pay $1349 so Accts < 40%,134.0
+Pay $2370 so Accts < 40%,1,Pay $2370 so Accts < 40%,237.0
+$291 Unpaid 2 Collection,1,$291 Unpaid 2 Collection,291.0
+$3711 Unpaid Collection(s),1,$3711 Unpaid Collection(s),371.0
+Pay $1927 so Accts < 40%,1,Pay $1927 so Accts < 40%,192.0
+Current Lates (PENNYMAC LOAN SERVIC),1,Current Lates (PENNYMAC LOAN SERVIC),
+Pay $236 so Accts < 40%,1,Pay $236 so Accts < 40%,236.0
+$276 Unpaid 1 Collection,1,$276 Unpaid 1 Collection,276.0
+Pay $2678 so Accts < 40%,1,Pay $2678 so Accts < 40%,267.0
+$2209 Unpaid Collection(s),1,$2209 Unpaid Collection(s),220.0
+Pay $2994 so Accts < 40%,1,Pay $2994 so Accts < 40%,299.0
+$632 Unpaid Collection(s),1,$632 Unpaid Collection(s),632.0
+66 RE Lates in 2-4 yrs,1,66 RE Lates in 2-4 yrs,66.0
+$1191 Unpaid Collections,1,$1191 Unpaid Collections,119.0
+Current Lates (CAPITAL ONE BANK USA  JPM,1,Current Lates (CAPITAL ONE BANK USA  JPM,
+Pay $1514 so Accts < 40%,1,Pay $1514 so Accts < 40%,151.0
+Pay $2909 so Accts < 40%,1,Pay $2909 so Accts < 40%,290.0
+Pay $12253 so Accts < 40%,1,Pay $12253 so Accts < 40%,122.0
+Pay $17080 so Accts < 40%,1,Pay $17080 so Accts < 40%,170.0
+$507 Unpaid Collection(s),1,$507 Unpaid Collection(s),507.0
+Pay $3047 so Accts < 40%,1,Pay $3047 so Accts < 40%,304.0
+$2610 Unpaid Collections,1,$2610 Unpaid Collections,261.0
+8 RE Lates in 4+ yrs,1,8 RE Lates in 4+ yrs,8.0
+Pay $24116 so Accts < 40%,1,Pay $24116 so Accts < 40%,241.0
+Pay $1284 so Accts < 40%,1,Pay $1284 so Accts < 40%,128.0
+$10308 Unpaid Collection(s),1,$10308 Unpaid Collection(s),103.0
+$10389 Unpaid Collections,1,$10389 Unpaid Collections,103.0
+$6568 Unpaid Collection(s),1,$6568 Unpaid Collection(s),656.0
+Pay $4898 so Accts < 40%,1,Pay $4898 so Accts < 40%,489.0
+Pay $3272 so Accts < 40%,1,Pay $3272 so Accts < 40%,327.0
+$9138 Unpaid Collection(s),1,$9138 Unpaid Collection(s),913.0
+$10505 Unpaid Collections,1,$10505 Unpaid Collections,105.0
+$1197 Unpaid Collection(s),1,$1197 Unpaid Collection(s),119.0
+Pay $360 so Accts < 40%,1,Pay $360 so Accts < 40%,360.0
+$8327 Unpaid Collections,1,$8327 Unpaid Collections,832.0
+$3774 Unpaid Collection(s),1,$3774 Unpaid Collection(s),377.0
+Pay $4975 so Accts < 40%,1,Pay $4975 so Accts < 40%,497.0
+26 Rev Lates in 2-4 yrs,1,26 Rev Lates in 2-4 yrs,26.0
+Drop Bad Auth User (CAPITAL ONE/CABELAS,1,Drop Bad Auth User (CAPITAL ONE/CABELAS,
+$2777 Unpaid Collection(s),1,$2777 Unpaid Collection(s),277.0
+Pay $365 so Accts < 40%,1,Pay $365 so Accts < 40%,365.0
+$2670 Unpaid Collections,1,$2670 Unpaid Collections,267.0
+$9123 Unpaid Collection(s),1,$9123 Unpaid Collection(s),912.0
+Pay $4323 so Accts < 40%,1,Pay $4323 so Accts < 40%,432.0
+$12354 Unpaid Collections,1,$12354 Unpaid Collections,123.0
+46 RE Lates in 2-4 yrs,1,46 RE Lates in 2-4 yrs,46.0
+$316 Unpaid Collection(s),1,$316 Unpaid Collection(s),316.0
+Pay $727 so Accts < 40%,1,Pay $727 so Accts < 40%,727.0
+$754 Unpaid Collections,1,$754 Unpaid Collections,754.0
+Pay $5034 so Accts < 40%,1,Pay $5034 so Accts < 40%,503.0
+$1934 Unpaid Collection(s),1,$1934 Unpaid Collection(s),193.0
+Pay $1334 so Accts < 40%,1,Pay $1334 so Accts < 40%,133.0
+$158 Unpaid 1 Collection,1,$158 Unpaid 1 Collection,158.0
+$10260 Unpaid Collection(s),1,$10260 Unpaid Collection(s),102.0
+Pay $3490 so Accts < 40%,1,Pay $3490 so Accts < 40%,349.0
+$75 Unpaid 1 Collection,1,$75 Unpaid 1 Collection,75.0
+$2513 Unpaid Collection(s),1,$2513 Unpaid Collection(s),251.0
+Pay $6520 so Accts < 40%,1,Pay $6520 so Accts < 40%,652.0
+$19972 Unpaid Collection(s),1,$19972 Unpaid Collection(s),199.0
+Pay $5686 so Accts < 40%,1,Pay $5686 so Accts < 40%,568.0
+$120 Unpaid 1 Collection,1,$120 Unpaid 1 Collection,120.0
+Pay $6446 so Accts < 40%,1,Pay $6446 so Accts < 40%,644.0
+Pay $1451 so Accts < 40%,1,Pay $1451 so Accts < 40%,145.0
+Pay $305 so Accts < 40%,1,Pay $305 so Accts < 40%,305.0
+$62 Unpaid 3 Collection,1,$62 Unpaid 3 Collection,62.0
+$4347 Unpaid Collection(s),1,$4347 Unpaid Collection(s),434.0
+Pay $3627 so Accts < 40%,1,Pay $3627 so Accts < 40%,362.0
+$2922 Unpaid Collections,1,$2922 Unpaid Collections,292.0
+Pay $194 so Accts < 40%,1,Pay $194 so Accts < 40%,194.0
+$9866 Unpaid Collection(s),1,$9866 Unpaid Collection(s),986.0
+$587 Unpaid Collections,1,$587 Unpaid Collections,587.0
+Pay $3585 so Accts < 40%,1,Pay $3585 so Accts < 40%,358.0
+Pay $34214 so Accts < 40%,1,Pay $34214 so Accts < 40%,342.0
+Drop Bad Auth User (DISCOVER CARD  and S,1,Drop Bad Auth User (DISCOVER CARD  and S,
+$991 Unpaid Collections,1,$991 Unpaid Collections,991.0
+$408 Unpaid Collection(s),1,$408 Unpaid Collection(s),408.0
+$408 Unpaid 1 Collection,1,$408 Unpaid 1 Collection,408.0
+$300 Unpaid Collection(s),1,$300 Unpaid Collection(s),300.0
+$24703 Unpaid Collections,1,$24703 Unpaid Collections,247.0
+Pay $2014 so Accts < 40%,1,Pay $2014 so Accts < 40%,201.0
+$281 Unpaid 1 Collection,1,$281 Unpaid 1 Collection,281.0
+$1159 Unpaid Collection(s),1,$1159 Unpaid Collection(s),115.0
+7 RE Lates in 6-12 mo,1,7 RE Lates in 6-12 mo,7.0
+$440 Unpaid 1 Collection,1,$440 Unpaid 1 Collection,440.0
+13 Charged Off Accts,1,13 Charged Off Accts,13.0
+14 Unpaid Collection(s),1,14 Unpaid Collection(s),14.0
+$21544 Unpaid Collection(s),1,$21544 Unpaid Collection(s),215.0
+Pay $9281 so Accts < 40%,1,Pay $9281 so Accts < 40%,928.0
+12 Chrgd Off Rev Accts,1,12 Chrgd Off Rev Accts,12.0
+$11900 Unpaid Collections,1,$11900 Unpaid Collections,119.0
+$1198 Unpaid Collection(s),1,$1198 Unpaid Collection(s),119.0
+Pay $1062 so Accts < 40%,1,Pay $1062 so Accts < 40%,106.0
+$26770 Unpaid Collections,1,$26770 Unpaid Collections,267.0
+Pay $80 so Accts < 40%,1,Pay $80 so Accts < 40%,80.0
+$13537 Unpaid Collection(s),1,$13537 Unpaid Collection(s),135.0
+Pay $1339 so Accts < 40%,1,Pay $1339 so Accts < 40%,133.0
+$1411 Unpaid Collections,1,$1411 Unpaid Collections,141.0
+$27357 Unpaid Collection(s),1,$27357 Unpaid Collection(s),273.0
+9 Rev Lates in 12-24 mo,1,9 Rev Lates in 12-24 mo,9.0
+Pay $4759 so Accts < 40%,1,Pay $4759 so Accts < 40%,475.0
+$2101 Unpaid Collections,1,$2101 Unpaid Collections,210.0
+10 Charged Off Accts,1,10 Charged Off Accts,10.0
+$15062 Unpaid Collection(s),1,$15062 Unpaid Collection(s),150.0
+Pay $4820 so Accts < 40%,1,Pay $4820 so Accts < 40%,482.0
+23 Rev Lates in 2-4 yrs,1,23 Rev Lates in 2-4 yrs,23.0
+$8120 Unpaid Collections,1,$8120 Unpaid Collections,812.0
+Pay $2186 so Accts < 40%,1,Pay $2186 so Accts < 40%,218.0
+$24246 Unpaid Collection(s),1,$24246 Unpaid Collection(s),242.0
+Pay $16542 so Accts < 40%,1,Pay $16542 so Accts < 40%,165.0
+13 RE Lates in 12-24 mo,1,13 RE Lates in 12-24 mo,13.0
+$6956 Unpaid Collection(s),1,$6956 Unpaid Collection(s),695.0
+$3349 Unpaid Collections,1,$3349 Unpaid Collections,334.0
+$1297 Unpaid Collection(s),1,$1297 Unpaid Collection(s),129.0
+Pay $961 so Accts < 40%,1,Pay $961 so Accts < 40%,961.0
+$576 Unpaid Collections,1,$576 Unpaid Collections,576.0
+$42494 Unpaid Collection(s),1,$42494 Unpaid Collection(s),424.0
+$42494 Unpaid Collections,1,$42494 Unpaid Collections,424.0
+$704 Unpaid Collection(s),1,$704 Unpaid Collection(s),704.0
+$704 Unpaid Collections,1,$704 Unpaid Collections,704.0
+$6310 Unpaid Collection(s),1,$6310 Unpaid Collection(s),631.0
+Pay $1742 so Accts < 40%,1,Pay $1742 so Accts < 40%,174.0
+$4019 Unpaid Collections,1,$4019 Unpaid Collections,401.0
+$17637 Unpaid Collection(s),1,$17637 Unpaid Collection(s),176.0
+Pay $986 so Accts < 40%,1,Pay $986 so Accts < 40%,986.0
+$7643 Unpaid Collection(s),1,$7643 Unpaid Collection(s),764.0
+Pay $5691 so Accts < 40%,1,Pay $5691 so Accts < 40%,569.0
+$16320 Unpaid Collection(s),1,$16320 Unpaid Collection(s),163.0
+Pay $12355 so Accts < 40%,1,Pay $12355 so Accts < 40%,123.0
+8 Chrgd Off Rev Accts,1,8 Chrgd Off Rev Accts,8.0
+$3029 Unpaid Collections,1,$3029 Unpaid Collections,302.0
+Drop Bad Auth User (BEST BUY/CBNA  and CO,1,Drop Bad Auth User (BEST BUY/CBNA  and CO,
+$19799 Unpaid Collection(s),1,$19799 Unpaid Collection(s),197.0
+$3759 Unpaid Collections,1,$3759 Unpaid Collections,375.0
+$7638 Unpaid Collections,1,$7638 Unpaid Collections,763.0
+$15986 Unpaid Collection(s),1,$15986 Unpaid Collection(s),159.0
+Pay $3628 so Accts < 40%,1,Pay $3628 so Accts < 40%,362.0
+$9013 Unpaid Collections,1,$9013 Unpaid Collections,901.0
+Pay $59 so Accts < 40%,1,Pay $59 so Accts < 40%,59.0
+$7224 Unpaid Collections,1,$7224 Unpaid Collections,722.0
+$8005 Unpaid Collection(s),1,$8005 Unpaid Collection(s),800.0
+Pay $8120 so Accts < 40%,1,Pay $8120 so Accts < 40%,812.0
+$1632 Unpaid Collections,1,$1632 Unpaid Collections,163.0
+Pay $7983 so Accts < 40%,1,Pay $7983 so Accts < 40%,798.0
+$2614 Unpaid Collections,1,$2614 Unpaid Collections,261.0
+$10510 Unpaid Collection(s),1,$10510 Unpaid Collection(s),105.0
+Pay $195 so Accts < 40%,1,Pay $195 so Accts < 40%,195.0
+$1832 Unpaid Collections,1,$1832 Unpaid Collections,183.0
+$38692 Unpaid Collection(s),1,$38692 Unpaid Collection(s),386.0
+Pay $1035 so Accts < 40%,1,Pay $1035 so Accts < 40%,103.0
+Pay $15728 so Accts < 40%,1,Pay $15728 so Accts < 40%,157.0
+$702 Unpaid Collection(s),1,$702 Unpaid Collection(s),702.0
+$702 Unpaid Collections,1,$702 Unpaid Collections,702.0
+$2979 Unpaid Collection(s),1,$2979 Unpaid Collection(s),297.0
+Pay $1390 so Accts < 40%,1,Pay $1390 so Accts < 40%,139.0
+$879 Unpaid Collections,1,$879 Unpaid Collections,879.0
+Pay $47765 so Accts < 40%,1,Pay $47765 so Accts < 40%,477.0
+Pay $30668 so Accts < 40%,1,Pay $30668 so Accts < 40%,306.0
+$6171 Unpaid Collection(s),1,$6171 Unpaid Collection(s),617.0
+Pay $22136 so Accts < 40%,1,Pay $22136 so Accts < 40%,221.0
+Drop Bad Auth User (BESTBUY/CBNA),1,Drop Bad Auth User (BESTBUY/CBNA),
+$7056 Unpaid Collection(s),1,$7056 Unpaid Collection(s),705.0
+Pay $1879 so Accts < 40%,1,Pay $1879 so Accts < 40%,187.0
+$4680 Unpaid Collections,1,$4680 Unpaid Collections,468.0
+$2865 Unpaid Collection(s),1,$2865 Unpaid Collection(s),286.0
+Pay $2265 so Accts < 40%,1,Pay $2265 so Accts < 40%,226.0
+Current Lates (UNITED WHOLESALE MOR),1,Current Lates (UNITED WHOLESALE MOR),
+Pay $9454 so Accts < 40%,1,Pay $9454 so Accts < 40%,945.0
+$142 Unpaid 1 Collection,1,$142 Unpaid 1 Collection,142.0
+$71175 Unpaid Collection(s),1,$71175 Unpaid Collection(s),711.0
+Pay $46820 so Accts < 40%,1,Pay $46820 so Accts < 40%,468.0
+$10198 Unpaid Collections,1,$10198 Unpaid Collections,101.0
+Pay $3133 so Accts < 40%,1,Pay $3133 so Accts < 40%,313.0
+$630 Unpaid Collection(s),1,$630 Unpaid Collection(s),630.0
+$630 Unpaid Collections,1,$630 Unpaid Collections,630.0
+$16021 Unpaid Collection(s),1,$16021 Unpaid Collection(s),160.0
+Pay $7777 so Accts < 40%,1,Pay $7777 so Accts < 40%,777.0
+$6318 Unpaid Collections,1,$6318 Unpaid Collections,631.0
+Pay $2393 so Accts < 40%,1,Pay $2393 so Accts < 40%,239.0
+$892 Unpaid Collections,1,$892 Unpaid Collections,892.0
+Pay $1392 so Accts < 40%,1,Pay $1392 so Accts < 40%,139.0
+11 Inq Last 4 Mo,1,11 Inq Last 4 Mo,11.0
+6 Inqs last 2-4 Mo,1,6 Inqs last 2-4 Mo,6.0
+6 Total Inq 2-4 Mo,1,6 Total Inq 2-4 Mo,6.0
+8 Inq Last 4 Mo,1,8 Inq Last 4 Mo,8.0
+8 Inqs last 2-4 Mo,1,8 Inqs last 2-4 Mo,8.0
+8 Total Inq 2-4 Mo,1,8 Total Inq 2-4 Mo,8.0
+$3975 Unpaid Collection(s),1,$3975 Unpaid Collection(s),397.0
+Pay $598 so Accts < 40%,1,Pay $598 so Accts < 40%,598.0
+$3106 Unpaid Collections,1,$3106 Unpaid Collections,310.0
+$6013 Unpaid Collection(s),1,$6013 Unpaid Collection(s),601.0
+Pay $312 so Accts < 40%,1,Pay $312 so Accts < 40%,312.0
+$669 Unpaid Collections,1,$669 Unpaid Collections,669.0
+6 Rev Lates in 12-24 mo,1,6 Rev Lates in 12-24 mo,6.0
+9 RE Lates in 12-24 mo,1,9 RE Lates in 12-24 mo,9.0
+$412 Unpaid Collection(s),1,$412 Unpaid Collection(s),412.0
+Pay $722 so Accts < 40%,1,Pay $722 so Accts < 40%,722.0
+20 RE Lates in 2-4 yrs,1,20 RE Lates in 2-4 yrs,20.0
+$1653 Unpaid Collections,1,$1653 Unpaid Collections,165.0
+$15463 Unpaid Collection(s),1,$15463 Unpaid Collection(s),154.0
+Pay $597 so Accts < 40%,1,Pay $597 so Accts < 40%,597.0
+$5149 Unpaid Collections,1,$5149 Unpaid Collections,514.0
+Drop Bad Auth User (FIRST PREMIER  and CR,1,Drop Bad Auth User (FIRST PREMIER  and CR,
+Pay $1987 so Accts < 40%,1,Pay $1987 so Accts < 40%,198.0
+$298 Unpaid 1 Collection,1,$298 Unpaid 1 Collection,298.0
+Pay $953 so Accts < 40%,1,Pay $953 so Accts < 40%,953.0
+$23946 Unpaid Collection(s),1,$23946 Unpaid Collection(s),239.0
+$3279 Unpaid Collections,1,$3279 Unpaid Collections,327.0
+$2050 Unpaid Collection(s),1,$2050 Unpaid Collection(s),205.0
+$1875 Unpaid Collections,1,$1875 Unpaid Collections,187.0
+Pay $1452 so Accts < 40%,1,Pay $1452 so Accts < 40%,145.0
+Pay $1604 so Accts < 40%,1,Pay $1604 so Accts < 40%,160.0
+$40 Unpaid Collection(s),1,$40 Unpaid Collection(s),40.0
+Pay $927 so Accts < 40%,1,Pay $927 so Accts < 40%,927.0
+12 Inq Last 4 Mo,1,12 Inq Last 4 Mo,12.0
+11 Inqs last 2 Months,1,11 Inqs last 2 Months,11.0
+11 Total Inq 0-2 Mo,1,11 Total Inq 0-2 Mo,11.0
+$279 Unpaid Collection(s),1,$279 Unpaid Collection(s),279.0
+Current Lates (NORTHSIDE AUTO SALES),1,Current Lates (NORTHSIDE AUTO SALES),
+$279 Unpaid 1 Collection,1,$279 Unpaid 1 Collection,279.0
+$5987 Unpaid Collection(s),1,$5987 Unpaid Collection(s),598.0
+Pay $2760 so Accts < 40%,1,Pay $2760 so Accts < 40%,276.0
+$3386 Unpaid Collections,1,$3386 Unpaid Collections,338.0
+16 RE Lates in 2-4 yrs,1,16 RE Lates in 2-4 yrs,16.0
+$5167 Unpaid Collection(s),1,$5167 Unpaid Collection(s),516.0
+Pay $3447 so Accts < 40%,1,Pay $3447 so Accts < 40%,344.0
+$4648 Unpaid Collections,1,$4648 Unpaid Collections,464.0
+Pay $3143 so Accts < 40%,1,Pay $3143 so Accts < 40%,314.0
+$535 Unpaid Collections,1,$535 Unpaid Collections,535.0
+$1055 Unpaid Collections,1,$1055 Unpaid Collections,105.0
+16+ Closed RE Accounts,1,16+ Closed RE Accounts,16.0
+Pay $5800 so Accts < 40%,1,Pay $5800 so Accts < 40%,580.0
+9 Charged Off Accts,1,9 Charged Off Accts,9.0
+$13586 Unpaid Collection(s),1,$13586 Unpaid Collection(s),135.0
+Pay $1877 so Accts < 40%,1,Pay $1877 so Accts < 40%,187.0
+$7873 Unpaid Collections,1,$7873 Unpaid Collections,787.0
+Drop Bad Auth User (FIRST PREMIER),1,Drop Bad Auth User (FIRST PREMIER),
+Current Lates (COMENITY BANK),1,Current Lates (COMENITY BANK),
+$23627 Unpaid Collection(s),1,$23627 Unpaid Collection(s),236.0
+$218 Unpaid Collection(s),1,$218 Unpaid Collection(s),218.0
+Current Lates (SYNCB/PAYPAL  and SUN LOA,1,Current Lates (SYNCB/PAYPAL  and SUN LOA,
+Current Lates (TBOM MIL),1,Current Lates (TBOM MIL),
+Pay $3465 so Accts < 40%,1,Pay $3465 so Accts < 40%,346.0
+$1133 Unpaid Collection(s),1,$1133 Unpaid Collection(s),113.0
+Pay $3816 so Accts < 40%,1,Pay $3816 so Accts < 40%,381.0
+Pay $3504 so Accts < 40%,1,Pay $3504 so Accts < 40%,350.0
+Drop Bad Auth User (CREDIT ONE BANK  BES,1,Drop Bad Auth User (CREDIT ONE BANK  BES,
+Pay $2927 so Accts < 40%,1,Pay $2927 so Accts < 40%,292.0
+$30614 Unpaid Collection(s),1,$30614 Unpaid Collection(s),306.0
+Pay $3862 so Accts < 40%,1,Pay $3862 so Accts < 40%,386.0
+$17800 Unpaid Collections,1,$17800 Unpaid Collections,178.0
+7 Rev Lates in 6-12 mo,1,7 Rev Lates in 6-12 mo,7.0
+Current Lates (U.S. Bank),1,Current Lates (U.S. Bank),
+$27677 Unpaid Collection(s),1,$27677 Unpaid Collection(s),276.0
+Current Lates (GMFNANCIAL),1,Current Lates (GMFNANCIAL),
+Pay $2845 so Accts < 40%,1,Pay $2845 so Accts < 40%,284.0
+10 RE Lates in 12-24 mo,1,10 RE Lates in 12-24 mo,10.0
+$11541 Unpaid Collections,1,$11541 Unpaid Collections,115.0
+Pay $4413 so Accts < 40%,1,Pay $4413 so Accts < 40%,441.0
+Pay $1095 so Accts < 40%,1,Pay $1095 so Accts < 40%,109.0
+Drop Bad Auth User (SYNCB/LOWES  and CA,1,Drop Bad Auth User (SYNCB/LOWES  and CA,
+$18957 Unpaid Collection(s),1,$18957 Unpaid Collection(s),189.0
+Pay $7164 so Accts < 40%,1,Pay $7164 so Accts < 40%,716.0
+$3113 Unpaid Collections,1,$3113 Unpaid Collections,311.0
+$680 Unpaid Collection(s),1,$680 Unpaid Collection(s),680.0
+$680 Unpaid Collections,1,$680 Unpaid Collections,680.0
+$9889 Unpaid Collection(s),1,$9889 Unpaid Collection(s),988.0
+Pay $1758 so Accts < 40%,1,Pay $1758 so Accts < 40%,175.0
+$8034 Unpaid Collections,1,$8034 Unpaid Collections,803.0
+Pay $7064 so Accts < 40%,1,Pay $7064 so Accts < 40%,706.0
+Pay $11661 so Accts < 40%,1,Pay $11661 so Accts < 40%,116.0
+Current Lates (OAK TREE FINANCE LLC  and,1,Current Lates (OAK TREE FINANCE LLC  and,
+$4217 Unpaid Collections,1,$4217 Unpaid Collections,421.0
+Pay $16401 so Accts < 40%,1,Pay $16401 so Accts < 40%,164.0
+$3853 Unpaid Collection(s),1,$3853 Unpaid Collection(s),385.0
+Current Lates (CONSUMER PORTFOLIO S),1,Current Lates (CONSUMER PORTFOLIO S),
+Pay $672 so Accts < 40%,1,Pay $672 so Accts < 40%,672.0
+$3575 Unpaid Collections,1,$3575 Unpaid Collections,357.0
+Current Lates (PHH Mortgage Service),1,Current Lates (PHH Mortgage Service),
+6 Inqs Fall Off In 30 Days,1,6 Inqs Fall Off In 30 Days,6.0
+6 Total Inq 5-6 mo,1,6 Total Inq 5-6 mo,6.0
+$3322 Unpaid Collections,1,$3322 Unpaid Collections,332.0
+Pay $13446 so Accts < 40%,1,Pay $13446 so Accts < 40%,134.0
+$2202 Unpaid Collection(s),1,$2202 Unpaid Collection(s),220.0
+Pay $1602 so Accts < 40%,1,Pay $1602 so Accts < 40%,160.0
+$2807 Unpaid Collection(s),1,$2807 Unpaid Collection(s),280.0
+$3726 Unpaid Collections,1,$3726 Unpaid Collections,372.0
+Current Lates (USAA FEDERAL SAVINGS),1,Current Lates (USAA FEDERAL SAVINGS),
+Pay $11120 so Accts < 40%,1,Pay $11120 so Accts < 40%,111.0
+$17754 Unpaid Collection(s),1,$17754 Unpaid Collection(s),177.0
+Pay $16379 so Accts < 40%,1,Pay $16379 so Accts < 40%,163.0
+$42833 Unpaid Collection(s),1,$42833 Unpaid Collection(s),428.0
+Pay $14151 so Accts < 40%,1,Pay $14151 so Accts < 40%,141.0
+$12535 Unpaid Collections,1,$12535 Unpaid Collections,125.0
+Pay $2570 so Accts < 40%,1,Pay $2570 so Accts < 40%,257.0
+$7339 Unpaid Collections,1,$7339 Unpaid Collections,733.0
+$24760 Unpaid Collection(s),1,$24760 Unpaid Collection(s),247.0
+Pay $5449 so Accts < 40%,1,Pay $5449 so Accts < 40%,544.0
+$6744 Unpaid Collections,1,$6744 Unpaid Collections,674.0
+Pay $3343 so Accts < 40%,1,Pay $3343 so Accts < 40%,334.0
+Pay $9480 so Accts < 40%,1,Pay $9480 so Accts < 40%,948.0
+Pay $2127 so Accts < 40%,1,Pay $2127 so Accts < 40%,212.0
+28 Rev Lates in 2-4 yrs,1,28 Rev Lates in 2-4 yrs,28.0
+Pay $9826 so Accts < 40%,1,Pay $9826 so Accts < 40%,982.0
+Pay $7662 so Accts < 40%,1,Pay $7662 so Accts < 40%,766.0
+Pay $2664 so Accts < 40%,1,Pay $2664 so Accts < 40%,266.0
+Current Lates (CONNEX CREDIT UNION  CAP,1,Current Lates (CONNEX CREDIT UNION  CAP,
+Pay $7182 so Accts < 40%,1,Pay $7182 so Accts < 40%,718.0
+Pay $41836 so Accts < 40%,1,Pay $41836 so Accts < 40%,418.0
+Pay $3605 so Accts < 40%,1,Pay $3605 so Accts < 40%,360.0
+Pay $23166 so Accts < 40%,1,Pay $23166 so Accts < 40%,231.0
+Pay $1816 so Accts < 40%,1,Pay $1816 so Accts < 40%,181.0
+$4582 Unpaid Collection(s),1,$4582 Unpaid Collection(s),458.0
+Pay $1061 so Accts < 40%,1,Pay $1061 so Accts < 40%,106.0
+$1644 Unpaid Collections,1,$1644 Unpaid Collections,164.0
+Pay $13157 so Accts < 40%,1,Pay $13157 so Accts < 40%,131.0
+$3448 Unpaid Collection(s),1,$3448 Unpaid Collection(s),344.0
+Pay $919 so Accts < 40%,1,Pay $919 so Accts < 40%,919.0
+$1942 Unpaid Collections,1,$1942 Unpaid Collections,194.0
+Pay $4673 so Accts < 40%,1,Pay $4673 so Accts < 40%,467.0
+Pay $24497 so Accts < 40%,1,Pay $24497 so Accts < 40%,244.0
+$1045 Unpaid Collection(s),1,$1045 Unpaid Collection(s),104.0
+Pay $737 so Accts < 40%,1,Pay $737 so Accts < 40%,737.0
+$15796 Unpaid Collections,1,$15796 Unpaid Collections,157.0
+$14114 Unpaid Collection(s),1,$14114 Unpaid Collection(s),141.0
+$14114 Unpaid Collections,1,$14114 Unpaid Collections,141.0
+Pay $17210 so Accts < 40%,1,Pay $17210 so Accts < 40%,172.0
+Pay $3750 so Accts < 40%,1,Pay $3750 so Accts < 40%,375.0
+$760 Unpaid Collection(s),1,$760 Unpaid Collection(s),760.0
+$44528 Unpaid Collection(s),1,$44528 Unpaid Collection(s),445.0
+Pay $829 so Accts < 40%,1,Pay $829 so Accts < 40%,829.0
+$1051 Unpaid Collections,1,$1051 Unpaid Collections,105.0
+41 RE Lates in 4+ yrs,1,41 RE Lates in 4+ yrs,41.0
+$590 Unpaid Collection(s),1,$590 Unpaid Collection(s),590.0
+Pay $545 so Accts < 40%,1,Pay $545 so Accts < 40%,545.0
+Pay $9117 so Accts < 40%,1,Pay $9117 so Accts < 40%,911.0
+$9731 Unpaid Collection(s),1,$9731 Unpaid Collection(s),973.0
+$9731 Unpaid Collections,1,$9731 Unpaid Collections,973.0
+$609 Unpaid Collection(s),1,$609 Unpaid Collection(s),609.0
+Current Lates (SUNRISE BANKS C/O SE),1,Current Lates (SUNRISE BANKS C/O SE),
+Pay $1692 so Accts < 40%,1,Pay $1692 so Accts < 40%,169.0
+$609 Unpaid Collections,1,$609 Unpaid Collections,609.0
+Pay $30889 so Accts < 40%,1,Pay $30889 so Accts < 40%,308.0
+$8561 Unpaid Collection(s),1,$8561 Unpaid Collection(s),856.0
+48 RE Lates in 2-4 yrs,1,48 RE Lates in 2-4 yrs,48.0
+$1343 Unpaid Collections,1,$1343 Unpaid Collections,134.0
+$457 Unpaid Collection(s),1,$457 Unpaid Collection(s),457.0
+Pay $2686 so Accts < 40%,1,Pay $2686 so Accts < 40%,268.0
+$2015 Unpaid Collections,1,$2015 Unpaid Collections,201.0
+Pay $1043 so Accts < 40%,1,Pay $1043 so Accts < 40%,104.0
+$10203 Unpaid Collection(s),1,$10203 Unpaid Collection(s),102.0
+Pay $7099 so Accts < 40%,1,Pay $7099 so Accts < 40%,709.0
+Pay $13537 so Accts < 40%,1,Pay $13537 so Accts < 40%,135.0
+Pay $270 so Accts < 40%,1,Pay $270 so Accts < 40%,270.0
+$2067 Unpaid Collection(s),1,$2067 Unpaid Collection(s),206.0
+36 RE Lates in 6-12 mo,1,36 RE Lates in 6-12 mo,36.0
+Current Lates (PROSPERUS DETROIT MI  and,1,Current Lates (PROSPERUS DETROIT MI  and,
+Pay $661 so Accts < 40%,1,Pay $661 so Accts < 40%,661.0
+$1131 Unpaid Collections,1,$1131 Unpaid Collections,113.0
+Current Lates (AMERICAN EXPRESS),1,Current Lates (AMERICAN EXPRESS),
+Current Lates (AMERICAN EXPRESS  and AM,1,Current Lates (AMERICAN EXPRESS  and AM,
+Pay $21436 so Accts < 40%,1,Pay $21436 so Accts < 40%,214.0
+7 Inq Last 4 Mo,1,7 Inq Last 4 Mo,7.0
+Pay $1393 so Accts < 40%,1,Pay $1393 so Accts < 40%,139.0
+$1420 Unpaid Collections,1,$1420 Unpaid Collections,142.0
+$1572 Unpaid Collection(s),1,$1572 Unpaid Collection(s),157.0
+Pay $4094 so Accts < 40%,1,Pay $4094 so Accts < 40%,409.0
+Drop Bad Auth User (SYNCB/PAYPAL CREDIT,1,Drop Bad Auth User (SYNCB/PAYPAL CREDIT,
+7 RE Lates in 0-3 mo,1,7 RE Lates in 0-3 mo,7.0
+21 RE Lates in 4-6 mo,1,21 RE Lates in 4-6 mo,21.0
+14 RE Lates in 6-12 mo,1,14 RE Lates in 6-12 mo,14.0
+Current Lates (AMERICAN EXPRESS  DEPT O,1,Current Lates (AMERICAN EXPRESS  DEPT O,
+Pay $4309 so Accts < 40%,1,Pay $4309 so Accts < 40%,430.0
+Pay $10353 so Accts < 40%,1,Pay $10353 so Accts < 40%,103.0
+Current Lates (BARCLAYS BANK DELAWA),1,Current Lates (BARCLAYS BANK DELAWA),
+Pay $4848 so Accts < 40%,1,Pay $4848 so Accts < 40%,484.0
+$23239 Unpaid Collection(s),1,$23239 Unpaid Collection(s),232.0
+Pay $9655 so Accts < 40%,1,Pay $9655 so Accts < 40%,965.0
+$1306 Unpaid Collection(s),1,$1306 Unpaid Collection(s),130.0
+5 RE Lates in 4-6 mo,1,5 RE Lates in 4-6 mo,5.0
+11 RE Lates in 6-12 mo,1,11 RE Lates in 6-12 mo,11.0
+Current Lates (CREDIT ACCEPTANCE CO  an,1,Current Lates (CREDIT ACCEPTANCE CO  an,
+Pay $692 so Accts < 40%,1,Pay $692 so Accts < 40%,692.0
+17 RE Lates in 12-24 mo,1,17 RE Lates in 12-24 mo,17.0
+72 RE Lates in 2-4 yrs,1,72 RE Lates in 2-4 yrs,72.0
+$1174 Unpaid Collections,1,$1174 Unpaid Collections,117.0
+Pay $15793 so Accts < 40%,1,Pay $15793 so Accts < 40%,157.0
+Pay $16231 so Accts < 40%,1,Pay $16231 so Accts < 40%,162.0
+$1231 Unpaid Collection(s),1,$1231 Unpaid Collection(s),123.0
+$1231 Unpaid Collections,1,$1231 Unpaid Collections,123.0
+10 Rev Lates in 12-24 mo,1,10 Rev Lates in 12-24 mo,10.0
+Pay $157927 so Accts < 40%,1,Pay $157927 so Accts < 40%,157.0
+$5639 Unpaid Collection(s),1,$5639 Unpaid Collection(s),563.0
+$6349 Unpaid Collections,1,$6349 Unpaid Collections,634.0
+$27806 Unpaid Collection(s),1,$27806 Unpaid Collection(s),278.0
+Pay $4437 so Accts < 40%,1,Pay $4437 so Accts < 40%,443.0
+Pay $3656 so Accts < 40%,1,Pay $3656 so Accts < 40%,365.0
+53 RE Lates in 12-24 mo,1,53 RE Lates in 12-24 mo,53.0
+173 RE Lates in 2-4 yrs,1,173 RE Lates in 2-4 yrs,173.0
+Pay $15094 so Accts < 40%,1,Pay $15094 so Accts < 40%,150.0
+Pay $9584 so Accts < 40%,1,Pay $9584 so Accts < 40%,958.0
+$2995 Unpaid Collections,1,$2995 Unpaid Collections,299.0
+$25452 Unpaid Collection(s),1,$25452 Unpaid Collection(s),254.0
+Pay $8262 so Accts < 40%,1,Pay $8262 so Accts < 40%,826.0
+9 Chrgd Off Rev Accts,1,9 Chrgd Off Rev Accts,9.0
+$332 Unpaid 2 Collection,1,$332 Unpaid 2 Collection,332.0
+$42368 Unpaid Collection(s),1,$42368 Unpaid Collection(s),423.0
+Pay $9397 so Accts < 40%,1,Pay $9397 so Accts < 40%,939.0
+$9263 Unpaid Collections,1,$9263 Unpaid Collections,926.0
+Drop Bad Auth User (AMEX/DSNB),1,Drop Bad Auth User (AMEX/DSNB),
+Current Lates (THD/CBNA  CAPITAL ONE BAN,1,Current Lates (THD/CBNA  CAPITAL ONE BAN,
+Pay $2500 so Accts < 40%,1,Pay $2500 so Accts < 40%,250.0
+Drop Bad Auth User (THD/CBNA),1,Drop Bad Auth User (THD/CBNA),
+$939 Unpaid Collection(s),1,$939 Unpaid Collection(s),939.0
+Pay $7250 so Accts < 40%,1,Pay $7250 so Accts < 40%,725.0
+7 Charged Off Accts,1,7 Charged Off Accts,7.0
+$34668 Unpaid Collection(s),1,$34668 Unpaid Collection(s),346.0
+Pay $3224 so Accts < 40%,1,Pay $3224 so Accts < 40%,322.0
+$14003 Unpaid Collections,1,$14003 Unpaid Collections,140.0
+Pay $7996 so Accts < 40%,1,Pay $7996 so Accts < 40%,799.0
+$401 Unpaid Collection(s),1,$401 Unpaid Collection(s),401.0
+Pay $201 so Accts < 40%,1,Pay $201 so Accts < 40%,201.0
+21 Rev Lates in 12-24 mo,1,21 Rev Lates in 12-24 mo,21.0
+Current Lates (WELLS FARGO AUTO CRE  an,1,Current Lates (WELLS FARGO AUTO CRE  an,
+Pay $6268 so Accts < 40%,1,Pay $6268 so Accts < 40%,626.0
+$23236 Unpaid Collection(s),1,$23236 Unpaid Collection(s),232.0
+$2394 Unpaid Collection(s),1,$2394 Unpaid Collection(s),239.0
+Pay $17318 so Accts < 40%,1,Pay $17318 so Accts < 40%,173.0
+Current Lates (TRUIST MORTGAGE),1,Current Lates (TRUIST MORTGAGE),
+Pay $24666 so Accts < 40%,1,Pay $24666 so Accts < 40%,246.0
+Pay $561 so Accts < 40%,1,Pay $561 so Accts < 40%,561.0
+$47992 Unpaid Collection(s),1,$47992 Unpaid Collection(s),479.0
+Pay $29709 so Accts < 40%,1,Pay $29709 so Accts < 40%,297.0
+Pay $2560 so Accts < 40%,1,Pay $2560 so Accts < 40%,256.0
+8 Rev Lates in 6-12 mo,1,8 Rev Lates in 6-12 mo,8.0
+Pay $616 so Accts < 40%,1,Pay $616 so Accts < 40%,616.0
+Pay $17350 so Accts < 40%,1,Pay $17350 so Accts < 40%,173.0
+Pay $4905 so Accts < 40%,1,Pay $4905 so Accts < 40%,490.0
+12 Charged Off Accts,1,12 Charged Off Accts,12.0
+11 Unpaid Collection(s),1,11 Unpaid Collection(s),11.0
+$36253 Unpaid Collection(s),1,$36253 Unpaid Collection(s),362.0
+Pay $4275 so Accts < 40%,1,Pay $4275 so Accts < 40%,427.0
+$14874 Unpaid Collections,1,$14874 Unpaid Collections,148.0
+Pay $3613 so Accts < 40%,1,Pay $3613 so Accts < 40%,361.0
+Pay $8707 so Accts < 40%,1,Pay $8707 so Accts < 40%,870.0
+$41567 Unpaid Collection(s),1,$41567 Unpaid Collection(s),415.0
+Pay $20711 so Accts < 40%,1,Pay $20711 so Accts < 40%,207.0
+$13307 Unpaid Collection(s),1,$13307 Unpaid Collection(s),133.0
+Pay $1791 so Accts < 40%,1,Pay $1791 so Accts < 40%,179.0
+$1971 Unpaid Collections,1,$1971 Unpaid Collections,197.0
+$4124 Unpaid Collection(s),1,$4124 Unpaid Collection(s),412.0
+Pay $39329 so Accts < 40%,1,Pay $39329 so Accts < 40%,393.0
+$4229 Unpaid Collection(s),1,$4229 Unpaid Collection(s),422.0
+11 Rev Lates in 12-24 mo,1,11 Rev Lates in 12-24 mo,11.0
+Pay $6155 so Accts < 40%,1,Pay $6155 so Accts < 40%,615.0
+21 Rev Lates in 2-4 yrs,1,21 Rev Lates in 2-4 yrs,21.0
+$383 Unpaid 1 Collection,1,$383 Unpaid 1 Collection,383.0
+$299 Unpaid Collection(s),1,$299 Unpaid Collection(s),299.0
+Pay $219 so Accts < 40%,1,Pay $219 so Accts < 40%,219.0
+Pay $700 so Accts < 40%,1,Pay $700 so Accts < 40%,700.0
+$17890 Unpaid Collections,1,$17890 Unpaid Collections,178.0
+$6367 Unpaid Collection(s),1,$6367 Unpaid Collection(s),636.0
+Pay $3967 so Accts < 40%,1,Pay $3967 so Accts < 40%,396.0
+$11253 Unpaid Collections,1,$11253 Unpaid Collections,112.0
+Pay $11164 so Accts < 40%,1,Pay $11164 so Accts < 40%,111.0
+$114193 Unpaid Collection(s),1,$114193 Unpaid Collection(s),114.0
+10 RE Lates in 6-12 mo,1,10 RE Lates in 6-12 mo,10.0
+Current Lates (AMERICA FIRST CREDIT  and,1,Current Lates (AMERICA FIRST CREDIT  and,
+Pay $47892 so Accts < 40%,1,Pay $47892 so Accts < 40%,478.0
+$608 Unpaid Collections,1,$608 Unpaid Collections,608.0
+$1382 Unpaid Collection(s),1,$1382 Unpaid Collection(s),138.0
+Pay $1233 so Accts < 40%,1,Pay $1233 so Accts < 40%,123.0
+$219 Unpaid 1 Collection,1,$219 Unpaid 1 Collection,219.0
+Drop Bad Auth User (NAVY FEDERAL CREDIT,1,Drop Bad Auth User (NAVY FEDERAL CREDIT,
+$1147 Unpaid Collection(s),1,$1147 Unpaid Collection(s),114.0
+$2318 Unpaid Collections,1,$2318 Unpaid Collections,231.0
+$18508 Unpaid Collection(s),1,$18508 Unpaid Collection(s),185.0
+Pay $4197 so Accts < 40%,1,Pay $4197 so Accts < 40%,419.0
+Pay $1862 so Accts < 40%,1,Pay $1862 so Accts < 40%,186.0
+Drop Bad Auth User (THD/CBNA  and JPMCB,1,Drop Bad Auth User (THD/CBNA  and JPMCB,
+$18932 Unpaid Collection(s),1,$18932 Unpaid Collection(s),189.0
+Current Lates (UNITED CONSUMER FINA),1,Current Lates (UNITED CONSUMER FINA),
+Pay $9231 so Accts < 40%,1,Pay $9231 so Accts < 40%,923.0
+$2670 Unpaid Collection(s),1,$2670 Unpaid Collection(s),267.0
+Pay $1870 so Accts < 40%,1,Pay $1870 so Accts < 40%,187.0
+10 Inq Last 4 Mo,1,10 Inq Last 4 Mo,10.0
+6 Inqs last 2 Months,1,6 Inqs last 2 Months,6.0
+4 Inqs last 2-4 Mo,1,4 Inqs last 2-4 Mo,4.0
+6 Total Inq 0-2 Mo,1,6 Total Inq 0-2 Mo,6.0
+$647 Unpaid Collections,1,$647 Unpaid Collections,647.0
+4 Total Inq 2-4 Mo,1,4 Total Inq 2-4 Mo,4.0
+Pay $1733 so Accts < 40%,1,Pay $1733 so Accts < 40%,173.0
+Pay $1507 so Accts < 40%,1,Pay $1507 so Accts < 40%,150.0
+Current Lates (NORDSTROM/TD BANK),1,Current Lates (NORDSTROM/TD BANK),
+Drop Bad Auth User (CITICARDS CBNA  BARC,1,Drop Bad Auth User (CITICARDS CBNA  BARC,
+Pay $855 so Accts < 40%,1,Pay $855 so Accts < 40%,855.0
+$2933 Unpaid Collection(s),1,$2933 Unpaid Collection(s),293.0
+Pay $5249 so Accts < 40%,1,Pay $5249 so Accts < 40%,524.0
+$122 Unpaid 1 Collection,1,$122 Unpaid 1 Collection,122.0
+Pay $7824 so Accts < 40%,1,Pay $7824 so Accts < 40%,782.0
+$499 Unpaid Collection(s),1,$499 Unpaid Collection(s),499.0
+Current Lates (BRIDGECREST CREDIT C),1,Current Lates (BRIDGECREST CREDIT C),
+Wait for 9yr C-7/11 BK to be 10 yrs,1,Wait for 9yr C-7/11 BK to be 10 yrs,9.0
+Drop Bad Auth User (AMERICAN EXPRESS  C,1,Drop Bad Auth User (AMERICAN EXPRESS  C,
+Pay $15384 so Accts < 40%,1,Pay $15384 so Accts < 40%,153.0
+Pay $8140 so Accts < 40%,1,Pay $8140 so Accts < 40%,814.0
+$2103 Unpaid Collections,1,$2103 Unpaid Collections,210.0
+Drop Bad Auth User (CREDIT ONE BANK),1,Drop Bad Auth User (CREDIT ONE BANK),
+$275 Unpaid Collection(s),1,$275 Unpaid Collection(s),275.0
+Pay $5138 so Accts < 40%,1,Pay $5138 so Accts < 40%,513.0
+$275 Unpaid 1 Collection,1,$275 Unpaid 1 Collection,275.0
+$443 Unpaid Collection(s),1,$443 Unpaid Collection(s),443.0
+Pay $2529 so Accts < 40%,1,Pay $2529 so Accts < 40%,252.0
+15 RE Lates in 2-4 yrs,1,15 RE Lates in 2-4 yrs,15.0
+Pay $20294 so Accts < 40%,1,Pay $20294 so Accts < 40%,202.0
+23+ Closed RE Accounts,1,23+ Closed RE Accounts,23.0
+Pay $21097 so Accts < 40%,1,Pay $21097 so Accts < 40%,210.0
+Pay $11327 so Accts < 40%,1,Pay $11327 so Accts < 40%,113.0
+Pay $3722 so Accts < 40%,1,Pay $3722 so Accts < 40%,372.0
+15 Rev Lates in 2-4 yrs,1,15 Rev Lates in 2-4 yrs,15.0
+Drop Bad Auth User (CITICARDS CBNA  and J,1,Drop Bad Auth User (CITICARDS CBNA  and J,
+$1399 Unpaid Collection(s),1,$1399 Unpaid Collection(s),139.0
+Current Lates (SELENE FINANCE LLC),1,Current Lates (SELENE FINANCE LLC),
+16 RE Lates in 12-24 mo,1,16 RE Lates in 12-24 mo,16.0
+$8209 Unpaid Collection(s),1,$8209 Unpaid Collection(s),820.0
+Pay $4060 so Accts < 40%,1,Pay $4060 so Accts < 40%,406.0
+$23169 Unpaid Collection(s),1,$23169 Unpaid Collection(s),231.0
+Pay $8655 so Accts < 40%,1,Pay $8655 so Accts < 40%,865.0
+$378 Unpaid Collection(s),1,$378 Unpaid Collection(s),378.0
+Current Lates (SANTANDER CONSUMER U),1,Current Lates (SANTANDER CONSUMER U),
+$378 Unpaid 1 Collection,1,$378 Unpaid 1 Collection,378.0
+Pay $16430 so Accts < 40%,1,Pay $16430 so Accts < 40%,164.0
+Pay $11214 so Accts < 40%,1,Pay $11214 so Accts < 40%,112.0
+$98153 Unpaid Collection(s),1,$98153 Unpaid Collection(s),981.0
+Pay $56503 so Accts < 40%,1,Pay $56503 so Accts < 40%,565.0
+$496 Unpaid Collection(s),1,$496 Unpaid Collection(s),496.0
+Pay $43467 so Accts < 40%,1,Pay $43467 so Accts < 40%,434.0
+$496 Unpaid 1 Collection,1,$496 Unpaid 1 Collection,496.0
+Pay $55586 so Accts < 40%,1,Pay $55586 so Accts < 40%,555.0
+$4691 Unpaid Collection(s),1,$4691 Unpaid Collection(s),469.0
+$707 Unpaid Collections,1,$707 Unpaid Collections,707.0
+$30770 Unpaid Collection(s),1,$30770 Unpaid Collection(s),307.0
+11 Rev Lates in 4-6 mo,1,11 Rev Lates in 4-6 mo,11.0
+Current Lates (SYNCB/LOWES),1,Current Lates (SYNCB/LOWES),
+Current Lates (COMENITYCAPITAL/AAAR),1,Current Lates (COMENITYCAPITAL/AAAR),
+Pay $23396 so Accts < 40%,1,Pay $23396 so Accts < 40%,233.0
+Pay $15896 so Accts < 40%,1,Pay $15896 so Accts < 40%,158.0
+Current Lates (SYNCB/CARE CREDIT),1,Current Lates (SYNCB/CARE CREDIT),
+Pay $25365 so Accts < 40%,1,Pay $25365 so Accts < 40%,253.0
+$6375 Unpaid Collection(s),1,$6375 Unpaid Collection(s),637.0
+Current Lates (SYNCB/SAMS CLUB),1,Current Lates (SYNCB/SAMS CLUB),
+Current Lates (ROBINHOOD/COASTAL CO),1,Current Lates (ROBINHOOD/COASTAL CO),
+Pay $5778 so Accts < 40%,1,Pay $5778 so Accts < 40%,577.0
+$5063 Unpaid Collection(s),1,$5063 Unpaid Collection(s),506.0
+4 Rev Lates in 4-6 mo,1,4 Rev Lates in 4-6 mo,4.0
+Current Lates (Bank of America  and BARCLAY,1,Current Lates (Bank of America  and BARCLAY,
+Current Lates (PENTAGON - BANKCARD  and,1,Current Lates (PENTAGON - BANKCARD  and,
+Pay $34445 so Accts < 40%,1,Pay $34445 so Accts < 40%,344.0
+Pay $2205 so Accts < 40%,1,Pay $2205 so Accts < 40%,220.0
+$5042 Unpaid Collection(s),1,$5042 Unpaid Collection(s),504.0
+Pay $10375 so Accts < 40%,1,Pay $10375 so Accts < 40%,103.0
+$1974 Unpaid Collection(s),1,$1974 Unpaid Collection(s),197.0
+Pay $5466 so Accts < 40%,1,Pay $5466 so Accts < 40%,546.0
+$8130 Unpaid Collections,1,$8130 Unpaid Collections,813.0
+$11116 Unpaid Collection(s),1,$11116 Unpaid Collection(s),111.0
+Pay $3386 so Accts < 40%,1,Pay $3386 so Accts < 40%,338.0
+$11161 Unpaid Collections,1,$11161 Unpaid Collections,111.0
+Pay $30340 so Accts < 40%,1,Pay $30340 so Accts < 40%,303.0
+$23733 Unpaid Collection(s),1,$23733 Unpaid Collection(s),237.0
+Current Lates (NAVY FEDERAL CREDIT ),1,Current Lates (NAVY FEDERAL CREDIT ),
+Pay $13351 so Accts < 40%,1,Pay $13351 so Accts < 40%,133.0
+17 RE Lates in 2-4 yrs,1,17 RE Lates in 2-4 yrs,17.0
+$109 Unpaid 1 Collection,1,$109 Unpaid 1 Collection,109.0
+Pay $9155 so Accts < 40%,1,Pay $9155 so Accts < 40%,915.0
+Pay $1728 so Accts < 40%,1,Pay $1728 so Accts < 40%,172.0
+24 RE Lates in 4+ yrs,1,24 RE Lates in 4+ yrs,24.0
+$9844 Unpaid Collection(s),1,$9844 Unpaid Collection(s),984.0
+14 Rev Lates in 4-6 mo,1,14 Rev Lates in 4-6 mo,14.0
+Current Lates (Bank of America  NAVY FEDER,1,Current Lates (Bank of America  NAVY FEDER,
+Current Lates (PINNACLE BANK),1,Current Lates (PINNACLE BANK),
+Pay $42053 so Accts < 40%,1,Pay $42053 so Accts < 40%,420.0
+7 Rev Lates in 0-3 mo,1,7 Rev Lates in 0-3 mo,7.0
+$313 Unpaid 1 Collection,1,$313 Unpaid 1 Collection,313.0
+$14653 Unpaid Collection(s),1,$14653 Unpaid Collection(s),146.0
+$47436 Unpaid Collection(s),1,$47436 Unpaid Collection(s),474.0
+Pay $25630 so Accts < 40%,1,Pay $25630 so Accts < 40%,256.0
+$1640 Unpaid Collections,1,$1640 Unpaid Collections,164.0
+Pay $9722 so Accts < 40%,1,Pay $9722 so Accts < 40%,972.0
+$2367 Unpaid Collection(s),1,$2367 Unpaid Collection(s),236.0
+Pay $8038 so Accts < 40%,1,Pay $8038 so Accts < 40%,803.0
+20 Rev Lates in 2-4 yrs,1,20 Rev Lates in 2-4 yrs,20.0
+Pay $5785 so Accts < 40%,1,Pay $5785 so Accts < 40%,578.0
+Pay $20154 so Accts < 40%,1,Pay $20154 so Accts < 40%,201.0
+Pay $24699 so Accts < 40%,1,Pay $24699 so Accts < 40%,246.0
+Pay $2066 so Accts < 40%,1,Pay $2066 so Accts < 40%,206.0
+24 Rev Lates in 2-4 yrs,1,24 Rev Lates in 2-4 yrs,24.0
+$805 Unpaid Collections,1,$805 Unpaid Collections,805.0
+Pay $3031 so Accts < 40%,1,Pay $3031 so Accts < 40%,303.0
+$1368 Unpaid Collections,1,$1368 Unpaid Collections,136.0
+Pay $7057 so Accts < 40%,1,Pay $7057 so Accts < 40%,705.0
+$2021 Unpaid Collections,1,$2021 Unpaid Collections,202.0
+$3103 Unpaid Collection(s),1,$3103 Unpaid Collection(s),310.0
+Pay $11540 so Accts < 40%,1,Pay $11540 so Accts < 40%,115.0
+$3169 Unpaid Collection(s),1,$3169 Unpaid Collection(s),316.0
+Pay $854 so Accts < 40%,1,Pay $854 so Accts < 40%,854.0
+Pay $215 so Accts < 40%,1,Pay $215 so Accts < 40%,215.0
+Pay $12940 so Accts < 40%,1,Pay $12940 so Accts < 40%,129.0
+Pay $1716 so Accts < 40%,1,Pay $1716 so Accts < 40%,171.0
+Drop Bad Auth User (CITICARDS CBNA  and C,1,Drop Bad Auth User (CITICARDS CBNA  and C,
+Pay $12225 so Accts < 40%,1,Pay $12225 so Accts < 40%,122.0
+13 Rev Lates in 4+ yrs,1,13 Rev Lates in 4+ yrs,13.0
+Pay $2098 so Accts < 40%,1,Pay $2098 so Accts < 40%,209.0
+Pay $6033 so Accts < 40%,1,Pay $6033 so Accts < 40%,603.0
+Pay $22211 so Accts < 40%,1,Pay $22211 so Accts < 40%,222.0
+Pay $7246 so Accts < 40%,1,Pay $7246 so Accts < 40%,724.0
+Drop Bad Auth User (BEST BUY/CBNA),1,Drop Bad Auth User (BEST BUY/CBNA),
+Pay $2842 so Accts < 40%,1,Pay $2842 so Accts < 40%,284.0
+Pay $4844 so Accts < 40%,1,Pay $4844 so Accts < 40%,484.0
+Current Lates (SYNCB/PAYPAL CREDIT ),1,Current Lates (SYNCB/PAYPAL CREDIT ),
+Pay $5445 so Accts < 40%,1,Pay $5445 so Accts < 40%,544.0
+$5903 Unpaid Collections,1,$5903 Unpaid Collections,590.0
+Pay $1412 so Accts < 40%,1,Pay $1412 so Accts < 40%,141.0
+Pay $15973 so Accts < 40%,1,Pay $15973 so Accts < 40%,159.0
+$11877 Unpaid Collection(s),1,$11877 Unpaid Collection(s),118.0
+Pay $23215 so Accts < 40%,1,Pay $23215 so Accts < 40%,232.0
+Pay $1901 so Accts < 40%,1,Pay $1901 so Accts < 40%,190.0
+18 Rev Lates in 2-4 yrs,1,18 Rev Lates in 2-4 yrs,18.0
+Pay $1990 so Accts < 40%,1,Pay $1990 so Accts < 40%,199.0
+Pay $2853 so Accts < 40%,1,Pay $2853 so Accts < 40%,285.0
+Pay $14387 so Accts < 40%,1,Pay $14387 so Accts < 40%,143.0
+$657 Unpaid Collection(s),1,$657 Unpaid Collection(s),657.0
+Pay $3268 so Accts < 40%,1,Pay $3268 so Accts < 40%,326.0
+Pay $32513 so Accts < 40%,1,Pay $32513 so Accts < 40%,325.0
+25 RE Lates in 2-4 yrs,1,25 RE Lates in 2-4 yrs,25.0
+$110 Unpaid 1 Collection,1,$110 Unpaid 1 Collection,110.0
+Pay $6412 so Accts < 40%,1,Pay $6412 so Accts < 40%,641.0
+6 RE Lates in 0-3 mo,1,6 RE Lates in 0-3 mo,6.0
+18 RE Lates in 4-6 mo,1,18 RE Lates in 4-6 mo,18.0
+Pay $1007 so Accts < 40%,1,Pay $1007 so Accts < 40%,100.0
+7 RE Lates in 4+ yrs,1,7 RE Lates in 4+ yrs,7.0
+$601 Unpaid Collections,1,$601 Unpaid Collections,601.0
+Pay $6911 so Accts < 40%,1,Pay $6911 so Accts < 40%,691.0
+$1213 Unpaid Collection(s),1,$1213 Unpaid Collection(s),121.0
+Pay $24288 so Accts < 40%,1,Pay $24288 so Accts < 40%,242.0
+$3528 Unpaid Collections,1,$3528 Unpaid Collections,352.0
+$1840 Unpaid Collection(s),1,$1840 Unpaid Collection(s),184.0
+Pay $1360 so Accts < 40%,1,Pay $1360 so Accts < 40%,136.0
+$10538 Unpaid Collection(s),1,$10538 Unpaid Collection(s),105.0
+Current Lates (PENNYMAC LOAN SERVIC  an,1,Current Lates (PENNYMAC LOAN SERVIC  an,
+Pay $8638 so Accts < 40%,1,Pay $8638 so Accts < 40%,863.0
+Pay $9406 so Accts < 40%,1,Pay $9406 so Accts < 40%,940.0
+Current Lates (M&T BANK),1,Current Lates (M&T BANK),
+Current Lates (REPUBLIC FINANCE),1,Current Lates (REPUBLIC FINANCE),
+Pay $8809 so Accts < 40%,1,Pay $8809 so Accts < 40%,880.0
+Current Lates (CITICARDS CBNA  Bank of Am,1,Current Lates (CITICARDS CBNA  Bank of Am,
+Current Lates (CAPITAL ONE/BASS PRO),1,Current Lates (CAPITAL ONE/BASS PRO),
+Pay $44863 so Accts < 40%,1,Pay $44863 so Accts < 40%,448.0
+Current Lates (CAPITAL ONE/CABELAS  and C,1,Current Lates (CAPITAL ONE/CABELAS  and C,
+Pay $32968 so Accts < 40%,1,Pay $32968 so Accts < 40%,329.0
+$1520 Unpaid Collection(s),1,$1520 Unpaid Collection(s),152.0
+Pay $2629 so Accts < 40%,1,Pay $2629 so Accts < 40%,262.0
+40 RE Lates in 2-4 yrs,1,40 RE Lates in 2-4 yrs,40.0
+Pay $21297 so Accts < 40%,1,Pay $21297 so Accts < 40%,212.0
+Pay $3380 so Accts < 40%,1,Pay $3380 so Accts < 40%,338.0
+$147 Unpaid Collection(s),1,$147 Unpaid Collection(s),147.0
+Pay $1730 so Accts < 40%,1,Pay $1730 so Accts < 40%,173.0
+12 RE Lates in 4+ yrs,1,12 RE Lates in 4+ yrs,12.0
+$344 Unpaid Collection(s),1,$344 Unpaid Collection(s),344.0
+Pay $2719 so Accts < 40%,1,Pay $2719 so Accts < 40%,271.0
+$344 Unpaid 1 Collection,1,$344 Unpaid 1 Collection,344.0
+Current Lates (LEAD BANK  CREDIT ONE BAN,1,Current Lates (LEAD BANK  CREDIT ONE BAN,
+Current Lates (POMELO INTERNATIONAL),1,Current Lates (POMELO INTERNATIONAL),
+Pay $19661 so Accts < 40%,1,Pay $19661 so Accts < 40%,196.0
+$22908 Unpaid Collection(s),1,$22908 Unpaid Collection(s),229.0
+Pay $12372 so Accts < 40%,1,Pay $12372 so Accts < 40%,123.0
+$17139 Unpaid Collections,1,$17139 Unpaid Collections,171.0
+Current Lates (FIRST COMMUNITY FC V),1,Current Lates (FIRST COMMUNITY FC V),
+Pay $3496 so Accts < 40%,1,Pay $3496 so Accts < 40%,349.0
+6 RE Lates in 4+ yrs,1,6 RE Lates in 4+ yrs,6.0
+Pay $7552 so Accts < 40%,1,Pay $7552 so Accts < 40%,755.0
+Pay $9501 so Accts < 40%,1,Pay $9501 so Accts < 40%,950.0
+Pay $2752 so Accts < 40%,1,Pay $2752 so Accts < 40%,275.0
+$13819 Unpaid Collection(s),1,$13819 Unpaid Collection(s),138.0
+Pay $9099 so Accts < 40%,1,Pay $9099 so Accts < 40%,909.0
+37 RE Lates in 2-4 yrs,1,37 RE Lates in 2-4 yrs,37.0
+$341 Unpaid 1 Collection,1,$341 Unpaid 1 Collection,341.0
+$390 Unpaid Collection(s),1,$390 Unpaid Collection(s),390.0
+Pay $2895 so Accts < 40%,1,Pay $2895 so Accts < 40%,289.0
+$5463 Unpaid Collection(s),1,$5463 Unpaid Collection(s),546.0
+Pay $2441 so Accts < 40%,1,Pay $2441 so Accts < 40%,244.0
+$43887 Unpaid Collection(s),1,$43887 Unpaid Collection(s),438.0
+12 RE Lates in 4-6 mo,1,12 RE Lates in 4-6 mo,12.0
+Pay $5150 so Accts < 40%,1,Pay $5150 so Accts < 40%,515.0
+$7660 Unpaid Collections,1,$7660 Unpaid Collections,766.0
+Pay $9265 so Accts < 40%,1,Pay $9265 so Accts < 40%,926.0
+Pay $3547 so Accts < 40%,1,Pay $3547 so Accts < 40%,354.0
+$60072 Unpaid Collection(s),1,$60072 Unpaid Collection(s),600.0
+$62255 Unpaid Collections,1,$62255 Unpaid Collections,622.0
+Pay $15173 so Accts < 40%,1,Pay $15173 so Accts < 40%,151.0
+$1054 Unpaid Collections,1,$1054 Unpaid Collections,105.0
+Pay $4935 so Accts < 40%,1,Pay $4935 so Accts < 40%,493.0
+50 RE Lates in 2-4 yrs,1,50 RE Lates in 2-4 yrs,50.0
+$18425 Unpaid Collection(s),1,$18425 Unpaid Collection(s),184.0
+$18550 Unpaid Collections,1,$18550 Unpaid Collections,185.0
+$21288 Unpaid Collection(s),1,$21288 Unpaid Collection(s),212.0
+$4776 Unpaid Collections,1,$4776 Unpaid Collections,477.0
+$13123 Unpaid Collection(s),1,$13123 Unpaid Collection(s),131.0
+Pay $556 so Accts < 40%,1,Pay $556 so Accts < 40%,556.0
+$12382 Unpaid Collections,1,$12382 Unpaid Collections,123.0
+Pay $7096 so Accts < 40%,1,Pay $7096 so Accts < 40%,709.0
+5 Total Inq 4-5 mo,1,5 Total Inq 4-5 mo,5.0
+Pay $1448 so Accts < 40%,1,Pay $1448 so Accts < 40%,144.0
+5 Inq Last 4-5 mo,1,5 Inq Last 4-5 mo,5.0
+Pay $10978 so Accts < 40%,1,Pay $10978 so Accts < 40%,109.0

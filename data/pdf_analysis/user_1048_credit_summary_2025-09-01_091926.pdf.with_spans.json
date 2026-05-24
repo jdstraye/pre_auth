@@ -1,0 +1,784 @@
+{
+  "credit_score": 594,
+  "credit_score_color": "red",
+  "credit_score_bbox": [
+    53,
+    71,
+    77,
+    90
+  ],
+  "credit_score_page": 0,
+  "credit_score_spans": [
+    {
+      "text": "594",
+      "rgb": [
+        173,
+        48,
+        46
+      ],
+      "hex": "#ad302e"
+    }
+  ],
+  "monthly_payments_color": "#212529",
+  "monthly_payments": 1198,
+  "monthly_payments_bbox": [
+    167,
+    71,
+    234,
+    90
+  ],
+  "credit_freeze": 0,
+  "credit_freeze_color": "red",
+  "credit_freeze_bbox": [
+    53,
+    71,
+    77,
+    90
+  ],
+  "credit_freeze_page": 0,
+  "credit_freeze_spans": [
+    {
+      "text": "594",
+      "rgb": [
+        173,
+        48,
+        46
+      ],
+      "hex": "#ad302e"
+    }
+  ],
+  "fraud_alert": 0,
+  "fraud_alert_color": "red",
+  "fraud_alert_bbox": [
+    53,
+    71,
+    77,
+    90
+  ],
+  "fraud_alert_page": 0,
+  "fraud_alert_spans": [
+    {
+      "text": "594",
+      "rgb": [
+        173,
+        48,
+        46
+      ],
+      "hex": "#ad302e"
+    }
+  ],
+  "deceased": 0,
+  "deceased_color": "red",
+  "deceased_bbox": [
+    53,
+    71,
+    77,
+    90
+  ],
+  "deceased_page": 0,
+  "deceased_spans": [
+    {
+      "text": "594",
+      "rgb": [
+        173,
+        48,
+        46
+      ],
+      "hex": "#ad302e"
+    }
+  ],
+  "age": 51,
+  "credit_card_open_totals_page": 2,
+  "address": [
+    "1761 Toccoa Hwy, Westminster, SC 29693",
+    "312 Westminster Hwy, Westminster, SC 29693"
+  ],
+  "credit_card_open_totals": {
+    "balance": 516,
+    "limit": 600,
+    "Payment": 64
+  },
+  "credit_card_open_totals_color": "black",
+  "credit_card_open_totals_bbox": [
+    348,
+    163,
+    368,
+    175
+  ],
+  "credit_card_open_totals_spans": [
+    {
+      "text": "$516",
+      "rgb": [
+        33,
+        37,
+        41
+      ],
+      "hex": "#212529"
+    }
+  ],
+  "revolving_open_count": 3,
+  "revolving_open_total": 516,
+  "real_estate_open_count": 0,
+  "real_estate_open_total": 0,
+  "line_of_credit_accounts_open_count": 0,
+  "line_of_credit_accounts_open_total": 0,
+  "installment_open_count": 1,
+  "installment_open_total": 6897,
+  "miscellaneous_accounts_open_count": 0,
+  "miscellaneous_accounts_open_total": 0,
+  "public_records": 0,
+  "collections_open": 1,
+  "collections_closed": 0,
+  "inquiries_lt6mo": 2025,
+  "late_pays_lt2yr": 14,
+  "late_pays_gt2yr": 13,
+  "credit_factors": [
+    {
+      "factor": "1 Unpaid Collection",
+      "hex": "#428f4e",
+      "color": "green",
+      "page": 0,
+      "bbox": [
+        382,
+        165,
+        478,
+        180
+      ],
+      "spans": [
+        {
+          "text": "1 Unpaid Collection",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "canonical_key": "1_unpaid_collection--dd8a490603"
+    },
+    {
+      "factor": "Current Lates (PENNYMAC LOAN SERVIC)",
+      "hex": "#428f4e",
+      "color": "green",
+      "page": 0,
+      "bbox": [
+        382,
+        182,
+        599,
+        197
+      ],
+      "spans": [
+        {
+          "text": "Current Lates (PENNYMAC LOAN SERVIC)",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "canonical_key": "current_lates_pennymac_loan_servic--fd6a2b9475"
+    },
+    {
+      "factor": "Total Rev Usage > 75%",
+      "hex": "#428f4e",
+      "color": "green",
+      "page": 0,
+      "bbox": [
+        382,
+        199,
+        499,
+        214
+      ],
+      "spans": [
+        {
+          "text": "Total Rev Usage > 75%",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "canonical_key": "total_rev_usage_75--b8486f74de"
+    },
+    {
+      "factor": "Pay $236 so Accts < 40%",
+      "hex": "#dc3545",
+      "color": "red",
+      "page": 0,
+      "bbox": [
+        382,
+        216,
+        508,
+        231
+      ],
+      "spans": [
+        {
+          "text": "Pay $236 so Accts < 40%",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "canonical_key": "pay_236_so_accts_40--038ba2dcc7"
+    },
+    {
+      "factor": "No Open 1k+ Lines",
+      "hex": "#dc3545",
+      "color": "red",
+      "page": 0,
+      "bbox": [
+        382,
+        233,
+        477,
+        248
+      ],
+      "spans": [
+        {
+          "text": "No Open 1k+ Lines",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "canonical_key": "no_open_1k_lines--2ec57c8e70"
+    },
+    {
+      "factor": "No Open Rev Credit Lines",
+      "hex": "#dc3545",
+      "color": "red",
+      "page": 0,
+      "bbox": [
+        382,
+        250,
+        511,
+        265
+      ],
+      "spans": [
+        {
+          "text": "No Open Rev Credit Lines",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "canonical_key": "no_open_rev_credit_lines--2b0765cfbd"
+    },
+    {
+      "factor": "11 RE Lates in 12-24 mo",
+      "hex": "#dc3545",
+      "color": "red",
+      "page": 0,
+      "bbox": [
+        382,
+        267,
+        504,
+        282
+      ],
+      "spans": [
+        {
+          "text": "11 RE Lates in 12-24 mo",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "canonical_key": "11_re_lates_in_12_24_mo--5775dfe2e1"
+    },
+    {
+      "factor": "2 Inq Last 4 Mo",
+      "hex": "#dc3545",
+      "color": "red",
+      "page": 0,
+      "bbox": [
+        382,
+        284,
+        458,
+        299
+      ],
+      "spans": [
+        {
+          "text": "2 Inq Last 4 Mo",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "canonical_key": "2_inq_last_4_mo--34519752db"
+    },
+    {
+      "factor": "1 RE Late in 0-3 mo",
+      "hex": "#dc3545",
+      "color": "red",
+      "page": 0,
+      "bbox": [
+        382,
+        301,
+        480,
+        316
+      ],
+      "spans": [
+        {
+          "text": "1 RE Late in 0-3 mo",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "canonical_key": "1_re_late_in_0_3_mo--29ba2e2183"
+    },
+    {
+      "factor": "13 RE Lates in 2-4 yrs",
+      "hex": "#dc3545",
+      "color": "red",
+      "page": 0,
+      "bbox": [
+        382,
+        318,
+        491,
+        333
+      ],
+      "spans": [
+        {
+          "text": "13 RE Lates in 2-4 yrs",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "canonical_key": "13_re_lates_in_2_4_yrs--adb6c0a32c"
+    },
+    {
+      "factor": "Avg Age Open",
+      "hex": "#dc3545",
+      "color": "red",
+      "page": 0,
+      "bbox": [
+        382,
+        335,
+        454,
+        350
+      ],
+      "spans": [
+        {
+          "text": "Avg Age Open",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "canonical_key": "avg_age_open--8f2357d36a"
+    },
+    {
+      "factor": "No Closed Rev Depth",
+      "hex": "#dc3545",
+      "color": "red",
+      "page": 0,
+      "bbox": [
+        382,
+        352,
+        489,
+        368
+      ],
+      "spans": [
+        {
+          "text": "No Closed Rev Depth",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "canonical_key": "no_closed_rev_depth--fd24789bc0"
+    },
+    {
+      "factor": "1 RE Late in 6-12 mo",
+      "hex": "#dc3545",
+      "color": "red",
+      "page": 0,
+      "bbox": [
+        382,
+        369,
+        486,
+        385
+      ],
+      "spans": [
+        {
+          "text": "1 RE Late in 6-12 mo",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "canonical_key": "1_re_late_in_6_12_mo--f1fdddc0bc"
+    },
+    {
+      "factor": "1 RE Late in 4-6 mo",
+      "hex": "#dc3545",
+      "color": "red",
+      "page": 0,
+      "bbox": [
+        382,
+        386,
+        480,
+        402
+      ],
+      "spans": [
+        {
+          "text": "1 RE Late in 4-6 mo",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "canonical_key": "1_re_late_in_4_6_mo--d5b8360cc8"
+    },
+    {
+      "factor": "1 Too Many Retail Accounts",
+      "hex": "#dc3545",
+      "color": "red",
+      "page": 0,
+      "bbox": [
+        382,
+        403,
+        520,
+        419
+      ],
+      "spans": [
+        {
+          "text": "1 Too Many Retail Accounts",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "canonical_key": "1_too_many_retail_accounts--c6f73bf862"
+    },
+    {
+      "factor": "Seasoned Closed Accounts",
+      "hex": "#428f4e",
+      "color": "green",
+      "page": 0,
+      "bbox": [
+        382,
+        420,
+        517,
+        436
+      ],
+      "spans": [
+        {
+          "text": "Seasoned Closed Accounts",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "canonical_key": "seasoned_closed_accounts--de9556a1be"
+    },
+    {
+      "factor": "1+ Closed Rev Accnts",
+      "hex": "#428f4e",
+      "color": "green",
+      "page": 0,
+      "bbox": [
+        382,
+        437,
+        491,
+        453
+      ],
+      "spans": [
+        {
+          "text": "1+ Closed Rev Accnts",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "canonical_key": "1_closed_rev_accnts--525c47bb44"
+    },
+    {
+      "factor": "$276 Unpaid 1 Collection",
+      "hex": "#212529",
+      "color": "black",
+      "page": 0,
+      "bbox": [
+        382,
+        454,
+        505,
+        470
+      ],
+      "spans": [
+        {
+          "text": "$276 Unpaid 1 Collection",
+          "rgb": [
+            33,
+            37,
+            41
+          ],
+          "hex": "#212529"
+        }
+      ],
+      "canonical_key": "276_unpaid_1_collection--cfa2aa66fb"
+    },
+    {
+      "factor": "No Rev Acct Open 10K 2yr",
+      "hex": "#212529",
+      "color": "black",
+      "page": 0,
+      "bbox": [
+        382,
+        471,
+        514,
+        487
+      ],
+      "spans": [
+        {
+          "text": "No Rev Acct Open 10K 2yr",
+          "rgb": [
+            33,
+            37,
+            41
+          ],
+          "hex": "#212529"
+        }
+      ],
+      "canonical_key": "no_rev_acct_open_10k_2yr--52bc04a72c"
+    },
+    {
+      "factor": "1 Inq last 2-4 Mo",
+      "hex": "#212529",
+      "color": "black",
+      "page": 0,
+      "bbox": [
+        382,
+        488,
+        464,
+        504
+      ],
+      "spans": [
+        {
+          "text": "1 Inq last 2-4 Mo",
+          "rgb": [
+            33,
+            37,
+            41
+          ],
+          "hex": "#212529"
+        }
+      ],
+      "canonical_key": "1_inq_last_2_4_mo--dd71172d55"
+    },
+    {
+      "factor": "1 Inq Last 4-5 mo",
+      "hex": "#212529",
+      "color": "black",
+      "page": 0,
+      "bbox": [
+        382,
+        505,
+        468,
+        521
+      ],
+      "spans": [
+        {
+          "text": "1 Inq Last 4-5 mo",
+          "rgb": [
+            33,
+            37,
+            41
+          ],
+          "hex": "#212529"
+        }
+      ],
+      "canonical_key": "1_inq_last_4_5_mo--c229100bb9"
+    },
+    {
+      "factor": "1 Inqs Fall Off In 30 Days",
+      "hex": "#212529",
+      "color": "black",
+      "page": 0,
+      "bbox": [
+        382,
+        522,
+        506,
+        538
+      ],
+      "spans": [
+        {
+          "text": "1 Inqs Fall Off In 30 Days",
+          "rgb": [
+            33,
+            37,
+            41
+          ],
+          "hex": "#212529"
+        }
+      ],
+      "canonical_key": "1_inqs_fall_off_in_30_days--5b15f481a2"
+    },
+    {
+      "factor": "1 Total Inq 0-2 Mo",
+      "hex": "#212529",
+      "color": "black",
+      "page": 0,
+      "bbox": [
+        382,
+        539,
+        471,
+        555
+      ],
+      "spans": [
+        {
+          "text": "1 Total Inq 0-2 Mo",
+          "rgb": [
+            33,
+            37,
+            41
+          ],
+          "hex": "#212529"
+        }
+      ],
+      "canonical_key": "1_total_inq_0_2_mo--207824d926"
+    },
+    {
+      "factor": "1 Total Inq 2-4 Mo",
+      "hex": "#212529",
+      "color": "black",
+      "page": 0,
+      "bbox": [
+        382,
+        556,
+        471,
+        572
+      ],
+      "spans": [
+        {
+          "text": "1 Total Inq 2-4 Mo",
+          "rgb": [
+            33,
+            37,
+            41
+          ],
+          "hex": "#212529"
+        }
+      ],
+      "canonical_key": "1_total_inq_2_4_mo--da7cb86507"
+    },
+    {
+      "factor": "1 Total Inqs 4-5 mo",
+      "hex": "#212529",
+      "color": "black",
+      "page": 0,
+      "bbox": [
+        382,
+        573,
+        477,
+        589
+      ],
+      "spans": [
+        {
+          "text": "1 Total Inqs 4-5 mo",
+          "rgb": [
+            33,
+            37,
+            41
+          ],
+          "hex": "#212529"
+        }
+      ],
+      "canonical_key": "1_total_inqs_4_5_mo--176803dfab"
+    },
+    {
+      "factor": "1 Total Inqs 5-6 mo",
+      "hex": "#212529",
+      "color": "black",
+      "page": 0,
+      "bbox": [
+        382,
+        591,
+        477,
+        606
+      ],
+      "spans": [
+        {
+          "text": "1 Total Inqs 5-6 mo",
+          "rgb": [
+            33,
+            37,
+            41
+          ],
+          "hex": "#212529"
+        }
+      ],
+      "canonical_key": "1_total_inqs_5_6_mo--30b89942cc"
+    }
+  ],
+  "red_credit_factors_count": 12,
+  "green_credit_factors_count": 5,
+  "black_credit_factors_count": 9,
+  "source": "data/pdf_analysis/user_1048_credit_summary_2025-09-01_091926.pdf",
+  "filename": "user_1048_credit_summary_2025-09-01_091926.pdf",
+  "inquiries_lt6mo_bbox": [
+    541,
+    95,
+    561,
+    107
+  ],
+  "inquiries_lt6mo_page": 2,
+  "inquiries_lt6mo_spans": [
+    {
+      "text": "2025",
+      "rgb": [
+        33,
+        37,
+        41
+      ],
+      "hex": "#212529"
+    }
+  ]
+}

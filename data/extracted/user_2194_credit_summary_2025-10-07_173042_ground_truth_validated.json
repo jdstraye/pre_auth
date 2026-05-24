@@ -1,0 +1,117 @@
+{
+  "credit_score": 656,
+  "credit_score_color": "neutral",
+  "monthly_payments_color": null,
+  "monthly_payments": 771,
+  "credit_freeze": 0,
+  "fraud_alert": 0,
+  "deceased": 0,
+  "age": 39,
+  "address": [
+    "1900 Put In Bay Rd, Put In Bay, OH 43456",
+    "Po Box 26183, St Croix, VI 00824"
+  ],
+  "credit_card_open_totals": {
+    "balance": 9465,
+    "limit": 14100,
+    "Payment": 351
+  },
+  "revolving_open_count": 3,
+  "revolving_open_total": 9465,
+  "real_estate_open_count": 0,
+  "real_estate_open_total": 0,
+  "line_of_credit_accounts_open_count": 0,
+  "line_of_credit_accounts_open_total": 0,
+  "installment_open_count": 5,
+  "installment_open_total": 16904,
+  "miscellaneous_accounts_open_count": 0,
+  "miscellaneous_accounts_open_total": 0,
+  "public_records": 0,
+  "collections_open": 0,
+  "collections_closed": 0,
+  "inquiries_lt6mo": 0,
+  "late_pays_lt2yr": 12,
+  "late_pays_gt2yr": 1,
+  "credit_factors": [
+    {
+      "factor": "4 RE Lates in 4-6 mo",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Total Rev Usage > 55%",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Pay $4197 so Accts < 40%",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "2 RE Lates in 6-12 mo",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "4 RE Lates in 12-24 mo",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "2 Rev Lates in 12-24 mo",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "Light Open Rev Depth",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "Avg Age Open",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "1 Rev Late in 2-4 yrs",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "10k+ lines",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "3+ Closed Rev Accnts",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "14+ Closed RE Accounts",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "No Open Mortgage",
+      "hex": "#212529",
+      "color": "black"
+    },
+    {
+      "factor": "Seasoned Closed Accounts",
+      "hex": "#212529",
+      "color": "black"
+    },
+    {
+      "factor": "Light Closed Rev Depth",
+      "hex": "#212529",
+      "color": "black"
+    }
+  ],
+  "red_credit_factors_count": 7,
+  "green_credit_factors_count": 5,
+  "black_credit_factors_count": 3,
+  "source": "https://assets.shifi.ai/prefi-credit-summaries/2025/10/user_2194_credit_summary_2025-10-07_173042.pdf",
+  "filename": "user_2194_credit_summary_2025-10-07_173042.pdf"
+}

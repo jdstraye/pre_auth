@@ -1,0 +1,136 @@
+{
+  "credit_score": 758,
+  "credit_score_color": "green",
+  "monthly_payments_color": null,
+  "monthly_payments": 2728,
+  "credit_freeze": 0,
+  "fraud_alert": 0,
+  "deceased": 0,
+  "age": 40,
+  "address": [
+    "244 Westerkirk Dr, Blacklick, OH 43004"
+  ],
+  "credit_card_open_totals": {
+    "balance": 49,
+    "limit": 200,
+    "Payment": 43
+  },
+  "revolving_open_count": 2,
+  "revolving_open_total": 9565,
+  "real_estate_open_count": 0,
+  "real_estate_open_total": 0,
+  "line_of_credit_accounts_open_count": 0,
+  "line_of_credit_accounts_open_total": 0,
+  "installment_open_count": 2,
+  "installment_open_total": 31222,
+  "miscellaneous_accounts_open_count": 0,
+  "miscellaneous_accounts_open_total": 0,
+  "public_records": 0,
+  "collections_open": 1,
+  "collections_closed": 0,
+  "inquiries_lt6mo": 3,
+  "late_pays_lt2yr": 0,
+  "late_pays_gt2yr": 0,
+  "credit_factors": [
+    {
+      "factor": "1 Unpaid Collection",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "$14114 Unpaid Collection(s)",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Past Due Not Late",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "No Open 1k+ Lines",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "No Open Rev Credit Lines",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "1 Charged Off Accts",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "$14114 Unpaid Collections",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "Too Few Open Rev Accounts",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "1 Inq Last 4 Mo",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "2 Inqs Fall Off In 30 Days",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "Less than 5 yrs",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "2 Total Inqs 5-6 mo",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "Good Closed Rev Depth",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "3+ Closed Rev Accnts",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Seasoned Closed Accounts",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Paid Off 100k+ RE/RE",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "No Open Mortgage",
+      "hex": "#212529",
+      "color": "black"
+    },
+    {
+      "factor": "No Rev Acct Open 10K 2yr",
+      "hex": "#212529",
+      "color": "black"
+    },
+    {
+      "factor": "1 Total Inq 0-2 Mo",
+      "hex": "#212529",
+      "color": "black"
+    }
+  ],
+  "red_credit_factors_count": 9,
+  "green_credit_factors_count": 7,
+  "black_credit_factors_count": 3,
+  "source": "https://assets.shifi.ai/prefi-credit-summaries/2025/09/user_1821_credit_summary_2025-09-15_112524.pdf",
+  "filename": "user_1821_credit_summary_2025-09-15_112524.pdf"
+}

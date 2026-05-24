@@ -1,0 +1,447 @@
+{
+  "credit_score": 728,
+  "credit_score_color": "neutral",
+  "credit_score_bbox": [
+    53,
+    71,
+    77,
+    90
+  ],
+  "credit_score_page": 0,
+  "credit_score_spans": [
+    {
+      "text": "728",
+      "rgb": [
+        247,
+        205,
+        71
+      ],
+      "hex": "#f7cd47"
+    }
+  ],
+  "monthly_payments_color": "#212529",
+  "monthly_payments": 3834,
+  "monthly_payments_bbox": [
+    167,
+    71,
+    234,
+    90
+  ],
+  "credit_freeze": 0,
+  "credit_freeze_color": "neutral",
+  "credit_freeze_bbox": [
+    53,
+    71,
+    77,
+    90
+  ],
+  "credit_freeze_page": 0,
+  "credit_freeze_spans": [
+    {
+      "text": "728",
+      "rgb": [
+        247,
+        205,
+        71
+      ],
+      "hex": "#f7cd47"
+    }
+  ],
+  "fraud_alert": 0,
+  "fraud_alert_color": "neutral",
+  "fraud_alert_bbox": [
+    53,
+    71,
+    77,
+    90
+  ],
+  "fraud_alert_page": 0,
+  "fraud_alert_spans": [
+    {
+      "text": "728",
+      "rgb": [
+        247,
+        205,
+        71
+      ],
+      "hex": "#f7cd47"
+    }
+  ],
+  "deceased": 0,
+  "deceased_color": "neutral",
+  "deceased_bbox": [
+    53,
+    71,
+    77,
+    90
+  ],
+  "deceased_page": 0,
+  "deceased_spans": [
+    {
+      "text": "728",
+      "rgb": [
+        247,
+        205,
+        71
+      ],
+      "hex": "#f7cd47"
+    }
+  ],
+  "age": 50,
+  "credit_card_open_totals_page": 2,
+  "address": [
+    "6351 S Patsburg Ct, Aurora, CO 80016"
+  ],
+  "credit_card_open_totals": {
+    "balance": 803,
+    "limit": 30000,
+    "Payment": 104
+  },
+  "credit_card_open_totals_color": "black",
+  "credit_card_open_totals_bbox": [
+    348,
+    163,
+    368,
+    175
+  ],
+  "credit_card_open_totals_spans": [
+    {
+      "text": "$803",
+      "rgb": [
+        33,
+        37,
+        41
+      ],
+      "hex": "#212529"
+    }
+  ],
+  "revolving_open_count": 6,
+  "revolving_open_total": 37417,
+  "real_estate_open_count": 1,
+  "real_estate_open_total": 368679,
+  "line_of_credit_accounts_open_count": 0,
+  "line_of_credit_accounts_open_total": 0,
+  "installment_open_count": 1,
+  "installment_open_total": 40150,
+  "miscellaneous_accounts_open_count": 0,
+  "miscellaneous_accounts_open_total": 0,
+  "public_records": 0,
+  "collections_open": 0,
+  "collections_closed": 1,
+  "inquiries_lt6mo": 2019,
+  "late_pays_lt2yr": 3,
+  "late_pays_gt2yr": 0,
+  "credit_factors": [
+    {
+      "factor": "3 RE Lates in 12-24 mo",
+      "hex": "#dc3545",
+      "color": "red",
+      "page": 0,
+      "bbox": [
+        382,
+        165,
+        498,
+        180
+      ],
+      "spans": [
+        {
+          "text": "3 RE Lates in 12-24 mo",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "canonical_key": "3_re_lates_in_12_24_mo--83dccc54ca"
+    },
+    {
+      "factor": "1 Paid Collection",
+      "hex": "#dc3545",
+      "color": "red",
+      "page": 0,
+      "bbox": [
+        382,
+        182,
+        465,
+        197
+      ],
+      "spans": [
+        {
+          "text": "1 Paid Collection",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "canonical_key": "1_paid_collection--828bda01cb"
+    },
+    {
+      "factor": "7k+ line for 4+yrs",
+      "hex": "#428f4e",
+      "color": "green",
+      "page": 0,
+      "bbox": [
+        382,
+        199,
+        467,
+        214
+      ],
+      "spans": [
+        {
+          "text": "7k+ line for 4+yrs",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "canonical_key": "7k_line_for_4_yrs--0876b651c2"
+    },
+    {
+      "factor": "Existing Open Mortgage",
+      "hex": "#428f4e",
+      "color": "green",
+      "page": 0,
+      "bbox": [
+        382,
+        216,
+        500,
+        231
+      ],
+      "spans": [
+        {
+          "text": "Existing Open Mortgage",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "canonical_key": "existing_open_mortgage--9205da8f64"
+    },
+    {
+      "factor": "Seasoned Closed Accounts",
+      "hex": "#428f4e",
+      "color": "green",
+      "page": 0,
+      "bbox": [
+        382,
+        233,
+        517,
+        248
+      ],
+      "spans": [
+        {
+          "text": "Seasoned Closed Accounts",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "canonical_key": "seasoned_closed_accounts--de9556a1be"
+    },
+    {
+      "factor": "Ok Open Rev Depth",
+      "hex": "#428f4e",
+      "color": "green",
+      "page": 0,
+      "bbox": [
+        382,
+        250,
+        481,
+        265
+      ],
+      "spans": [
+        {
+          "text": "Ok Open Rev Depth",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "canonical_key": "ok_open_rev_depth--edf7078316"
+    },
+    {
+      "factor": "3+ Closed Rev Accnts",
+      "hex": "#428f4e",
+      "color": "green",
+      "page": 0,
+      "bbox": [
+        382,
+        267,
+        491,
+        282
+      ],
+      "spans": [
+        {
+          "text": "3+ Closed Rev Accnts",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "canonical_key": "3_closed_rev_accnts--b607705a41"
+    },
+    {
+      "factor": "Closed Accnts Over 7.5k",
+      "hex": "#428f4e",
+      "color": "green",
+      "page": 0,
+      "bbox": [
+        382,
+        284,
+        503,
+        299
+      ],
+      "spans": [
+        {
+          "text": "Closed Accnts Over 7.5k",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "canonical_key": "closed_accnts_over_7_5k--d650567420"
+    },
+    {
+      "factor": "6+ Closed RE Accounts",
+      "hex": "#428f4e",
+      "color": "green",
+      "page": 0,
+      "bbox": [
+        382,
+        301,
+        499,
+        316
+      ],
+      "spans": [
+        {
+          "text": "6+ Closed RE Accounts",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "canonical_key": "6_closed_re_accounts--9cc0724cbb"
+    },
+    {
+      "factor": "Paid Off 200k+ RE/RE",
+      "hex": "#428f4e",
+      "color": "green",
+      "page": 0,
+      "bbox": [
+        382,
+        318,
+        492,
+        333
+      ],
+      "spans": [
+        {
+          "text": "Paid Off 200k+ RE/RE",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "canonical_key": "paid_off_200k_re_re--737322e983"
+    },
+    {
+      "factor": "Light Closed Rev Depth",
+      "hex": "#212529",
+      "color": "black",
+      "page": 0,
+      "bbox": [
+        382,
+        335,
+        498,
+        350
+      ],
+      "spans": [
+        {
+          "text": "Light Closed Rev Depth",
+          "rgb": [
+            33,
+            37,
+            41
+          ],
+          "hex": "#212529"
+        }
+      ],
+      "canonical_key": "light_closed_rev_depth--a5ac0c5d70"
+    },
+    {
+      "factor": "Drop Bad Auth User (WELLS FARGO CARD S",
+      "hex": "#212529",
+      "color": "black",
+      "page": 0,
+      "bbox": [
+        382,
+        352,
+        611,
+        368
+      ],
+      "spans": [
+        {
+          "text": "Drop Bad Auth User (WELLS FARGO CARD S",
+          "rgb": [
+            33,
+            37,
+            41
+          ],
+          "hex": "#212529"
+        }
+      ],
+      "canonical_key": "drop_bad_auth_user_wells_fargo_card_s--c60f52ff87"
+    }
+  ],
+  "red_credit_factors_count": 2,
+  "green_credit_factors_count": 8,
+  "black_credit_factors_count": 2,
+  "source": "data/pdf_analysis/user_573_credit_summary_2025-09-01_100658.pdf",
+  "filename": "user_573_credit_summary_2025-09-01_100658.pdf",
+  "inquiries_lt6mo_bbox": [
+    541,
+    95,
+    561,
+    107
+  ],
+  "inquiries_lt6mo_page": 2,
+  "inquiries_lt6mo_spans": [
+    {
+      "text": "2019",
+      "rgb": [
+        33,
+        37,
+        41
+      ],
+      "hex": "#212529"
+    }
+  ]
+}

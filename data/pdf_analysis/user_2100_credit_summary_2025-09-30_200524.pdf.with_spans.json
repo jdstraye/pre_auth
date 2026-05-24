@@ -1,0 +1,401 @@
+{
+  "credit_score": 649,
+  "credit_score_color": "red",
+  "credit_score_bbox": [
+    53,
+    71,
+    77,
+    90
+  ],
+  "credit_score_page": 0,
+  "credit_score_spans": [
+    {
+      "text": "649",
+      "rgb": [
+        221,
+        84,
+        53
+      ],
+      "hex": "#dd5435"
+    }
+  ],
+  "monthly_payments_color": "#212529",
+  "monthly_payments": 2984,
+  "monthly_payments_bbox": [
+    167,
+    71,
+    234,
+    90
+  ],
+  "credit_freeze": 0,
+  "credit_freeze_color": "red",
+  "credit_freeze_bbox": [
+    53,
+    71,
+    77,
+    90
+  ],
+  "credit_freeze_page": 0,
+  "credit_freeze_spans": [
+    {
+      "text": "649",
+      "rgb": [
+        221,
+        84,
+        53
+      ],
+      "hex": "#dd5435"
+    }
+  ],
+  "fraud_alert": 0,
+  "fraud_alert_color": "red",
+  "fraud_alert_bbox": [
+    53,
+    71,
+    77,
+    90
+  ],
+  "fraud_alert_page": 0,
+  "fraud_alert_spans": [
+    {
+      "text": "649",
+      "rgb": [
+        221,
+        84,
+        53
+      ],
+      "hex": "#dd5435"
+    }
+  ],
+  "deceased": 0,
+  "deceased_color": "red",
+  "deceased_bbox": [
+    53,
+    71,
+    77,
+    90
+  ],
+  "deceased_page": 0,
+  "deceased_spans": [
+    {
+      "text": "649",
+      "rgb": [
+        221,
+        84,
+        53
+      ],
+      "hex": "#dd5435"
+    }
+  ],
+  "age": 68,
+  "credit_card_open_totals_page": 2,
+  "address": [
+    "1676 Edgefield Rd, Cleveland, OH 44124",
+    "2773 Elks Way, Napa, CA 94558"
+  ],
+  "credit_card_open_totals": {
+    "balance": 44226,
+    "Percent": 145,
+    "limit": 30500,
+    "Payment": 1400
+  },
+  "credit_card_open_totals_color": "black",
+  "credit_card_open_totals_bbox": [
+    335,
+    253,
+    368,
+    266
+  ],
+  "credit_card_open_totals_spans": [
+    {
+      "text": "$44,226",
+      "rgb": [
+        33,
+        37,
+        41
+      ],
+      "hex": "#212529"
+    }
+  ],
+  "revolving_open_count": 9,
+  "revolving_open_total": 44226,
+  "real_estate_open_count": 0,
+  "real_estate_open_total": 0,
+  "line_of_credit_accounts_open_count": 0,
+  "line_of_credit_accounts_open_total": 0,
+  "installment_open_count": 8,
+  "installment_open_total": 157996,
+  "miscellaneous_accounts_open_count": 0,
+  "miscellaneous_accounts_open_total": 0,
+  "public_records": 0,
+  "collections_open": 0,
+  "collections_closed": 0,
+  "inquiries_lt6mo": 2021,
+  "late_pays_lt2yr": 4,
+  "late_pays_gt2yr": 0,
+  "credit_factors": [
+    {
+      "factor": "Total Rev Usage > 75%",
+      "hex": "#428f4e",
+      "color": "green",
+      "page": 0,
+      "bbox": [
+        382,
+        165,
+        499,
+        180
+      ],
+      "spans": [
+        {
+          "text": "Total Rev Usage > 75%",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "canonical_key": "total_rev_usage_75--b8486f74de"
+    },
+    {
+      "factor": "Pay $24666 so Accts < 40%",
+      "hex": "#dc3545",
+      "color": "red",
+      "page": 0,
+      "bbox": [
+        382,
+        182,
+        520,
+        197
+      ],
+      "spans": [
+        {
+          "text": "Pay $24666 so Accts < 40%",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "canonical_key": "pay_24666_so_accts_40--7c17fd0115"
+    },
+    {
+      "factor": "4 Rev Lates in 12-24 mo",
+      "hex": "#dc3545",
+      "color": "red",
+      "page": 0,
+      "bbox": [
+        382,
+        199,
+        502,
+        214
+      ],
+      "spans": [
+        {
+          "text": "4 Rev Lates in 12-24 mo",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "canonical_key": "4_rev_lates_in_12_24_mo--35590ea74b"
+    },
+    {
+      "factor": "1 Too Many Retail Accounts",
+      "hex": "#dc3545",
+      "color": "red",
+      "page": 0,
+      "bbox": [
+        382,
+        216,
+        520,
+        231
+      ],
+      "spans": [
+        {
+          "text": "1 Too Many Retail Accounts",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "canonical_key": "1_too_many_retail_accounts--c6f73bf862"
+    },
+    {
+      "factor": "7k+ line for 12+yrs",
+      "hex": "#428f4e",
+      "color": "green",
+      "page": 0,
+      "bbox": [
+        382,
+        233,
+        473,
+        248
+      ],
+      "spans": [
+        {
+          "text": "7k+ line for 12+yrs",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "canonical_key": "7k_line_for_12_yrs--487a417e37"
+    },
+    {
+      "factor": "Ok Open Rev Depth",
+      "hex": "#428f4e",
+      "color": "green",
+      "page": 0,
+      "bbox": [
+        382,
+        250,
+        481,
+        265
+      ],
+      "spans": [
+        {
+          "text": "Ok Open Rev Depth",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "canonical_key": "ok_open_rev_depth--edf7078316"
+    },
+    {
+      "factor": "Good Closed Rev Depth",
+      "hex": "#428f4e",
+      "color": "green",
+      "page": 0,
+      "bbox": [
+        382,
+        267,
+        501,
+        282
+      ],
+      "spans": [
+        {
+          "text": "Good Closed Rev Depth",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "canonical_key": "good_closed_rev_depth--1f7cbe1452"
+    },
+    {
+      "factor": "3+ Closed Rev Accnts",
+      "hex": "#428f4e",
+      "color": "green",
+      "page": 0,
+      "bbox": [
+        382,
+        284,
+        491,
+        299
+      ],
+      "spans": [
+        {
+          "text": "3+ Closed Rev Accnts",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "canonical_key": "3_closed_rev_accnts--b607705a41"
+    },
+    {
+      "factor": "Seasoned Closed Accounts",
+      "hex": "#428f4e",
+      "color": "green",
+      "page": 0,
+      "bbox": [
+        382,
+        301,
+        517,
+        316
+      ],
+      "spans": [
+        {
+          "text": "Seasoned Closed Accounts",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "canonical_key": "seasoned_closed_accounts--de9556a1be"
+    },
+    {
+      "factor": "No Open Mortgage",
+      "hex": "#212529",
+      "color": "black",
+      "page": 0,
+      "bbox": [
+        382,
+        318,
+        476,
+        333
+      ],
+      "spans": [
+        {
+          "text": "No Open Mortgage",
+          "rgb": [
+            33,
+            37,
+            41
+          ],
+          "hex": "#212529"
+        }
+      ],
+      "canonical_key": "no_open_mortgage--ebe5b24987"
+    }
+  ],
+  "red_credit_factors_count": 3,
+  "green_credit_factors_count": 6,
+  "black_credit_factors_count": 1,
+  "source": "data/pdf_analysis/user_2100_credit_summary_2025-09-30_200524.pdf",
+  "filename": "user_2100_credit_summary_2025-09-30_200524.pdf",
+  "inquiries_lt6mo_bbox": [
+    541,
+    95,
+    561,
+    107
+  ],
+  "inquiries_lt6mo_page": 2,
+  "inquiries_lt6mo_spans": [
+    {
+      "text": "2021",
+      "rgb": [
+        33,
+        37,
+        41
+      ],
+      "hex": "#212529"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "credit_score": 703,
+  "credit_score_color": "neutral",
+  "monthly_payments_color": null,
+  "monthly_payments": 1220,
+  "credit_freeze": 0,
+  "fraud_alert": 0,
+  "deceased": 0,
+  "age": 38,
+  "address": [
+    "5812 Walsh Pt, Colorado Springs, CO 80919",
+    "5812 Walsh Pt Apt 305, Colorado Spgs, CO 80919"
+  ],
+  "credit_card_open_totals": {
+    "balance": 24906,
+    "limit": 37700,
+    "Payment": 778
+  },
+  "revolving_open_count": 2,
+  "revolving_open_total": 24906,
+  "real_estate_open_count": 0,
+  "real_estate_open_total": 0,
+  "line_of_credit_accounts_open_count": 0,
+  "line_of_credit_accounts_open_total": 0,
+  "installment_open_count": 16,
+  "installment_open_total": 62733,
+  "miscellaneous_accounts_open_count": 0,
+  "miscellaneous_accounts_open_total": 0,
+  "public_records": 0,
+  "collections_open": 0,
+  "collections_closed": 0,
+  "inquiries_lt6mo": 0,
+  "late_pays_lt2yr": 0,
+  "late_pays_gt2yr": 0,
+  "credit_factors": [
+    {
+      "factor": "Total Rev Usage > 55%",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Pay $9826 so Accts < 40%",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "No Closed Rev Depth",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "Too Few Open Rev Accounts",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "7k+ line for 10+yrs",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Ok Open Rev Depth",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Seasoned Closed Accounts",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "11+ Closed RE Accounts",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "No Open Mortgage",
+      "hex": "#212529",
+      "color": "black"
+    }
+  ],
+  "red_credit_factors_count": 3,
+  "green_credit_factors_count": 5,
+  "black_credit_factors_count": 1,
+  "source": "https://assets.shifi.ai/prefi-credit-summaries/2025/09/user_1763_credit_summary_2025-09-10_070405.pdf",
+  "filename": "user_1763_credit_summary_2025-09-10_070405.pdf"
+}

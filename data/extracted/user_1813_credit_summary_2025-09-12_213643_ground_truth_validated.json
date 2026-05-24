@@ -1,0 +1,72 @@
+{
+  "credit_score": 798,
+  "credit_score_color": "green",
+  "monthly_payments_color": null,
+  "monthly_payments": 92,
+  "credit_freeze": 0,
+  "fraud_alert": 0,
+  "deceased": 0,
+  "age": 27,
+  "address": [
+    "4446 Lariat Ln, Lansing, MI 48917",
+    "4168 Elizabeth Ave, Canton, MI 48188"
+  ],
+  "credit_card_open_totals": {
+    "balance": 4431,
+    "limit": 24500,
+    "Payment": 92
+  },
+  "revolving_open_count": 0,
+  "revolving_open_total": 0,
+  "real_estate_open_count": 0,
+  "real_estate_open_total": 0,
+  "line_of_credit_accounts_open_count": 0,
+  "line_of_credit_accounts_open_total": 0,
+  "installment_open_count": 0,
+  "installment_open_total": 0,
+  "miscellaneous_accounts_open_count": 0,
+  "miscellaneous_accounts_open_total": 0,
+  "public_records": 0,
+  "collections_open": 0,
+  "collections_closed": 0,
+  "inquiries_lt6mo": 0,
+  "late_pays_lt2yr": 0,
+  "late_pays_gt2yr": 0,
+  "credit_factors": [
+    {
+      "factor": "No Closed Rev Depth",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "Avg Age Open",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "20k+ lines",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Ok Open Rev Depth",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "No Open Mortgage",
+      "hex": "#212529",
+      "color": "black"
+    },
+    {
+      "factor": "No Rev Acct Open 10K 2yr",
+      "hex": "#212529",
+      "color": "black"
+    }
+  ],
+  "red_credit_factors_count": 2,
+  "green_credit_factors_count": 2,
+  "black_credit_factors_count": 2,
+  "source": "https://assets.shifi.ai/prefi-credit-summaries/2025/09/user_1813_credit_summary_2025-09-12_213643.pdf",
+  "filename": "user_1813_credit_summary_2025-09-12_213643.pdf"
+}

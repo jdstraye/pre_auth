@@ -1,0 +1,102 @@
+{
+  "credit_score": 783,
+  "credit_score_color": "green",
+  "monthly_payments_color": null,
+  "monthly_payments": 33091,
+  "credit_freeze": 0,
+  "fraud_alert": 0,
+  "deceased": 0,
+  "age": 67,
+  "address": [
+    "7920 Crews Rd, Gilroy, CA 95020",
+    "13615 Mammini Ct Unit 1, San Martin, CA 95046"
+  ],
+  "credit_card_open_totals": {
+    "balance": 2497,
+    "limit": 7500,
+    "Payment": 25
+  },
+  "revolving_open_count": 1,
+  "revolving_open_total": 2497,
+  "real_estate_open_count": 3,
+  "real_estate_open_total": 3892008,
+  "line_of_credit_accounts_open_count": 0,
+  "line_of_credit_accounts_open_total": 0,
+  "installment_open_count": 3,
+  "installment_open_total": 104640,
+  "miscellaneous_accounts_open_count": 0,
+  "miscellaneous_accounts_open_total": 0,
+  "public_records": 0,
+  "collections_open": 0,
+  "collections_closed": 0,
+  "inquiries_lt6mo": 1,
+  "late_pays_lt2yr": 0,
+  "late_pays_gt2yr": 0,
+  "credit_factors": [
+    {
+      "factor": "Too Few Open Rev Accounts",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "1 Inq Last 4 Mo",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "7k+ line for 12+yrs",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Seasoned Closed Accounts",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Ok Open Rev Depth",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Good Closed Rev Depth",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "1+ Closed Rev Accnts",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Paid Off 200k+ RE/RE",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Closed Accnts Over 5k",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "No Rev Acct Open 10K 2yr",
+      "hex": "#212529",
+      "color": "black"
+    },
+    {
+      "factor": "1 Inq last 2-4 Mo",
+      "hex": "#212529",
+      "color": "black"
+    },
+    {
+      "factor": "1 Total Inq 2-4 Mo",
+      "hex": "#212529",
+      "color": "black"
+    }
+  ],
+  "red_credit_factors_count": 2,
+  "green_credit_factors_count": 7,
+  "black_credit_factors_count": 3,
+  "source": "https://assets.shifi.ai/prefi-credit-summaries/2025/10/user_2189_credit_summary_2025-10-07_150250.pdf",
+  "filename": "user_2189_credit_summary_2025-10-07_150250.pdf"
+}

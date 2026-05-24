@@ -1,0 +1,167 @@
+{
+  "credit_score": 554,
+  "credit_score_color": "red",
+  "monthly_payments_color": null,
+  "monthly_payments": 1553,
+  "credit_freeze": 0,
+  "fraud_alert": 0,
+  "deceased": 0,
+  "age": 38,
+  "address": [
+    "218 Mclaughlin Ave, Byesville, OH 43723"
+  ],
+  "credit_card_open_totals": {
+    "balance": 3173,
+    "Percent": 101,
+    "limit": 3150,
+    "Payment": 207
+  },
+  "revolving_open_count": 12,
+  "revolving_open_total": 3173,
+  "real_estate_open_count": 1,
+  "real_estate_open_total": 69426,
+  "line_of_credit_accounts_open_count": 0,
+  "line_of_credit_accounts_open_total": 0,
+  "installment_open_count": 9,
+  "installment_open_total": 22113,
+  "miscellaneous_accounts_open_count": 0,
+  "miscellaneous_accounts_open_total": 0,
+  "public_records": 0,
+  "collections_open": 1,
+  "collections_closed": 6,
+  "inquiries_lt6mo": 2,
+  "late_pays_lt2yr": 11,
+  "late_pays_gt2yr": 15,
+  "credit_factors": [
+    {
+      "factor": "6 Charged Off Accts",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "$147 Unpaid Collection(s)",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "3 RE Lates in 6-12 mo",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "1 Over Limit Accnt",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Total Rev Usage > 90%",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Past Due Not Late",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Pay $1730 so Accts < 40%",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "1 Chrgd Off Rev Acct",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "No Open 1k+ Lines",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "No Open Rev Credit Lines",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "5 RE Lates in 12-24 mo",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "2 Inq Last 4 Mo",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "2 RE Lates in 4-6 mo",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "1 RE Late in 0-3 mo",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "Avg Age Open",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "12 RE Lates in 4+ yrs",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "2 RE Lates in 2-4 yrs",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "1 Rev Late in 2-4 yrs",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "3+ Closed Rev Accnts",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Seasoned Closed Accounts",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Light Closed Rev Depth",
+      "hex": "#212529",
+      "color": "black"
+    },
+    {
+      "factor": "No Rev Acct Open 10K 2yr",
+      "hex": "#212529",
+      "color": "black"
+    },
+    {
+      "factor": "1 Inq last 2-4 Mo",
+      "hex": "#212529",
+      "color": "black"
+    },
+    {
+      "factor": "1 Total Inq 0-2 Mo",
+      "hex": "#212529",
+      "color": "black"
+    },
+    {
+      "factor": "1 Total Inq 2-4 Mo",
+      "hex": "#212529",
+      "color": "black"
+    }
+  ],
+  "red_credit_factors_count": 12,
+  "green_credit_factors_count": 8,
+  "black_credit_factors_count": 5,
+  "source": "data/pdf_analysis/user_736_credit_summary_2025-09-01_101801.pdf",
+  "filename": "user_736_credit_summary_2025-09-01_101801.pdf"
+}

@@ -1,0 +1,136 @@
+{
+  "credit_score": 563,
+  "credit_score_color": "red",
+  "monthly_payments_color": null,
+  "monthly_payments": 0,
+  "credit_freeze": 0,
+  "fraud_alert": 0,
+  "deceased": 0,
+  "age": 30,
+  "address": [
+    "6533 Manorwood Dr, Katy, TX 77493"
+  ],
+  "credit_card_open_totals": {
+    "balance": 0,
+    "limit": 300,
+    "Payment": 0
+  },
+  "revolving_open_count": 0,
+  "revolving_open_total": 0,
+  "real_estate_open_count": 0,
+  "real_estate_open_total": 0,
+  "line_of_credit_accounts_open_count": 0,
+  "line_of_credit_accounts_open_total": 0,
+  "installment_open_count": 0,
+  "installment_open_total": 0,
+  "miscellaneous_accounts_open_count": 0,
+  "miscellaneous_accounts_open_total": 0,
+  "public_records": 0,
+  "collections_open": 2,
+  "collections_closed": 0,
+  "inquiries_lt6mo": 10,
+  "late_pays_lt2yr": 0,
+  "late_pays_gt2yr": 2,
+  "credit_factors": [
+    {
+      "factor": "1 Unpaid Collection",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "$647 Unpaid Collection(s)",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Past Due Not Late",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "10 Inq Last 4 Mo",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "6 Inqs last 2 Months",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "1 Chrgd Off Rev Acct",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "No Open 1k+ Lines",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "No Open Rev Credit Lines",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "1 Charged Off Accts",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "4 Inqs last 2-4 Mo",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "Too Few Open Rev Accounts",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "6 Total Inq 0-2 Mo",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "No Closed Rev Depth",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "$647 Unpaid Collections",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "4 Total Inq 2-4 Mo",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "2 RE Lates in 2-4 yrs",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "Less than 5 yrs",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "No Open Mortgage",
+      "hex": "#212529",
+      "color": "black"
+    },
+    {
+      "factor": "No Rev Acct Open 10K 2yr",
+      "hex": "#212529",
+      "color": "black"
+    }
+  ],
+  "red_credit_factors_count": 14,
+  "green_credit_factors_count": 3,
+  "black_credit_factors_count": 2,
+  "source": "data/pdf_analysis/user_2237_credit_summary_2025-10-09_175425.pdf",
+  "filename": "user_2237_credit_summary_2025-10-09_175425.pdf"
+}

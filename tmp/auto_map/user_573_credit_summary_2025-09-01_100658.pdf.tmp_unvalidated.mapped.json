@@ -1,0 +1,413 @@
+{
+  "source_gt": "data/pdf_analysis/user_573_credit_summary_2025-09-01_100658.pdf.tmp_unvalidated.json",
+  "mapped": [
+    {
+      "input_file": "data/pdf_analysis/user_573_credit_summary_2025-09-01_100658.pdf.tmp_unvalidated.json",
+      "filename": "user_573_credit_summary_2025-09-01_100658.pdf",
+      "credit_score": 728,
+      "age": 50,
+      "address": [
+        "6351 S Patsburg Ct, Aurora, CO 80016"
+      ],
+      "factor": "3 RE Lates in 12-24 mo",
+      "color": "#dc3545",
+      "canonical_key": "3_re_lates_in_12_24_mo--83dccc54ca",
+      "page": 0,
+      "bbox": [
+        382,
+        165,
+        498,
+        180
+      ],
+      "spans": [
+        {
+          "text": "3 RE Lates in 12-24 mo",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_573_credit_summary_2025-09-01_100658.pdf.tmp_unvalidated.json",
+      "filename": "user_573_credit_summary_2025-09-01_100658.pdf",
+      "credit_score": 728,
+      "age": 50,
+      "address": [
+        "6351 S Patsburg Ct, Aurora, CO 80016"
+      ],
+      "factor": "1 Paid Collection",
+      "color": "#dc3545",
+      "canonical_key": "1_paid_collection--828bda01cb",
+      "page": 0,
+      "bbox": [
+        382,
+        182,
+        465,
+        197
+      ],
+      "spans": [
+        {
+          "text": "1 Paid Collection",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_573_credit_summary_2025-09-01_100658.pdf.tmp_unvalidated.json",
+      "filename": "user_573_credit_summary_2025-09-01_100658.pdf",
+      "credit_score": 728,
+      "age": 50,
+      "address": [
+        "6351 S Patsburg Ct, Aurora, CO 80016"
+      ],
+      "factor": "7k+ line for 4+yrs",
+      "color": "#428f4e",
+      "canonical_key": "7k_line_for_4_yrs--0876b651c2",
+      "page": 0,
+      "bbox": [
+        382,
+        199,
+        467,
+        214
+      ],
+      "spans": [
+        {
+          "text": "7k+ line for 4+yrs",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_573_credit_summary_2025-09-01_100658.pdf.tmp_unvalidated.json",
+      "filename": "user_573_credit_summary_2025-09-01_100658.pdf",
+      "credit_score": 728,
+      "age": 50,
+      "address": [
+        "6351 S Patsburg Ct, Aurora, CO 80016"
+      ],
+      "factor": "Existing Open Mortgage",
+      "color": "#428f4e",
+      "canonical_key": "existing_open_mortgage--9205da8f64",
+      "page": 0,
+      "bbox": [
+        382,
+        216,
+        500,
+        231
+      ],
+      "spans": [
+        {
+          "text": "Existing Open Mortgage",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_573_credit_summary_2025-09-01_100658.pdf.tmp_unvalidated.json",
+      "filename": "user_573_credit_summary_2025-09-01_100658.pdf",
+      "credit_score": 728,
+      "age": 50,
+      "address": [
+        "6351 S Patsburg Ct, Aurora, CO 80016"
+      ],
+      "factor": "Seasoned Closed Accounts",
+      "color": "#428f4e",
+      "canonical_key": "seasoned_closed_accounts--de9556a1be",
+      "page": 0,
+      "bbox": [
+        382,
+        233,
+        517,
+        248
+      ],
+      "spans": [
+        {
+          "text": "Seasoned Closed Accounts",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_573_credit_summary_2025-09-01_100658.pdf.tmp_unvalidated.json",
+      "filename": "user_573_credit_summary_2025-09-01_100658.pdf",
+      "credit_score": 728,
+      "age": 50,
+      "address": [
+        "6351 S Patsburg Ct, Aurora, CO 80016"
+      ],
+      "factor": "Ok Open Rev Depth",
+      "color": "#428f4e",
+      "canonical_key": "ok_open_rev_depth--edf7078316",
+      "page": 0,
+      "bbox": [
+        382,
+        250,
+        481,
+        265
+      ],
+      "spans": [
+        {
+          "text": "Ok Open Rev Depth",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_573_credit_summary_2025-09-01_100658.pdf.tmp_unvalidated.json",
+      "filename": "user_573_credit_summary_2025-09-01_100658.pdf",
+      "credit_score": 728,
+      "age": 50,
+      "address": [
+        "6351 S Patsburg Ct, Aurora, CO 80016"
+      ],
+      "factor": "3+ Closed Rev Accnts",
+      "color": "#428f4e",
+      "canonical_key": "3_closed_rev_accnts--b607705a41",
+      "page": 0,
+      "bbox": [
+        382,
+        267,
+        491,
+        282
+      ],
+      "spans": [
+        {
+          "text": "3+ Closed Rev Accnts",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_573_credit_summary_2025-09-01_100658.pdf.tmp_unvalidated.json",
+      "filename": "user_573_credit_summary_2025-09-01_100658.pdf",
+      "credit_score": 728,
+      "age": 50,
+      "address": [
+        "6351 S Patsburg Ct, Aurora, CO 80016"
+      ],
+      "factor": "Closed Accnts Over 7.5k",
+      "color": "#428f4e",
+      "canonical_key": "closed_accnts_over_7_5k--d650567420",
+      "page": 0,
+      "bbox": [
+        382,
+        284,
+        503,
+        299
+      ],
+      "spans": [
+        {
+          "text": "Closed Accnts Over 7.5k",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_573_credit_summary_2025-09-01_100658.pdf.tmp_unvalidated.json",
+      "filename": "user_573_credit_summary_2025-09-01_100658.pdf",
+      "credit_score": 728,
+      "age": 50,
+      "address": [
+        "6351 S Patsburg Ct, Aurora, CO 80016"
+      ],
+      "factor": "6+ Closed RE Accounts",
+      "color": "#428f4e",
+      "canonical_key": "6_closed_re_accounts--9cc0724cbb",
+      "page": 0,
+      "bbox": [
+        382,
+        301,
+        499,
+        316
+      ],
+      "spans": [
+        {
+          "text": "6+ Closed RE Accounts",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_573_credit_summary_2025-09-01_100658.pdf.tmp_unvalidated.json",
+      "filename": "user_573_credit_summary_2025-09-01_100658.pdf",
+      "credit_score": 728,
+      "age": 50,
+      "address": [
+        "6351 S Patsburg Ct, Aurora, CO 80016"
+      ],
+      "factor": "Paid Off 200k+ RE/RE",
+      "color": "#428f4e",
+      "canonical_key": "paid_off_200k_re_re--737322e983",
+      "page": 0,
+      "bbox": [
+        382,
+        318,
+        492,
+        333
+      ],
+      "spans": [
+        {
+          "text": "Paid Off 200k+ RE/RE",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_573_credit_summary_2025-09-01_100658.pdf.tmp_unvalidated.json",
+      "filename": "user_573_credit_summary_2025-09-01_100658.pdf",
+      "credit_score": 728,
+      "age": 50,
+      "address": [
+        "6351 S Patsburg Ct, Aurora, CO 80016"
+      ],
+      "factor": "Light Closed Rev Depth",
+      "color": "#212529",
+      "canonical_key": "light_closed_rev_depth--a5ac0c5d70",
+      "page": 0,
+      "bbox": [
+        382,
+        335,
+        498,
+        350
+      ],
+      "spans": [
+        {
+          "text": "Light Closed Rev Depth",
+          "rgb": [
+            33,
+            37,
+            41
+          ],
+          "hex": "#212529"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_573_credit_summary_2025-09-01_100658.pdf.tmp_unvalidated.json",
+      "filename": "user_573_credit_summary_2025-09-01_100658.pdf",
+      "credit_score": 728,
+      "age": 50,
+      "address": [
+        "6351 S Patsburg Ct, Aurora, CO 80016"
+      ],
+      "factor": "Drop Bad Auth User (WELLS FARGO CARD S",
+      "color": "#212529",
+      "canonical_key": "drop_bad_auth_user_wells_fargo_card_s--c60f52ff87",
+      "page": 0,
+      "bbox": [
+        382,
+        352,
+        611,
+        368
+      ],
+      "spans": [
+        {
+          "text": "Drop Bad Auth User (WELLS FARGO CARD S",
+          "rgb": [
+            33,
+            37,
+            41
+          ],
+          "hex": "#212529"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    }
+  ]
+}

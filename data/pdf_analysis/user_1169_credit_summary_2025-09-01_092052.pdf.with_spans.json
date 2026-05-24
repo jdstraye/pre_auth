@@ -1,0 +1,581 @@
+{
+  "credit_score": 604,
+  "credit_score_color": "red",
+  "credit_score_bbox": [
+    53,
+    71,
+    77,
+    90
+  ],
+  "credit_score_page": 0,
+  "credit_score_spans": [
+    {
+      "text": "604",
+      "rgb": [
+        221,
+        84,
+        53
+      ],
+      "hex": "#dd5435"
+    }
+  ],
+  "monthly_payments_color": "#212529",
+  "monthly_payments": 0,
+  "monthly_payments_bbox": [
+    167,
+    71,
+    207,
+    90
+  ],
+  "credit_freeze": 0,
+  "credit_freeze_color": "red",
+  "credit_freeze_bbox": [
+    53,
+    71,
+    77,
+    90
+  ],
+  "credit_freeze_page": 0,
+  "credit_freeze_spans": [
+    {
+      "text": "604",
+      "rgb": [
+        221,
+        84,
+        53
+      ],
+      "hex": "#dd5435"
+    }
+  ],
+  "fraud_alert": 0,
+  "fraud_alert_color": "red",
+  "fraud_alert_bbox": [
+    53,
+    71,
+    77,
+    90
+  ],
+  "fraud_alert_page": 0,
+  "fraud_alert_spans": [
+    {
+      "text": "604",
+      "rgb": [
+        221,
+        84,
+        53
+      ],
+      "hex": "#dd5435"
+    }
+  ],
+  "deceased": 0,
+  "deceased_color": "red",
+  "deceased_bbox": [
+    53,
+    71,
+    77,
+    90
+  ],
+  "deceased_page": 0,
+  "deceased_spans": [
+    {
+      "text": "604",
+      "rgb": [
+        221,
+        84,
+        53
+      ],
+      "hex": "#dd5435"
+    }
+  ],
+  "age": 60,
+  "credit_card_open_totals_page": 2,
+  "address": [
+    "3614 Balmont St, Lancaster, CA 93536",
+    "140 Mariposa Ter, Medford, OR 97504"
+  ],
+  "credit_card_open_totals": {
+    "balance": 1934,
+    "Percent": 129,
+    "limit": 1500,
+    "Payment": 0
+  },
+  "credit_card_open_totals_color": "black",
+  "credit_card_open_totals_bbox": [
+    340,
+    163,
+    368,
+    175
+  ],
+  "credit_card_open_totals_spans": [
+    {
+      "text": "$1,934",
+      "rgb": [
+        33,
+        37,
+        41
+      ],
+      "hex": "#212529"
+    }
+  ],
+  "revolving_open_count": 4,
+  "revolving_open_total": 5855,
+  "real_estate_open_count": 0,
+  "real_estate_open_total": 0,
+  "line_of_credit_accounts_open_count": 0,
+  "line_of_credit_accounts_open_total": 0,
+  "installment_open_count": 0,
+  "installment_open_total": 0,
+  "miscellaneous_accounts_open_count": 0,
+  "miscellaneous_accounts_open_total": 0,
+  "public_records": 0,
+  "collections_open": 4,
+  "collections_closed": 0,
+  "inquiries_lt6mo": 2023,
+  "late_pays_lt2yr": 0,
+  "late_pays_gt2yr": 0,
+  "credit_factors": [
+    {
+      "factor": "1 Unpaid Collection",
+      "hex": "#428f4e",
+      "color": "green",
+      "page": 0,
+      "bbox": [
+        382,
+        165,
+        478,
+        180
+      ],
+      "spans": [
+        {
+          "text": "1 Unpaid Collection",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "canonical_key": "1_unpaid_collection--dd8a490603"
+    },
+    {
+      "factor": "$1934 Unpaid Collection(s)",
+      "hex": "#428f4e",
+      "color": "green",
+      "page": 0,
+      "bbox": [
+        382,
+        182,
+        515,
+        197
+      ],
+      "spans": [
+        {
+          "text": "$1934 Unpaid Collection(s)",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "canonical_key": "1934_unpaid_collection_s--a9c7b0298a"
+    },
+    {
+      "factor": "3 Over Limit Accnt",
+      "hex": "#428f4e",
+      "color": "green",
+      "page": 0,
+      "bbox": [
+        382,
+        199,
+        472,
+        214
+      ],
+      "spans": [
+        {
+          "text": "3 Over Limit Accnt",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "canonical_key": "3_over_limit_accnt--7d17ef1587"
+    },
+    {
+      "factor": "Total Rev Usage > 90%",
+      "hex": "#428f4e",
+      "color": "green",
+      "page": 0,
+      "bbox": [
+        382,
+        216,
+        499,
+        231
+      ],
+      "spans": [
+        {
+          "text": "Total Rev Usage > 90%",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "canonical_key": "total_rev_usage_90--217ef38a5f"
+    },
+    {
+      "factor": "Past Due Not Late",
+      "hex": "#428f4e",
+      "color": "green",
+      "page": 0,
+      "bbox": [
+        382,
+        233,
+        472,
+        248
+      ],
+      "spans": [
+        {
+          "text": "Past Due Not Late",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "canonical_key": "past_due_not_late--30baf3a877"
+    },
+    {
+      "factor": "Pay $1334 so Accts < 40%",
+      "hex": "#dc3545",
+      "color": "red",
+      "page": 0,
+      "bbox": [
+        382,
+        250,
+        514,
+        265
+      ],
+      "spans": [
+        {
+          "text": "Pay $1334 so Accts < 40%",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "canonical_key": "pay_1334_so_accts_40--29a985b16a"
+    },
+    {
+      "factor": "3 Chrgd Off Rev Accts",
+      "hex": "#dc3545",
+      "color": "red",
+      "page": 0,
+      "bbox": [
+        382,
+        267,
+        492,
+        282
+      ],
+      "spans": [
+        {
+          "text": "3 Chrgd Off Rev Accts",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "canonical_key": "3_chrgd_off_rev_accts--4360e77cd1"
+    },
+    {
+      "factor": "No Open 1k+ Lines",
+      "hex": "#dc3545",
+      "color": "red",
+      "page": 0,
+      "bbox": [
+        382,
+        284,
+        477,
+        299
+      ],
+      "spans": [
+        {
+          "text": "No Open 1k+ Lines",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "canonical_key": "no_open_1k_lines--2ec57c8e70"
+    },
+    {
+      "factor": "No Open Rev Credit Lines",
+      "hex": "#dc3545",
+      "color": "red",
+      "page": 0,
+      "bbox": [
+        382,
+        301,
+        511,
+        316
+      ],
+      "spans": [
+        {
+          "text": "No Open Rev Credit Lines",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "canonical_key": "no_open_rev_credit_lines--2b0765cfbd"
+    },
+    {
+      "factor": "No Closed Rev Depth",
+      "hex": "#dc3545",
+      "color": "red",
+      "page": 0,
+      "bbox": [
+        382,
+        318,
+        489,
+        333
+      ],
+      "spans": [
+        {
+          "text": "No Closed Rev Depth",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "canonical_key": "no_closed_rev_depth--fd24789bc0"
+    },
+    {
+      "factor": "Less than 5 yrs",
+      "hex": "#dc3545",
+      "color": "red",
+      "page": 0,
+      "bbox": [
+        382,
+        335,
+        457,
+        350
+      ],
+      "spans": [
+        {
+          "text": "Less than 5 yrs",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "canonical_key": "less_than_5_yrs--49d01eded4"
+    },
+    {
+      "factor": "Seasoned Closed Accounts",
+      "hex": "#428f4e",
+      "color": "green",
+      "page": 0,
+      "bbox": [
+        382,
+        352,
+        517,
+        368
+      ],
+      "spans": [
+        {
+          "text": "Seasoned Closed Accounts",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "canonical_key": "seasoned_closed_accounts--de9556a1be"
+    },
+    {
+      "factor": "1+ Closed Rev Accnts",
+      "hex": "#428f4e",
+      "color": "green",
+      "page": 0,
+      "bbox": [
+        382,
+        369,
+        491,
+        385
+      ],
+      "spans": [
+        {
+          "text": "1+ Closed Rev Accnts",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "canonical_key": "1_closed_rev_accnts--525c47bb44"
+    },
+    {
+      "factor": "$158 Unpaid 1 Collection",
+      "hex": "#212529",
+      "color": "black",
+      "page": 0,
+      "bbox": [
+        382,
+        386,
+        505,
+        402
+      ],
+      "spans": [
+        {
+          "text": "$158 Unpaid 1 Collection",
+          "rgb": [
+            33,
+            37,
+            41
+          ],
+          "hex": "#212529"
+        }
+      ],
+      "canonical_key": "158_unpaid_1_collection--363940efe4"
+    },
+    {
+      "factor": "No Open Mortgage",
+      "hex": "#212529",
+      "color": "black",
+      "page": 0,
+      "bbox": [
+        382,
+        403,
+        476,
+        419
+      ],
+      "spans": [
+        {
+          "text": "No Open Mortgage",
+          "rgb": [
+            33,
+            37,
+            41
+          ],
+          "hex": "#212529"
+        }
+      ],
+      "canonical_key": "no_open_mortgage--ebe5b24987"
+    },
+    {
+      "factor": "Drop Bad Auth User (CITICARDS CBNA)",
+      "hex": "#212529",
+      "color": "black",
+      "page": 0,
+      "bbox": [
+        382,
+        420,
+        584,
+        436
+      ],
+      "spans": [
+        {
+          "text": "Drop Bad Auth User (CITICARDS CBNA)",
+          "rgb": [
+            33,
+            37,
+            41
+          ],
+          "hex": "#212529"
+        }
+      ],
+      "canonical_key": "drop_bad_auth_user_citicards_cbna--d779832fef"
+    },
+    {
+      "factor": "No Rev Acct Open 10K 2yr",
+      "hex": "#212529",
+      "color": "black",
+      "page": 0,
+      "bbox": [
+        382,
+        437,
+        514,
+        453
+      ],
+      "spans": [
+        {
+          "text": "No Rev Acct Open 10K 2yr",
+          "rgb": [
+            33,
+            37,
+            41
+          ],
+          "hex": "#212529"
+        }
+      ],
+      "canonical_key": "no_rev_acct_open_10k_2yr--52bc04a72c"
+    }
+  ],
+  "red_credit_factors_count": 6,
+  "green_credit_factors_count": 7,
+  "black_credit_factors_count": 4,
+  "source": "data/pdf_analysis/user_1169_credit_summary_2025-09-01_092052.pdf",
+  "filename": "user_1169_credit_summary_2025-09-01_092052.pdf",
+  "monthly_payments_page": 0,
+  "monthly_payments_spans": [
+    {
+      "text": "$0/mo",
+      "rgb": [
+        33,
+        37,
+        41
+      ],
+      "hex": "#212529"
+    }
+  ],
+  "inquiries_lt6mo_bbox": [
+    541,
+    95,
+    561,
+    107
+  ],
+  "inquiries_lt6mo_page": 2,
+  "inquiries_lt6mo_spans": [
+    {
+      "text": "2023",
+      "rgb": [
+        33,
+        37,
+        41
+      ],
+      "hex": "#212529"
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "credit_score": 622,
+  "credit_score_color": "red",
+  "monthly_payments_color": null,
+  "monthly_payments": 2854,
+  "credit_freeze": 0,
+  "fraud_alert": 0,
+  "deceased": 0,
+  "age": 40,
+  "address": [
+    "1414 Som Center Rd, Cleveland, OH 44124",
+    "1414 Som Center Rd Apt 305, Cleveland, OH 44124"
+  ],
+  "credit_card_open_totals": {
+    "balance": 7336,
+    "limit": 8600,
+    "Payment": 0
+  },
+  "revolving_open_count": 9,
+  "revolving_open_total": 9045,
+  "real_estate_open_count": 0,
+  "real_estate_open_total": 0,
+  "line_of_credit_accounts_open_count": 0,
+  "line_of_credit_accounts_open_total": 0,
+  "installment_open_count": 12,
+  "installment_open_total": 158605,
+  "miscellaneous_accounts_open_count": 0,
+  "miscellaneous_accounts_open_total": 0,
+  "public_records": 0,
+  "collections_open": 5,
+  "collections_closed": 3,
+  "inquiries_lt6mo": 0,
+  "late_pays_lt2yr": 4,
+  "late_pays_gt2yr": 3,
+  "credit_factors": [
+    {
+      "factor": "3 Charged Off Accts",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "2 Charged Off Accts",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "1 Unpaid Collection",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "$30614 Unpaid Collection(s)",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "4 RE Lates in 6-12 mo",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "1 Over Limit Accnt",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Total Rev Usage > 75%",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Past Due Not Late",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Pay $3862 so Accts < 40%",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "2 Chrgd Off Rev Accts",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "1 Charged Off Acct",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "$17800 Unpaid Collections",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "No 5k+ Lines",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "3 RE Lates in 2-4 yrs",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "Ok Open Rev Depth",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "3+ Closed Rev Accnts",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Ok Closed Rev Depth",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Seasoned Closed Accounts",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "No Open Mortgage",
+      "hex": "#212529",
+      "color": "black"
+    },
+    {
+      "factor": "No Rev Acct Open 10K 2yr",
+      "hex": "#212529",
+      "color": "black"
+    }
+  ],
+  "red_credit_factors_count": 6,
+  "green_credit_factors_count": 12,
+  "black_credit_factors_count": 2,
+  "source": "data/pdf_analysis/user_1562_credit_summary_2025-09-10_072359.pdf",
+  "filename": "user_1562_credit_summary_2025-09-10_072359.pdf"
+}

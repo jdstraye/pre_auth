@@ -1,0 +1,565 @@
+{
+  "source_gt": "data/pdf_analysis/user_1232_credit_summary_2025-09-01_092305.pdf.tmp_unvalidated.json",
+  "mapped": [
+    {
+      "input_file": "data/pdf_analysis/user_1232_credit_summary_2025-09-01_092305.pdf.tmp_unvalidated.json",
+      "filename": "user_1232_credit_summary_2025-09-01_092305.pdf",
+      "credit_score": 721,
+      "age": 44,
+      "address": [
+        "3839 Guilder Ln, Richmond, VA 23234",
+        "1368 Bryant St Ne Apt 4, Washington, DC 20018"
+      ],
+      "factor": "3 RE Lates in 4-6 mo",
+      "color": "#428f4e",
+      "canonical_key": "3_re_lates_in_4_6_mo--576c33a205",
+      "page": 0,
+      "bbox": [
+        382,
+        165,
+        486,
+        180
+      ],
+      "spans": [
+        {
+          "text": "3 RE Lates in 4-6 mo",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1232_credit_summary_2025-09-01_092305.pdf.tmp_unvalidated.json",
+      "filename": "user_1232_credit_summary_2025-09-01_092305.pdf",
+      "credit_score": 721,
+      "age": 44,
+      "address": [
+        "3839 Guilder Ln, Richmond, VA 23234",
+        "1368 Bryant St Ne Apt 4, Washington, DC 20018"
+      ],
+      "factor": "3 RE Lates in 6-12 mo",
+      "color": "#428f4e",
+      "canonical_key": "3_re_lates_in_6_12_mo--9c268dcbe5",
+      "page": 0,
+      "bbox": [
+        382,
+        182,
+        492,
+        197
+      ],
+      "spans": [
+        {
+          "text": "3 RE Lates in 6-12 mo",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1232_credit_summary_2025-09-01_092305.pdf.tmp_unvalidated.json",
+      "filename": "user_1232_credit_summary_2025-09-01_092305.pdf",
+      "credit_score": 721,
+      "age": 44,
+      "address": [
+        "3839 Guilder Ln, Richmond, VA 23234",
+        "1368 Bryant St Ne Apt 4, Washington, DC 20018"
+      ],
+      "factor": "Total Rev Usage > 90%",
+      "color": "#428f4e",
+      "canonical_key": "total_rev_usage_90--217ef38a5f",
+      "page": 0,
+      "bbox": [
+        382,
+        199,
+        499,
+        214
+      ],
+      "spans": [
+        {
+          "text": "Total Rev Usage > 90%",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1232_credit_summary_2025-09-01_092305.pdf.tmp_unvalidated.json",
+      "filename": "user_1232_credit_summary_2025-09-01_092305.pdf",
+      "credit_score": 721,
+      "age": 44,
+      "address": [
+        "3839 Guilder Ln, Richmond, VA 23234",
+        "1368 Bryant St Ne Apt 4, Washington, DC 20018"
+      ],
+      "factor": "Past Due Not Late",
+      "color": "#428f4e",
+      "canonical_key": "past_due_not_late--30baf3a877",
+      "page": 0,
+      "bbox": [
+        382,
+        216,
+        472,
+        231
+      ],
+      "spans": [
+        {
+          "text": "Past Due Not Late",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1232_credit_summary_2025-09-01_092305.pdf.tmp_unvalidated.json",
+      "filename": "user_1232_credit_summary_2025-09-01_092305.pdf",
+      "credit_score": 721,
+      "age": 44,
+      "address": [
+        "3839 Guilder Ln, Richmond, VA 23234",
+        "1368 Bryant St Ne Apt 4, Washington, DC 20018"
+      ],
+      "factor": "Pay $194 so Accts < 40%",
+      "color": "#dc3545",
+      "canonical_key": "pay_194_so_accts_40--d7c0b5e0e1",
+      "page": 0,
+      "bbox": [
+        382,
+        233,
+        508,
+        248
+      ],
+      "spans": [
+        {
+          "text": "Pay $194 so Accts < 40%",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1232_credit_summary_2025-09-01_092305.pdf.tmp_unvalidated.json",
+      "filename": "user_1232_credit_summary_2025-09-01_092305.pdf",
+      "credit_score": 721,
+      "age": 44,
+      "address": [
+        "3839 Guilder Ln, Richmond, VA 23234",
+        "1368 Bryant St Ne Apt 4, Washington, DC 20018"
+      ],
+      "factor": "No Open 1k+ Lines",
+      "color": "#dc3545",
+      "canonical_key": "no_open_1k_lines--2ec57c8e70",
+      "page": 0,
+      "bbox": [
+        382,
+        250,
+        477,
+        265
+      ],
+      "spans": [
+        {
+          "text": "No Open 1k+ Lines",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1232_credit_summary_2025-09-01_092305.pdf.tmp_unvalidated.json",
+      "filename": "user_1232_credit_summary_2025-09-01_092305.pdf",
+      "credit_score": 721,
+      "age": 44,
+      "address": [
+        "3839 Guilder Ln, Richmond, VA 23234",
+        "1368 Bryant St Ne Apt 4, Washington, DC 20018"
+      ],
+      "factor": "No Open Rev Credit Lines",
+      "color": "#dc3545",
+      "canonical_key": "no_open_rev_credit_lines--2b0765cfbd",
+      "page": 0,
+      "bbox": [
+        382,
+        267,
+        511,
+        282
+      ],
+      "spans": [
+        {
+          "text": "No Open Rev Credit Lines",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1232_credit_summary_2025-09-01_092305.pdf.tmp_unvalidated.json",
+      "filename": "user_1232_credit_summary_2025-09-01_092305.pdf",
+      "credit_score": 721,
+      "age": 44,
+      "address": [
+        "3839 Guilder Ln, Richmond, VA 23234",
+        "1368 Bryant St Ne Apt 4, Washington, DC 20018"
+      ],
+      "factor": "1 RE Late in 0-3 mo",
+      "color": "#dc3545",
+      "canonical_key": "1_re_late_in_0_3_mo--29ba2e2183",
+      "page": 0,
+      "bbox": [
+        382,
+        284,
+        480,
+        299
+      ],
+      "spans": [
+        {
+          "text": "1 RE Late in 0-3 mo",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1232_credit_summary_2025-09-01_092305.pdf.tmp_unvalidated.json",
+      "filename": "user_1232_credit_summary_2025-09-01_092305.pdf",
+      "credit_score": 721,
+      "age": 44,
+      "address": [
+        "3839 Guilder Ln, Richmond, VA 23234",
+        "1368 Bryant St Ne Apt 4, Washington, DC 20018"
+      ],
+      "factor": "4 Rev Lates in 2-4 yrs",
+      "color": "#dc3545",
+      "canonical_key": "4_rev_lates_in_2_4_yrs--6c146dddde",
+      "page": 0,
+      "bbox": [
+        382,
+        301,
+        489,
+        316
+      ],
+      "spans": [
+        {
+          "text": "4 Rev Lates in 2-4 yrs",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1232_credit_summary_2025-09-01_092305.pdf.tmp_unvalidated.json",
+      "filename": "user_1232_credit_summary_2025-09-01_092305.pdf",
+      "credit_score": 721,
+      "age": 44,
+      "address": [
+        "3839 Guilder Ln, Richmond, VA 23234",
+        "1368 Bryant St Ne Apt 4, Washington, DC 20018"
+      ],
+      "factor": "Avg Age Open",
+      "color": "#dc3545",
+      "canonical_key": "avg_age_open--8f2357d36a",
+      "page": 0,
+      "bbox": [
+        382,
+        318,
+        454,
+        333
+      ],
+      "spans": [
+        {
+          "text": "Avg Age Open",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1232_credit_summary_2025-09-01_092305.pdf.tmp_unvalidated.json",
+      "filename": "user_1232_credit_summary_2025-09-01_092305.pdf",
+      "credit_score": 721,
+      "age": 44,
+      "address": [
+        "3839 Guilder Ln, Richmond, VA 23234",
+        "1368 Bryant St Ne Apt 4, Washington, DC 20018"
+      ],
+      "factor": "No Closed Rev Depth",
+      "color": "#dc3545",
+      "canonical_key": "no_closed_rev_depth--fd24789bc0",
+      "page": 0,
+      "bbox": [
+        382,
+        335,
+        489,
+        350
+      ],
+      "spans": [
+        {
+          "text": "No Closed Rev Depth",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1232_credit_summary_2025-09-01_092305.pdf.tmp_unvalidated.json",
+      "filename": "user_1232_credit_summary_2025-09-01_092305.pdf",
+      "credit_score": 721,
+      "age": 44,
+      "address": [
+        "3839 Guilder Ln, Richmond, VA 23234",
+        "1368 Bryant St Ne Apt 4, Washington, DC 20018"
+      ],
+      "factor": "Too Few Open Rev Accounts",
+      "color": "#dc3545",
+      "canonical_key": "too_few_open_rev_accounts--ec1b6ece80",
+      "page": 0,
+      "bbox": [
+        382,
+        352,
+        526,
+        368
+      ],
+      "spans": [
+        {
+          "text": "Too Few Open Rev Accounts",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1232_credit_summary_2025-09-01_092305.pdf.tmp_unvalidated.json",
+      "filename": "user_1232_credit_summary_2025-09-01_092305.pdf",
+      "credit_score": 721,
+      "age": 44,
+      "address": [
+        "3839 Guilder Ln, Richmond, VA 23234",
+        "1368 Bryant St Ne Apt 4, Washington, DC 20018"
+      ],
+      "factor": "2 RE Lates in 2-4 yrs",
+      "color": "#dc3545",
+      "canonical_key": "2_re_lates_in_2_4_yrs--c422a7511c",
+      "page": 0,
+      "bbox": [
+        382,
+        369,
+        485,
+        385
+      ],
+      "spans": [
+        {
+          "text": "2 RE Lates in 2-4 yrs",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1232_credit_summary_2025-09-01_092305.pdf.tmp_unvalidated.json",
+      "filename": "user_1232_credit_summary_2025-09-01_092305.pdf",
+      "credit_score": 721,
+      "age": 44,
+      "address": [
+        "3839 Guilder Ln, Richmond, VA 23234",
+        "1368 Bryant St Ne Apt 4, Washington, DC 20018"
+      ],
+      "factor": "1+ Closed Rev Accnts",
+      "color": "#428f4e",
+      "canonical_key": "1_closed_rev_accnts--525c47bb44",
+      "page": 0,
+      "bbox": [
+        382,
+        386,
+        491,
+        402
+      ],
+      "spans": [
+        {
+          "text": "1+ Closed Rev Accnts",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1232_credit_summary_2025-09-01_092305.pdf.tmp_unvalidated.json",
+      "filename": "user_1232_credit_summary_2025-09-01_092305.pdf",
+      "credit_score": 721,
+      "age": 44,
+      "address": [
+        "3839 Guilder Ln, Richmond, VA 23234",
+        "1368 Bryant St Ne Apt 4, Washington, DC 20018"
+      ],
+      "factor": "No Open Mortgage",
+      "color": "#212529",
+      "canonical_key": "no_open_mortgage--ebe5b24987",
+      "page": 0,
+      "bbox": [
+        382,
+        403,
+        476,
+        419
+      ],
+      "spans": [
+        {
+          "text": "No Open Mortgage",
+          "rgb": [
+            33,
+            37,
+            41
+          ],
+          "hex": "#212529"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1232_credit_summary_2025-09-01_092305.pdf.tmp_unvalidated.json",
+      "filename": "user_1232_credit_summary_2025-09-01_092305.pdf",
+      "credit_score": 721,
+      "age": 44,
+      "address": [
+        "3839 Guilder Ln, Richmond, VA 23234",
+        "1368 Bryant St Ne Apt 4, Washington, DC 20018"
+      ],
+      "factor": "No Rev Acct Open 10K 2yr",
+      "color": "#212529",
+      "canonical_key": "no_rev_acct_open_10k_2yr--52bc04a72c",
+      "page": 0,
+      "bbox": [
+        382,
+        420,
+        514,
+        436
+      ],
+      "spans": [
+        {
+          "text": "No Rev Acct Open 10K 2yr",
+          "rgb": [
+            33,
+            37,
+            41
+          ],
+          "hex": "#212529"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "credit_score": 775,
+  "credit_score_color": "green",
+  "monthly_payments_color": null,
+  "monthly_payments": 350,
+  "credit_freeze": 0,
+  "fraud_alert": 0,
+  "deceased": 0,
+  "age": 37,
+  "address": [
+    "7545 Nw 44th St, Lauderhill, FL 33319",
+    "10126 Blackwell Dr, Raleigh, NC 27617"
+  ],
+  "credit_card_open_totals": {
+    "balance": 6652,
+    "limit": 101600,
+    "Payment": 350
+  },
+  "revolving_open_count": 12,
+  "revolving_open_total": 6652,
+  "real_estate_open_count": 0,
+  "real_estate_open_total": 0,
+  "line_of_credit_accounts_open_count": 0,
+  "line_of_credit_accounts_open_total": 0,
+  "installment_open_count": 0,
+  "installment_open_total": 0,
+  "miscellaneous_accounts_open_count": 0,
+  "miscellaneous_accounts_open_total": 0,
+  "public_records": 0,
+  "collections_open": 0,
+  "collections_closed": 0,
+  "inquiries_lt6mo": 1,
+  "late_pays_lt2yr": 0,
+  "late_pays_gt2yr": 2,
+  "credit_factors": [
+    {
+      "factor": "2 Rev Lates in 2-4 yrs",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "Less than 5 yrs",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "7k+ line for 4+yrs",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Great Closed Rev Depth",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Ok Open Rev Depth",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "3+ Closed Rev Accnts",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Seasoned Closed Accounts",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Closed Accnts Over 5k",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "No Open Mortgage",
+      "hex": "#212529",
+      "color": "black"
+    },
+    {
+      "factor": "1 Inqs Fall Off In 30 Days",
+      "hex": "#212529",
+      "color": "black"
+    },
+    {
+      "factor": "1 Total Inqs 5-6 mo",
+      "hex": "#212529",
+      "color": "black"
+    }
+  ],
+  "red_credit_factors_count": 2,
+  "green_credit_factors_count": 6,
+  "black_credit_factors_count": 3,
+  "source": "https://assets.shifi.ai/prefi-credit-summaries/2025/09/user_955_credit_summary_2025-09-01_131703.pdf",
+  "filename": "user_955_credit_summary_2025-09-01_131703.pdf"
+}

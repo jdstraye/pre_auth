@@ -1,0 +1,72 @@
+{
+  "credit_score": 727,
+  "credit_score_color": "neutral",
+  "monthly_payments_color": null,
+  "monthly_payments": 860,
+  "credit_freeze": 0,
+  "fraud_alert": 0,
+  "deceased": 0,
+  "age": 19,
+  "address": [
+    "1372 Colliers Pkwy Unit 203, Erie, CO 80516",
+    "28537 Avocado Pl, Santa Clarita, CA 91390"
+  ],
+  "credit_card_open_totals": {
+    "balance": 55,
+    "limit": 4200,
+    "Payment": 25
+  },
+  "revolving_open_count": 4,
+  "revolving_open_total": 55,
+  "real_estate_open_count": 0,
+  "real_estate_open_total": 0,
+  "line_of_credit_accounts_open_count": 0,
+  "line_of_credit_accounts_open_total": 0,
+  "installment_open_count": 2,
+  "installment_open_total": 31386,
+  "miscellaneous_accounts_open_count": 0,
+  "miscellaneous_accounts_open_total": 0,
+  "public_records": 0,
+  "collections_open": 0,
+  "collections_closed": 0,
+  "inquiries_lt6mo": 0,
+  "late_pays_lt2yr": 0,
+  "late_pays_gt2yr": 0,
+  "credit_factors": [
+    {
+      "factor": "No Open Rev Credit Lines",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "No 3k+ Lines",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "Avg Age Open",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "No Closed Rev Depth",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "No Open Mortgage",
+      "hex": "#212529",
+      "color": "black"
+    },
+    {
+      "factor": "No Rev Acct Open 10K 2yr",
+      "hex": "#212529",
+      "color": "black"
+    }
+  ],
+  "red_credit_factors_count": 4,
+  "green_credit_factors_count": 0,
+  "black_credit_factors_count": 2,
+  "source": "https://assets.shifi.ai/prefi-credit-summaries/2025/09/user_752_credit_summary_2025-09-01_102001.pdf",
+  "filename": "user_752_credit_summary_2025-09-01_102001.pdf"
+}

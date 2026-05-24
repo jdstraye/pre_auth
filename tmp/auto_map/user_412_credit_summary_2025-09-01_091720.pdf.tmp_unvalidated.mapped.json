@@ -1,0 +1,549 @@
+{
+  "source_gt": "data/pdf_analysis/user_412_credit_summary_2025-09-01_091720.pdf.tmp_unvalidated.json",
+  "mapped": [
+    {
+      "input_file": "data/pdf_analysis/user_412_credit_summary_2025-09-01_091720.pdf.tmp_unvalidated.json",
+      "filename": "user_412_credit_summary_2025-09-01_091720.pdf",
+      "credit_score": 651,
+      "age": 73,
+      "address": [
+        "1113 Aubuchon Rd, Richmond, VA 23223"
+      ],
+      "factor": "1 Over Limit Accnt",
+      "color": "#428f4e",
+      "canonical_key": "1_over_limit_accnt--f236d604ed",
+      "page": 0,
+      "bbox": [
+        382,
+        165,
+        472,
+        180
+      ],
+      "spans": [
+        {
+          "text": "1 Over Limit Accnt",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_412_credit_summary_2025-09-01_091720.pdf.tmp_unvalidated.json",
+      "filename": "user_412_credit_summary_2025-09-01_091720.pdf",
+      "credit_score": 651,
+      "age": 73,
+      "address": [
+        "1113 Aubuchon Rd, Richmond, VA 23223"
+      ],
+      "factor": "Total Rev Usage > 75%",
+      "color": "#428f4e",
+      "canonical_key": "total_rev_usage_75--b8486f74de",
+      "page": 0,
+      "bbox": [
+        382,
+        182,
+        499,
+        197
+      ],
+      "spans": [
+        {
+          "text": "Total Rev Usage > 75%",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_412_credit_summary_2025-09-01_091720.pdf.tmp_unvalidated.json",
+      "filename": "user_412_credit_summary_2025-09-01_091720.pdf",
+      "credit_score": 651,
+      "age": 73,
+      "address": [
+        "1113 Aubuchon Rd, Richmond, VA 23223"
+      ],
+      "factor": "Pay $2529 so Accts < 40%",
+      "color": "#dc3545",
+      "canonical_key": "pay_2529_so_accts_40--10f6b81dff",
+      "page": 0,
+      "bbox": [
+        382,
+        199,
+        514,
+        214
+      ],
+      "spans": [
+        {
+          "text": "Pay $2529 so Accts < 40%",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_412_credit_summary_2025-09-01_091720.pdf.tmp_unvalidated.json",
+      "filename": "user_412_credit_summary_2025-09-01_091720.pdf",
+      "credit_score": 651,
+      "age": 73,
+      "address": [
+        "1113 Aubuchon Rd, Richmond, VA 23223"
+      ],
+      "factor": "No Open Rev Credit Lines",
+      "color": "#dc3545",
+      "canonical_key": "no_open_rev_credit_lines--2b0765cfbd",
+      "page": 0,
+      "bbox": [
+        382,
+        216,
+        511,
+        231
+      ],
+      "spans": [
+        {
+          "text": "No Open Rev Credit Lines",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_412_credit_summary_2025-09-01_091720.pdf.tmp_unvalidated.json",
+      "filename": "user_412_credit_summary_2025-09-01_091720.pdf",
+      "credit_score": 651,
+      "age": 73,
+      "address": [
+        "1113 Aubuchon Rd, Richmond, VA 23223"
+      ],
+      "factor": "6 Rev Lates in 2-4 yrs",
+      "color": "#dc3545",
+      "canonical_key": "6_rev_lates_in_2_4_yrs--ee5ffb9a1a",
+      "page": 0,
+      "bbox": [
+        382,
+        233,
+        489,
+        248
+      ],
+      "spans": [
+        {
+          "text": "6 Rev Lates in 2-4 yrs",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_412_credit_summary_2025-09-01_091720.pdf.tmp_unvalidated.json",
+      "filename": "user_412_credit_summary_2025-09-01_091720.pdf",
+      "credit_score": 651,
+      "age": 73,
+      "address": [
+        "1113 Aubuchon Rd, Richmond, VA 23223"
+      ],
+      "factor": "No 3k+ Lines",
+      "color": "#dc3545",
+      "canonical_key": "no_3k_lines--b92861114e",
+      "page": 0,
+      "bbox": [
+        382,
+        250,
+        447,
+        265
+      ],
+      "spans": [
+        {
+          "text": "No 3k+ Lines",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_412_credit_summary_2025-09-01_091720.pdf.tmp_unvalidated.json",
+      "filename": "user_412_credit_summary_2025-09-01_091720.pdf",
+      "credit_score": 651,
+      "age": 73,
+      "address": [
+        "1113 Aubuchon Rd, Richmond, VA 23223"
+      ],
+      "factor": "15 RE Lates in 2-4 yrs",
+      "color": "#dc3545",
+      "canonical_key": "15_re_lates_in_2_4_yrs--321f345702",
+      "page": 0,
+      "bbox": [
+        382,
+        267,
+        491,
+        282
+      ],
+      "spans": [
+        {
+          "text": "15 RE Lates in 2-4 yrs",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_412_credit_summary_2025-09-01_091720.pdf.tmp_unvalidated.json",
+      "filename": "user_412_credit_summary_2025-09-01_091720.pdf",
+      "credit_score": 651,
+      "age": 73,
+      "address": [
+        "1113 Aubuchon Rd, Richmond, VA 23223"
+      ],
+      "factor": "1 Rev Late in 6-12 mo",
+      "color": "#dc3545",
+      "canonical_key": "1_rev_late_in_6_12_mo--0886308c49",
+      "page": 0,
+      "bbox": [
+        382,
+        284,
+        490,
+        299
+      ],
+      "spans": [
+        {
+          "text": "1 Rev Late in 6-12 mo",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_412_credit_summary_2025-09-01_091720.pdf.tmp_unvalidated.json",
+      "filename": "user_412_credit_summary_2025-09-01_091720.pdf",
+      "credit_score": 651,
+      "age": 73,
+      "address": [
+        "1113 Aubuchon Rd, Richmond, VA 23223"
+      ],
+      "factor": "Great Closed Rev Depth",
+      "color": "#428f4e",
+      "canonical_key": "great_closed_rev_depth--01b74bb769",
+      "page": 0,
+      "bbox": [
+        382,
+        301,
+        502,
+        316
+      ],
+      "spans": [
+        {
+          "text": "Great Closed Rev Depth",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_412_credit_summary_2025-09-01_091720.pdf.tmp_unvalidated.json",
+      "filename": "user_412_credit_summary_2025-09-01_091720.pdf",
+      "credit_score": 651,
+      "age": 73,
+      "address": [
+        "1113 Aubuchon Rd, Richmond, VA 23223"
+      ],
+      "factor": "Seasoned Closed Accounts",
+      "color": "#428f4e",
+      "canonical_key": "seasoned_closed_accounts--de9556a1be",
+      "page": 0,
+      "bbox": [
+        382,
+        318,
+        517,
+        333
+      ],
+      "spans": [
+        {
+          "text": "Seasoned Closed Accounts",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_412_credit_summary_2025-09-01_091720.pdf.tmp_unvalidated.json",
+      "filename": "user_412_credit_summary_2025-09-01_091720.pdf",
+      "credit_score": 651,
+      "age": 73,
+      "address": [
+        "1113 Aubuchon Rd, Richmond, VA 23223"
+      ],
+      "factor": "3+ Closed Rev Accnts",
+      "color": "#428f4e",
+      "canonical_key": "3_closed_rev_accnts--b607705a41",
+      "page": 0,
+      "bbox": [
+        382,
+        335,
+        491,
+        350
+      ],
+      "spans": [
+        {
+          "text": "3+ Closed Rev Accnts",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_412_credit_summary_2025-09-01_091720.pdf.tmp_unvalidated.json",
+      "filename": "user_412_credit_summary_2025-09-01_091720.pdf",
+      "credit_score": 651,
+      "age": 73,
+      "address": [
+        "1113 Aubuchon Rd, Richmond, VA 23223"
+      ],
+      "factor": "Closed Accnts Over 10k",
+      "color": "#428f4e",
+      "canonical_key": "closed_accnts_over_10k--f836399f79",
+      "page": 0,
+      "bbox": [
+        382,
+        352,
+        500,
+        368
+      ],
+      "spans": [
+        {
+          "text": "Closed Accnts Over 10k",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_412_credit_summary_2025-09-01_091720.pdf.tmp_unvalidated.json",
+      "filename": "user_412_credit_summary_2025-09-01_091720.pdf",
+      "credit_score": 651,
+      "age": 73,
+      "address": [
+        "1113 Aubuchon Rd, Richmond, VA 23223"
+      ],
+      "factor": "12+ Closed RE Accounts",
+      "color": "#428f4e",
+      "canonical_key": "12_closed_re_accounts--3cb652d0de",
+      "page": 0,
+      "bbox": [
+        382,
+        369,
+        505,
+        385
+      ],
+      "spans": [
+        {
+          "text": "12+ Closed RE Accounts",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_412_credit_summary_2025-09-01_091720.pdf.tmp_unvalidated.json",
+      "filename": "user_412_credit_summary_2025-09-01_091720.pdf",
+      "credit_score": 651,
+      "age": 73,
+      "address": [
+        "1113 Aubuchon Rd, Richmond, VA 23223"
+      ],
+      "factor": "Paid Off 200k+ RE/RE",
+      "color": "#428f4e",
+      "canonical_key": "paid_off_200k_re_re--737322e983",
+      "page": 0,
+      "bbox": [
+        382,
+        386,
+        492,
+        402
+      ],
+      "spans": [
+        {
+          "text": "Paid Off 200k+ RE/RE",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_412_credit_summary_2025-09-01_091720.pdf.tmp_unvalidated.json",
+      "filename": "user_412_credit_summary_2025-09-01_091720.pdf",
+      "credit_score": 651,
+      "age": 73,
+      "address": [
+        "1113 Aubuchon Rd, Richmond, VA 23223"
+      ],
+      "factor": "No Open Mortgage",
+      "color": "#212529",
+      "canonical_key": "no_open_mortgage--ebe5b24987",
+      "page": 0,
+      "bbox": [
+        382,
+        403,
+        476,
+        419
+      ],
+      "spans": [
+        {
+          "text": "No Open Mortgage",
+          "rgb": [
+            33,
+            37,
+            41
+          ],
+          "hex": "#212529"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_412_credit_summary_2025-09-01_091720.pdf.tmp_unvalidated.json",
+      "filename": "user_412_credit_summary_2025-09-01_091720.pdf",
+      "credit_score": 651,
+      "age": 73,
+      "address": [
+        "1113 Aubuchon Rd, Richmond, VA 23223"
+      ],
+      "factor": "No Rev Acct Open 10K 2yr",
+      "color": "#212529",
+      "canonical_key": "no_rev_acct_open_10k_2yr--52bc04a72c",
+      "page": 0,
+      "bbox": [
+        382,
+        420,
+        514,
+        436
+      ],
+      "spans": [
+        {
+          "text": "No Rev Acct Open 10K 2yr",
+          "rgb": [
+            33,
+            37,
+            41
+          ],
+          "hex": "#212529"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    }
+  ]
+}

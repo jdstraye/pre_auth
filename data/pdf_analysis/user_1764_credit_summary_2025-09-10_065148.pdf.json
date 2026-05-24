@@ -1,0 +1,128 @@
+{
+  "credit_score": 656,
+  "credit_score_color": "neutral",
+  "monthly_payments_color": null,
+  "monthly_payments": 692,
+  "credit_freeze": 0,
+  "fraud_alert": 0,
+  "deceased": 0,
+  "age": 83,
+  "address": [
+    "3593 W Ethan Crossing Ln, Tucson, AZ 85741",
+    "3165 N Iroquois Ave #1, Tucson, AZ 85705"
+  ],
+  "credit_card_open_totals": {
+    "balance": 13022,
+    "Percent": 130,
+    "limit": 10000,
+    "Payment": 419
+  },
+  "revolving_open_count": 4,
+  "revolving_open_total": 13022,
+  "real_estate_open_count": 0,
+  "real_estate_open_total": 0,
+  "line_of_credit_accounts_open_count": 0,
+  "line_of_credit_accounts_open_total": 0,
+  "installment_open_count": 1,
+  "installment_open_total": 9740,
+  "miscellaneous_accounts_open_count": 0,
+  "miscellaneous_accounts_open_total": 0,
+  "public_records": 1,
+  "public_records_details": {
+    "detail": "Bankruptcy Discharged CH-13 Discharged CH-13",
+    "date": "2020-06-16",
+    "color": "red"
+  },
+  "collections_open": 0,
+  "collections_closed": 0,
+  "inquiries_lt6mo": 0,
+  "late_pays_lt2yr": 0,
+  "late_pays_gt2yr": 5,
+  "credit_factors": [
+    {
+      "factor": "Total Rev Usage > 90%",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Pay $7662 so Accts < 40%",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "BK w/ Neg Credit",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "C-13 BK in Last 6yrs",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "Avg Age Open",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "3 Rev Lates in 4+ yrs",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "No 7.5k+ Lines",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "2 RE Lates in 4+ yrs",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "Great Closed Rev Depth",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Ok Open Rev Depth",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "3+ Closed Rev Accnts",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Seasoned Closed Accounts",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Closed Accnts Over 10k",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "6+ Closed RE Accounts",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "No Open Mortgage",
+      "hex": "#212529",
+      "color": "black"
+    },
+    {
+      "factor": "No Rev Acct Open 10K 2yr",
+      "hex": "#212529",
+      "color": "black"
+    }
+  ],
+  "red_credit_factors_count": 7,
+  "green_credit_factors_count": 7,
+  "black_credit_factors_count": 2,
+  "source": "data/pdf_analysis/user_1764_credit_summary_2025-09-10_065148.pdf",
+  "filename": "user_1764_credit_summary_2025-09-10_065148.pdf"
+}

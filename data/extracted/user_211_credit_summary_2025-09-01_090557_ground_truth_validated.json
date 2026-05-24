@@ -1,0 +1,222 @@
+{
+  "credit_score": 567,
+  "credit_score_color": "red",
+  "credit_score_bbox": [
+    53,
+    71,
+    77,
+    90
+  ],
+  "credit_score_page": 0,
+  "credit_score_spans": [
+    {
+      "text": "567",
+      "rgb": [
+        173,
+        48,
+        46
+      ],
+      "hex": "#ad302e"
+    }
+  ],
+  "monthly_payments_color": "#212529",
+  "monthly_payments": 156,
+  "monthly_payments_bbox": [
+    167,
+    71,
+    223,
+    90
+  ],
+  "credit_freeze": 0,
+  "credit_freeze_color": "red",
+  "credit_freeze_bbox": [
+    53,
+    71,
+    77,
+    90
+  ],
+  "credit_freeze_page": 0,
+  "credit_freeze_spans": [
+    {
+      "text": "567",
+      "rgb": [
+        173,
+        48,
+        46
+      ],
+      "hex": "#ad302e"
+    }
+  ],
+  "fraud_alert": 0,
+  "fraud_alert_color": "red",
+  "fraud_alert_bbox": [
+    53,
+    71,
+    77,
+    90
+  ],
+  "fraud_alert_page": 0,
+  "fraud_alert_spans": [
+    {
+      "text": "567",
+      "rgb": [
+        173,
+        48,
+        46
+      ],
+      "hex": "#ad302e"
+    }
+  ],
+  "deceased": 0,
+  "deceased_color": "red",
+  "deceased_bbox": [
+    53,
+    71,
+    77,
+    90
+  ],
+  "deceased_page": 0,
+  "deceased_spans": [
+    {
+      "text": "567",
+      "rgb": [
+        173,
+        48,
+        46
+      ],
+      "hex": "#ad302e"
+    }
+  ],
+  "age": 49,
+  "credit_card_open_totals_page": 2,
+  "address": [
+    "4450 Nw 30th St, Coconut Creek, FL 33066",
+    "4450 Nw 30th St Apt 315, Coconut Creek, FL 33066"
+  ],
+  "credit_card_open_totals": {
+    "balance": 46112,
+    "limit": 58007,
+    "Payment": 156
+  },
+  "credit_card_open_totals_color": "red",
+  "credit_card_open_totals_bbox": [
+    335,
+    253,
+    368,
+    266
+  ],
+  "credit_card_open_totals_spans": [
+    {
+      "text": "$46,112",
+      "rgb": [
+        220,
+        53,
+        69
+      ],
+      "hex": "#dc3545"
+    }
+  ],
+  "revolving_open_count": 4,
+  "revolving_open_total": 35650,
+  "real_estate_open_count": 0,
+  "real_estate_open_total": 0,
+  "line_of_credit_accounts_open_count": 0,
+  "line_of_credit_accounts_open_total": 0,
+  "installment_open_count": 1,
+  "installment_open_total": 6024,
+  "miscellaneous_accounts_open_count": 0,
+  "miscellaneous_accounts_open_total": 0,
+  "public_records": 0,
+  "collections_open": 6,
+  "collections_closed": 0,
+  "inquiries_lt6mo": 1,
+  "late_pays_lt2yr": 0,
+  "late_pays_gt2yr": 0,
+  "credit_factors": [
+    {
+      "factor": "$47992 Unpaid Collection(s)",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "2 Over Limit Accnt",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Total Rev Usage > 90%",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Past Due Not Late",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Pay $29709 so Accts < 40%",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "5 Chrgd Off Rev Accts",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "1 Charged Off Acct 2-4",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "7k+ line for 8+yrs",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Great Closed Rev Depth",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Ok Open Rev Depth",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "3+ Closed Rev Accnts",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Closed Accnts Over 10k",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Seasoned Closed Accounts",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "No Open Mortgage",
+      "hex": "#212529",
+      "color": "black"
+    },
+    {
+      "factor": "1 Inqs Fall Off In 30 Days",
+      "hex": "#212529",
+      "color": "black"
+    },
+    {
+      "factor": "1 Total Inqs 5-6 mo",
+      "hex": "#212529",
+      "color": "black"
+    }
+  ],
+  "red_credit_factors_count": 3,
+  "green_credit_factors_count": 10,
+  "black_credit_factors_count": 3,
+  "source": "https://assets.shifi.ai/prefi-credit-summaries/2025/09/user_211_credit_summary_2025-09-01_090557.pdf",
+  "filename": "user_211_credit_summary_2025-09-01_090557.pdf"
+}

@@ -1,0 +1,131 @@
+{
+  "credit_score": 536,
+  "credit_score_color": "red",
+  "monthly_payments_color": null,
+  "monthly_payments": 0,
+  "credit_freeze": 0,
+  "fraud_alert": 0,
+  "deceased": 0,
+  "age": 38,
+  "address": [
+    "68 Redbud Rd, Piscataway, NJ 08854"
+  ],
+  "credit_card_open_totals": {
+    "balance": 0,
+    "limit": 0,
+    "Payment": 0
+  },
+  "revolving_open_count": 0,
+  "revolving_open_total": 0,
+  "real_estate_open_count": 0,
+  "real_estate_open_total": 0,
+  "line_of_credit_accounts_open_count": 0,
+  "line_of_credit_accounts_open_total": 0,
+  "installment_open_count": 0,
+  "installment_open_total": 0,
+  "miscellaneous_accounts_open_count": 0,
+  "miscellaneous_accounts_open_total": 0,
+  "public_records": 1,
+  "public_records_details": {
+    "detail": "Bankruptcy CH-13 Filed CH-13 Filed",
+    "date": "2025-06-30",
+    "color": "red"
+  },
+  "collections_open": 0,
+  "collections_closed": 0,
+  "inquiries_lt6mo": 2,
+  "late_pays_lt2yr": 3,
+  "late_pays_gt2yr": 2,
+  "credit_factors": [
+    {
+      "factor": "2 Rev Lates in 4-6 mo",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "No Open 1k+ Lines",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "No Open Rev Credit Lines",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "Too Few Open Rev Accounts",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "1 Rev Late in 6-12 mo",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "BK w/ Neg Credit",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "C-13 BK in Last 6yrs",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "Avg Age Open",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "No Closed Rev Depth",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "2 Rev Lates in 4+ yrs",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "Accounts Too New",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "1 Too Many Retail Accounts",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "1+ Closed Rev Accnts",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "No Open Mortgage",
+      "hex": "#212529",
+      "color": "black"
+    },
+    {
+      "factor": "No Rev Acct Open 10K 2yr",
+      "hex": "#212529",
+      "color": "black"
+    },
+    {
+      "factor": "1 Inqs Fall Off In 30 Days",
+      "hex": "#212529",
+      "color": "black"
+    },
+    {
+      "factor": "1 Total Inqs 5-6 mo",
+      "hex": "#212529",
+      "color": "black"
+    }
+  ],
+  "red_credit_factors_count": 12,
+  "green_credit_factors_count": 1,
+  "black_credit_factors_count": 4,
+  "source": "https://assets.shifi.ai/prefi-credit-summaries/2025/09/user_1766_credit_summary_2025-09-10_065201.pdf",
+  "filename": "user_1766_credit_summary_2025-09-10_065201.pdf"
+}

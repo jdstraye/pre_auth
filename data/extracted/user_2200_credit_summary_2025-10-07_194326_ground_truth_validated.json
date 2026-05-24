@@ -1,0 +1,106 @@
+{
+  "credit_score": 836,
+  "credit_score_color": "green",
+  "monthly_payments_color": null,
+  "monthly_payments": 2215,
+  "credit_freeze": 0,
+  "fraud_alert": 0,
+  "deceased": 0,
+  "age": 63,
+  "address": [
+    "5 17th Ave N Apt 502, Jacksonville, FL 32257"
+  ],
+  "credit_card_open_totals": {
+    "balance": 0,
+    "limit": 13000,
+    "Payment": 0
+  },
+  "revolving_open_count": 1,
+  "revolving_open_total": 0,
+  "real_estate_open_count": 1,
+  "real_estate_open_total": 169513,
+  "line_of_credit_accounts_open_count": 1,
+  "line_of_credit_accounts_open_total": 60010,
+  "installment_open_count": 0,
+  "installment_open_total": 0,
+  "miscellaneous_accounts_open_count": 0,
+  "miscellaneous_accounts_open_total": 0,
+  "public_records": 0,
+  "collections_open": 0,
+  "collections_closed": 0,
+  "inquiries_lt6mo": 0,
+  "late_pays_lt2yr": 0,
+  "late_pays_gt2yr": 1,
+  "credit_factors": [
+    {
+      "factor": "Light Open Rev Depth",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "Too Few Open Rev Accounts",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "Avg Age Open",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "1 Too Many Retail Accounts",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "1 RE Late in 2-4 yrs",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "12k+ lines",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Seasoned Closed Accounts",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Great Closed Rev Depth",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Closed Accnts Over 7.5k",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "1+ Closed Rev Accnts",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "9+ Closed RE Accounts",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Paid Off 200k+ RE/RE",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "No Rev Acct Open 10K 2yr",
+      "hex": "#212529",
+      "color": "black"
+    }
+  ],
+  "red_credit_factors_count": 5,
+  "green_credit_factors_count": 7,
+  "black_credit_factors_count": 1,
+  "source": "https://assets.shifi.ai/prefi-credit-summaries/2025/10/user_2200_credit_summary_2025-10-07_194326.pdf",
+  "filename": "user_2200_credit_summary_2025-10-07_194326.pdf"
+}

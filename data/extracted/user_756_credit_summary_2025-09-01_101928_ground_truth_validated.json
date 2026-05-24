@@ -1,0 +1,92 @@
+{
+  "credit_score": 743,
+  "credit_score_color": "neutral",
+  "monthly_payments_color": null,
+  "monthly_payments": 678,
+  "credit_freeze": 0,
+  "fraud_alert": 0,
+  "deceased": 0,
+  "age": 57,
+  "address": [
+    "14315 Bowie Rd, Brooksville, FL 34614",
+    "14315 Bowie Rd, Weeki Wachee, FL 34614"
+  ],
+  "credit_card_open_totals": {
+    "balance": 22338,
+    "limit": 38900,
+    "Payment": 321
+  },
+  "revolving_open_count": 6,
+  "revolving_open_total": 22338,
+  "real_estate_open_count": 0,
+  "real_estate_open_total": 0,
+  "line_of_credit_accounts_open_count": 0,
+  "line_of_credit_accounts_open_total": 0,
+  "installment_open_count": 1,
+  "installment_open_total": 14040,
+  "miscellaneous_accounts_open_count": 0,
+  "miscellaneous_accounts_open_total": 0,
+  "public_records": 0,
+  "collections_open": 0,
+  "collections_closed": 0,
+  "inquiries_lt6mo": 0,
+  "late_pays_lt2yr": 0,
+  "late_pays_gt2yr": 0,
+  "credit_factors": [
+    {
+      "factor": "Total Rev Usage > 55%",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Pay $9501 so Accts < 40%",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "7k+ line for 12+yrs",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Ok Open Rev Depth",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Seasoned Closed Accounts",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Good Closed Rev Depth",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "2+ Closed Rev Accnts",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Closed Accnts Over 7.5k",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "6+ Closed RE Accounts",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "No Open Mortgage",
+      "hex": "#212529",
+      "color": "black"
+    }
+  ],
+  "red_credit_factors_count": 1,
+  "green_credit_factors_count": 8,
+  "black_credit_factors_count": 1,
+  "source": "https://assets.shifi.ai/prefi-credit-summaries/2025/09/user_756_credit_summary_2025-09-01_101928.pdf",
+  "filename": "user_756_credit_summary_2025-09-01_101928.pdf"
+}

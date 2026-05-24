@@ -1,0 +1,515 @@
+{
+  "source_gt": "data/pdf_analysis/user_640_credit_summary_2025-09-01_101309.pdf.tmp_unvalidated.json",
+  "mapped": [
+    {
+      "input_file": "data/pdf_analysis/user_640_credit_summary_2025-09-01_101309.pdf.tmp_unvalidated.json",
+      "filename": "user_640_credit_summary_2025-09-01_101309.pdf",
+      "credit_score": 618,
+      "age": 38,
+      "address": [
+        "3813 W 63rd Pl, Chicago, IL 60629"
+      ],
+      "factor": "$3103 Unpaid Collection(s)",
+      "color": "#428f4e",
+      "canonical_key": "3103_unpaid_collection_s--b5ff0486fa",
+      "page": 0,
+      "bbox": [
+        382,
+        165,
+        515,
+        180
+      ],
+      "spans": [
+        {
+          "text": "$3103 Unpaid Collection(s)",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_640_credit_summary_2025-09-01_101309.pdf.tmp_unvalidated.json",
+      "filename": "user_640_credit_summary_2025-09-01_101309.pdf",
+      "credit_score": 618,
+      "age": 38,
+      "address": [
+        "3813 W 63rd Pl, Chicago, IL 60629"
+      ],
+      "factor": "3 Over Limit Accnt",
+      "color": "#428f4e",
+      "canonical_key": "3_over_limit_accnt--7d17ef1587",
+      "page": 0,
+      "bbox": [
+        382,
+        182,
+        472,
+        197
+      ],
+      "spans": [
+        {
+          "text": "3 Over Limit Accnt",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_640_credit_summary_2025-09-01_101309.pdf.tmp_unvalidated.json",
+      "filename": "user_640_credit_summary_2025-09-01_101309.pdf",
+      "credit_score": 618,
+      "age": 38,
+      "address": [
+        "3813 W 63rd Pl, Chicago, IL 60629"
+      ],
+      "factor": "Total Rev Usage > 90%",
+      "color": "#428f4e",
+      "canonical_key": "total_rev_usage_90--217ef38a5f",
+      "page": 0,
+      "bbox": [
+        382,
+        199,
+        499,
+        214
+      ],
+      "spans": [
+        {
+          "text": "Total Rev Usage > 90%",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_640_credit_summary_2025-09-01_101309.pdf.tmp_unvalidated.json",
+      "filename": "user_640_credit_summary_2025-09-01_101309.pdf",
+      "credit_score": 618,
+      "age": 38,
+      "address": [
+        "3813 W 63rd Pl, Chicago, IL 60629"
+      ],
+      "factor": "Pay $11540 so Accts < 40%",
+      "color": "#dc3545",
+      "canonical_key": "pay_11540_so_accts_40--914feb9d9a",
+      "page": 0,
+      "bbox": [
+        382,
+        216,
+        520,
+        231
+      ],
+      "spans": [
+        {
+          "text": "Pay $11540 so Accts < 40%",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_640_credit_summary_2025-09-01_101309.pdf.tmp_unvalidated.json",
+      "filename": "user_640_credit_summary_2025-09-01_101309.pdf",
+      "credit_score": 618,
+      "age": 38,
+      "address": [
+        "3813 W 63rd Pl, Chicago, IL 60629"
+      ],
+      "factor": "1 Rev Late in 12-24 mo",
+      "color": "#dc3545",
+      "canonical_key": "1_rev_late_in_12_24_mo--ea4ad1f17b",
+      "page": 0,
+      "bbox": [
+        382,
+        233,
+        497,
+        248
+      ],
+      "spans": [
+        {
+          "text": "1 Rev Late in 12-24 mo",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_640_credit_summary_2025-09-01_101309.pdf.tmp_unvalidated.json",
+      "filename": "user_640_credit_summary_2025-09-01_101309.pdf",
+      "credit_score": 618,
+      "age": 38,
+      "address": [
+        "3813 W 63rd Pl, Chicago, IL 60629"
+      ],
+      "factor": "1 Chrgd Off Rev Acct",
+      "color": "#dc3545",
+      "canonical_key": "1_chrgd_off_rev_acct--b46e49323f",
+      "page": 0,
+      "bbox": [
+        382,
+        250,
+        486,
+        265
+      ],
+      "spans": [
+        {
+          "text": "1 Chrgd Off Rev Acct",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_640_credit_summary_2025-09-01_101309.pdf.tmp_unvalidated.json",
+      "filename": "user_640_credit_summary_2025-09-01_101309.pdf",
+      "credit_score": 618,
+      "age": 38,
+      "address": [
+        "3813 W 63rd Pl, Chicago, IL 60629"
+      ],
+      "factor": "2 Rev Lates in 2-4 yrs",
+      "color": "#dc3545",
+      "canonical_key": "2_rev_lates_in_2_4_yrs--64c0622ee6",
+      "page": 0,
+      "bbox": [
+        382,
+        267,
+        489,
+        282
+      ],
+      "spans": [
+        {
+          "text": "2 Rev Lates in 2-4 yrs",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_640_credit_summary_2025-09-01_101309.pdf.tmp_unvalidated.json",
+      "filename": "user_640_credit_summary_2025-09-01_101309.pdf",
+      "credit_score": 618,
+      "age": 38,
+      "address": [
+        "3813 W 63rd Pl, Chicago, IL 60629"
+      ],
+      "factor": "No 7.5k+ Lines",
+      "color": "#dc3545",
+      "canonical_key": "no_7_5k_lines--da5a6c788f",
+      "page": 0,
+      "bbox": [
+        382,
+        284,
+        456,
+        299
+      ],
+      "spans": [
+        {
+          "text": "No 7.5k+ Lines",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_640_credit_summary_2025-09-01_101309.pdf.tmp_unvalidated.json",
+      "filename": "user_640_credit_summary_2025-09-01_101309.pdf",
+      "credit_score": 618,
+      "age": 38,
+      "address": [
+        "3813 W 63rd Pl, Chicago, IL 60629"
+      ],
+      "factor": "Less than 5 yrs",
+      "color": "#dc3545",
+      "canonical_key": "less_than_5_yrs--49d01eded4",
+      "page": 0,
+      "bbox": [
+        382,
+        301,
+        457,
+        316
+      ],
+      "spans": [
+        {
+          "text": "Less than 5 yrs",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_640_credit_summary_2025-09-01_101309.pdf.tmp_unvalidated.json",
+      "filename": "user_640_credit_summary_2025-09-01_101309.pdf",
+      "credit_score": 618,
+      "age": 38,
+      "address": [
+        "3813 W 63rd Pl, Chicago, IL 60629"
+      ],
+      "factor": "Ok Open Rev Depth",
+      "color": "#428f4e",
+      "canonical_key": "ok_open_rev_depth--edf7078316",
+      "page": 0,
+      "bbox": [
+        382,
+        318,
+        481,
+        333
+      ],
+      "spans": [
+        {
+          "text": "Ok Open Rev Depth",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_640_credit_summary_2025-09-01_101309.pdf.tmp_unvalidated.json",
+      "filename": "user_640_credit_summary_2025-09-01_101309.pdf",
+      "credit_score": 618,
+      "age": 38,
+      "address": [
+        "3813 W 63rd Pl, Chicago, IL 60629"
+      ],
+      "factor": "3+ Closed Rev Accnts",
+      "color": "#428f4e",
+      "canonical_key": "3_closed_rev_accnts--b607705a41",
+      "page": 0,
+      "bbox": [
+        382,
+        335,
+        491,
+        350
+      ],
+      "spans": [
+        {
+          "text": "3+ Closed Rev Accnts",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_640_credit_summary_2025-09-01_101309.pdf.tmp_unvalidated.json",
+      "filename": "user_640_credit_summary_2025-09-01_101309.pdf",
+      "credit_score": 618,
+      "age": 38,
+      "address": [
+        "3813 W 63rd Pl, Chicago, IL 60629"
+      ],
+      "factor": "No Open Mortgage",
+      "color": "#212529",
+      "canonical_key": "no_open_mortgage--ebe5b24987",
+      "page": 0,
+      "bbox": [
+        382,
+        352,
+        476,
+        368
+      ],
+      "spans": [
+        {
+          "text": "No Open Mortgage",
+          "rgb": [
+            33,
+            37,
+            41
+          ],
+          "hex": "#212529"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_640_credit_summary_2025-09-01_101309.pdf.tmp_unvalidated.json",
+      "filename": "user_640_credit_summary_2025-09-01_101309.pdf",
+      "credit_score": 618,
+      "age": 38,
+      "address": [
+        "3813 W 63rd Pl, Chicago, IL 60629"
+      ],
+      "factor": "Seasoned Closed Accounts",
+      "color": "#212529",
+      "canonical_key": "seasoned_closed_accounts--de9556a1be",
+      "page": 0,
+      "bbox": [
+        382,
+        369,
+        517,
+        385
+      ],
+      "spans": [
+        {
+          "text": "Seasoned Closed Accounts",
+          "rgb": [
+            33,
+            37,
+            41
+          ],
+          "hex": "#212529"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_640_credit_summary_2025-09-01_101309.pdf.tmp_unvalidated.json",
+      "filename": "user_640_credit_summary_2025-09-01_101309.pdf",
+      "credit_score": 618,
+      "age": 38,
+      "address": [
+        "3813 W 63rd Pl, Chicago, IL 60629"
+      ],
+      "factor": "Light Closed Rev Depth",
+      "color": "#212529",
+      "canonical_key": "light_closed_rev_depth--a5ac0c5d70",
+      "page": 0,
+      "bbox": [
+        382,
+        386,
+        498,
+        402
+      ],
+      "spans": [
+        {
+          "text": "Light Closed Rev Depth",
+          "rgb": [
+            33,
+            37,
+            41
+          ],
+          "hex": "#212529"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_640_credit_summary_2025-09-01_101309.pdf.tmp_unvalidated.json",
+      "filename": "user_640_credit_summary_2025-09-01_101309.pdf",
+      "credit_score": 618,
+      "age": 38,
+      "address": [
+        "3813 W 63rd Pl, Chicago, IL 60629"
+      ],
+      "factor": "No Rev Acct Open 10K 2yr",
+      "color": "#212529",
+      "canonical_key": "no_rev_acct_open_10k_2yr--52bc04a72c",
+      "page": 0,
+      "bbox": [
+        382,
+        403,
+        514,
+        419
+      ],
+      "spans": [
+        {
+          "text": "No Rev Acct Open 10K 2yr",
+          "rgb": [
+            33,
+            37,
+            41
+          ],
+          "hex": "#212529"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "credit_score": 823,
+  "credit_score_color": "green",
+  "monthly_payments_color": null,
+  "monthly_payments": 2094,
+  "credit_freeze": 0,
+  "fraud_alert": 0,
+  "deceased": 0,
+  "age": 39,
+  "address": [
+    "399 Howe Ave, Passaic, NJ 07055",
+    "399 Howe Ave Apt A2, Passaic, NJ 07055"
+  ],
+  "credit_card_open_totals": {
+    "balance": 675,
+    "limit": 67700,
+    "Payment": 115
+  },
+  "revolving_open_count": 8,
+  "revolving_open_total": 675,
+  "real_estate_open_count": 1,
+  "real_estate_open_total": 202295,
+  "line_of_credit_accounts_open_count": 0,
+  "line_of_credit_accounts_open_total": 0,
+  "installment_open_count": 1,
+  "installment_open_total": 34990,
+  "miscellaneous_accounts_open_count": 0,
+  "miscellaneous_accounts_open_total": 0,
+  "public_records": 0,
+  "collections_open": 0,
+  "collections_closed": 0,
+  "inquiries_lt6mo": 2,
+  "late_pays_lt2yr": 0,
+  "late_pays_gt2yr": 0,
+  "credit_factors": [
+    {
+      "factor": "2 Inq Last 4 Mo",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "2 Inqs last 2 Months",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "No Closed Rev Depth",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "2 Total Inq 0-2 Mo",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "7k+ line for 12+yrs",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Ok Open Rev Depth",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "3+ Closed Rev Accnts",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Closed Accnts Over 10k",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Paid Off 100k+ RE/RE",
+      "hex": "#428f4e",
+      "color": "green"
+    }
+  ],
+  "red_credit_factors_count": 4,
+  "green_credit_factors_count": 5,
+  "black_credit_factors_count": 0,
+  "source": "data/pdf_analysis/user_764_credit_summary_2025-09-01_100047.pdf",
+  "filename": "user_764_credit_summary_2025-09-01_100047.pdf"
+}

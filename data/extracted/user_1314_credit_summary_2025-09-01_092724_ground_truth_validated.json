@@ -1,0 +1,218 @@
+{
+  "credit_score": 527,
+  "credit_score_color": "red",
+  "monthly_payments_color": null,
+  "monthly_payments": 1036,
+  "credit_freeze": 0,
+  "fraud_alert": 0,
+  "deceased": 0,
+  "age": 49,
+  "address": [
+    "3070 Lakecrest Cir, Lexington, KY 40513",
+    "3070 Lakecrest Cir Ste 400, Lexington, KY 40513"
+  ],
+  "credit_card_open_totals": {
+    "balance": 20483,
+    "Percent": 116,
+    "limit": 17650,
+    "Payment": 549
+  },
+  "revolving_open_count": 21,
+  "revolving_open_total": 25304,
+  "real_estate_open_count": 0,
+  "real_estate_open_total": 0,
+  "line_of_credit_accounts_open_count": 0,
+  "line_of_credit_accounts_open_total": 0,
+  "installment_open_count": 10,
+  "installment_open_total": 56881,
+  "miscellaneous_accounts_open_count": 0,
+  "miscellaneous_accounts_open_total": 0,
+  "public_records": 0,
+  "collections_open": 12,
+  "collections_closed": 10,
+  "inquiries_lt6mo": 2,
+  "late_pays_lt2yr": 6,
+  "late_pays_gt2yr": 5,
+  "credit_factors": [
+    {
+      "factor": "6 Charged Off Accts",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "3 Charged Off Accts",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "4 Charged Off Accts",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "4 Unpaid Collection(s)",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "$16320 Unpaid Collection(s)",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "7 Over Limit Accnt",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Total Rev Usage > 90%",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Past Due Not Late",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Pay $12355 so Accts < 40%",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "8 Chrgd Off Rev Accts",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "2 Rev Lates in 4-6 mo",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "2 Rev Lates in 6-12 mo",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "$3029 Unpaid Collections",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "4 Rev Lates in 2-4 yrs",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "1 RE Late in 4-6 mo",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "No 5k+ Lines",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "1 Chrgd Off RE Acct",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "1 Inq Last 4 Mo",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "Less than 5 yrs",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "Great Closed Rev Depth",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Ok Open Rev Depth",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "3+ Closed Rev Accnts",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Military Affiliated",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Seasoned Closed Accounts",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Closed Accnts Over 5k",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "8+ Rev Accnts with Balances",
+      "hex": "#212529",
+      "color": "black"
+    },
+    {
+      "factor": "In Credit Counseling",
+      "hex": "#212529",
+      "color": "black"
+    },
+    {
+      "factor": "No Open Mortgage",
+      "hex": "#212529",
+      "color": "black"
+    },
+    {
+      "factor": "1 Rev Late in 4+ yrs",
+      "hex": "#212529",
+      "color": "black"
+    },
+    {
+      "factor": "Drop Bad Auth User (BEST BUY/CBNA, and CO",
+      "hex": "#212529",
+      "color": "black"
+    },
+    {
+      "factor": "No Rev Acct Open 10K 2yr",
+      "hex": "#212529",
+      "color": "black"
+    },
+    {
+      "factor": "1 Inq last 2-4 Mo",
+      "hex": "#212529",
+      "color": "black"
+    },
+    {
+      "factor": "1 Inq Last 4-5 mo",
+      "hex": "#212529",
+      "color": "black"
+    },
+    {
+      "factor": "1 Total Inq 2-4 Mo",
+      "hex": "#212529",
+      "color": "black"
+    },
+    {
+      "factor": "1 Total Inqs 4-5 mo",
+      "hex": "#212529",
+      "color": "black"
+    }
+  ],
+  "red_credit_factors_count": 11,
+  "green_credit_factors_count": 14,
+  "black_credit_factors_count": 10,
+  "source": "https://assets.shifi.ai/prefi-credit-summaries/2025/09/user_1314_credit_summary_2025-09-01_092724.pdf",
+  "filename": "user_1314_credit_summary_2025-09-01_092724.pdf"
+}

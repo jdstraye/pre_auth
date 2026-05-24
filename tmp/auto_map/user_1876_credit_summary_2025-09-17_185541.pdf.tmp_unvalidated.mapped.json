@@ -1,0 +1,495 @@
+{
+  "source_gt": "data/pdf_analysis/user_1876_credit_summary_2025-09-17_185541.pdf.tmp_unvalidated.json",
+  "mapped": [
+    {
+      "input_file": "data/pdf_analysis/user_1876_credit_summary_2025-09-17_185541.pdf.tmp_unvalidated.json",
+      "filename": "user_1876_credit_summary_2025-09-17_185541.pdf",
+      "credit_score": 790,
+      "age": 75,
+      "address": [
+        "14 Mercer St, Albany, NY 12202",
+        "2017 E Broad St, Tampa, FL 33610"
+      ],
+      "factor": "$590 Unpaid Collection(s)",
+      "color": "#428f4e",
+      "canonical_key": "590_unpaid_collection_s--eb10971d55",
+      "page": 0,
+      "bbox": [
+        382,
+        165,
+        509,
+        180
+      ],
+      "spans": [
+        {
+          "text": "$590 Unpaid Collection(s)",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1876_credit_summary_2025-09-17_185541.pdf.tmp_unvalidated.json",
+      "filename": "user_1876_credit_summary_2025-09-17_185541.pdf",
+      "credit_score": 790,
+      "age": 75,
+      "address": [
+        "14 Mercer St, Albany, NY 12202",
+        "2017 E Broad St, Tampa, FL 33610"
+      ],
+      "factor": "Past Due Not Late",
+      "color": "#428f4e",
+      "canonical_key": "past_due_not_late--30baf3a877",
+      "page": 0,
+      "bbox": [
+        382,
+        182,
+        472,
+        197
+      ],
+      "spans": [
+        {
+          "text": "Past Due Not Late",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1876_credit_summary_2025-09-17_185541.pdf.tmp_unvalidated.json",
+      "filename": "user_1876_credit_summary_2025-09-17_185541.pdf",
+      "credit_score": 790,
+      "age": 75,
+      "address": [
+        "14 Mercer St, Albany, NY 12202",
+        "2017 E Broad St, Tampa, FL 33610"
+      ],
+      "factor": "1 Chrgd Off Rev Acct",
+      "color": "#dc3545",
+      "canonical_key": "1_chrgd_off_rev_acct--b46e49323f",
+      "page": 0,
+      "bbox": [
+        382,
+        199,
+        486,
+        214
+      ],
+      "spans": [
+        {
+          "text": "1 Chrgd Off Rev Acct",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1876_credit_summary_2025-09-17_185541.pdf.tmp_unvalidated.json",
+      "filename": "user_1876_credit_summary_2025-09-17_185541.pdf",
+      "credit_score": 790,
+      "age": 75,
+      "address": [
+        "14 Mercer St, Albany, NY 12202",
+        "2017 E Broad St, Tampa, FL 33610"
+      ],
+      "factor": "15k+ lines",
+      "color": "#428f4e",
+      "canonical_key": "15k_lines--d3bac27112",
+      "page": 0,
+      "bbox": [
+        382,
+        216,
+        432,
+        231
+      ],
+      "spans": [
+        {
+          "text": "15k+ lines",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1876_credit_summary_2025-09-17_185541.pdf.tmp_unvalidated.json",
+      "filename": "user_1876_credit_summary_2025-09-17_185541.pdf",
+      "credit_score": 790,
+      "age": 75,
+      "address": [
+        "14 Mercer St, Albany, NY 12202",
+        "2017 E Broad St, Tampa, FL 33610"
+      ],
+      "factor": "Great Closed Rev Depth",
+      "color": "#428f4e",
+      "canonical_key": "great_closed_rev_depth--01b74bb769",
+      "page": 0,
+      "bbox": [
+        382,
+        233,
+        502,
+        248
+      ],
+      "spans": [
+        {
+          "text": "Great Closed Rev Depth",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1876_credit_summary_2025-09-17_185541.pdf.tmp_unvalidated.json",
+      "filename": "user_1876_credit_summary_2025-09-17_185541.pdf",
+      "credit_score": 790,
+      "age": 75,
+      "address": [
+        "14 Mercer St, Albany, NY 12202",
+        "2017 E Broad St, Tampa, FL 33610"
+      ],
+      "factor": "Existing Open Mortgage",
+      "color": "#428f4e",
+      "canonical_key": "existing_open_mortgage--9205da8f64",
+      "page": 0,
+      "bbox": [
+        382,
+        250,
+        500,
+        265
+      ],
+      "spans": [
+        {
+          "text": "Existing Open Mortgage",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1876_credit_summary_2025-09-17_185541.pdf.tmp_unvalidated.json",
+      "filename": "user_1876_credit_summary_2025-09-17_185541.pdf",
+      "credit_score": 790,
+      "age": 75,
+      "address": [
+        "14 Mercer St, Albany, NY 12202",
+        "2017 E Broad St, Tampa, FL 33610"
+      ],
+      "factor": "Ok Open Rev Depth",
+      "color": "#428f4e",
+      "canonical_key": "ok_open_rev_depth--edf7078316",
+      "page": 0,
+      "bbox": [
+        382,
+        267,
+        481,
+        282
+      ],
+      "spans": [
+        {
+          "text": "Ok Open Rev Depth",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1876_credit_summary_2025-09-17_185541.pdf.tmp_unvalidated.json",
+      "filename": "user_1876_credit_summary_2025-09-17_185541.pdf",
+      "credit_score": 790,
+      "age": 75,
+      "address": [
+        "14 Mercer St, Albany, NY 12202",
+        "2017 E Broad St, Tampa, FL 33610"
+      ],
+      "factor": "3+ Closed Rev Accnts",
+      "color": "#428f4e",
+      "canonical_key": "3_closed_rev_accnts--b607705a41",
+      "page": 0,
+      "bbox": [
+        382,
+        284,
+        491,
+        299
+      ],
+      "spans": [
+        {
+          "text": "3+ Closed Rev Accnts",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1876_credit_summary_2025-09-17_185541.pdf.tmp_unvalidated.json",
+      "filename": "user_1876_credit_summary_2025-09-17_185541.pdf",
+      "credit_score": 790,
+      "age": 75,
+      "address": [
+        "14 Mercer St, Albany, NY 12202",
+        "2017 E Broad St, Tampa, FL 33610"
+      ],
+      "factor": "Closed Accnts Over 10k",
+      "color": "#428f4e",
+      "canonical_key": "closed_accnts_over_10k--f836399f79",
+      "page": 0,
+      "bbox": [
+        382,
+        301,
+        500,
+        316
+      ],
+      "spans": [
+        {
+          "text": "Closed Accnts Over 10k",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1876_credit_summary_2025-09-17_185541.pdf.tmp_unvalidated.json",
+      "filename": "user_1876_credit_summary_2025-09-17_185541.pdf",
+      "credit_score": 790,
+      "age": 75,
+      "address": [
+        "14 Mercer St, Albany, NY 12202",
+        "2017 E Broad St, Tampa, FL 33610"
+      ],
+      "factor": "Military Affiliated",
+      "color": "#428f4e",
+      "canonical_key": "military_affiliated--06a26b528c",
+      "page": 0,
+      "bbox": [
+        382,
+        318,
+        462,
+        333
+      ],
+      "spans": [
+        {
+          "text": "Military Affiliated",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1876_credit_summary_2025-09-17_185541.pdf.tmp_unvalidated.json",
+      "filename": "user_1876_credit_summary_2025-09-17_185541.pdf",
+      "credit_score": 790,
+      "age": 75,
+      "address": [
+        "14 Mercer St, Albany, NY 12202",
+        "2017 E Broad St, Tampa, FL 33610"
+      ],
+      "factor": "Paid Off 150k+ RE/RE",
+      "color": "#428f4e",
+      "canonical_key": "paid_off_150k_re_re--c46ba9c282",
+      "page": 0,
+      "bbox": [
+        382,
+        335,
+        492,
+        350
+      ],
+      "spans": [
+        {
+          "text": "Paid Off 150k+ RE/RE",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1876_credit_summary_2025-09-17_185541.pdf.tmp_unvalidated.json",
+      "filename": "user_1876_credit_summary_2025-09-17_185541.pdf",
+      "credit_score": 790,
+      "age": 75,
+      "address": [
+        "14 Mercer St, Albany, NY 12202",
+        "2017 E Broad St, Tampa, FL 33610"
+      ],
+      "factor": "Seasoned Closed Accounts",
+      "color": "#428f4e",
+      "canonical_key": "seasoned_closed_accounts--de9556a1be",
+      "page": 0,
+      "bbox": [
+        382,
+        352,
+        517,
+        368
+      ],
+      "spans": [
+        {
+          "text": "Seasoned Closed Accounts",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1876_credit_summary_2025-09-17_185541.pdf.tmp_unvalidated.json",
+      "filename": "user_1876_credit_summary_2025-09-17_185541.pdf",
+      "credit_score": 790,
+      "age": 75,
+      "address": [
+        "14 Mercer St, Albany, NY 12202",
+        "2017 E Broad St, Tampa, FL 33610"
+      ],
+      "factor": "1 Inq Last 4-5 mo",
+      "color": "#212529",
+      "canonical_key": "1_inq_last_4_5_mo--c229100bb9",
+      "page": 0,
+      "bbox": [
+        382,
+        369,
+        468,
+        385
+      ],
+      "spans": [
+        {
+          "text": "1 Inq Last 4-5 mo",
+          "rgb": [
+            33,
+            37,
+            41
+          ],
+          "hex": "#212529"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1876_credit_summary_2025-09-17_185541.pdf.tmp_unvalidated.json",
+      "filename": "user_1876_credit_summary_2025-09-17_185541.pdf",
+      "credit_score": 790,
+      "age": 75,
+      "address": [
+        "14 Mercer St, Albany, NY 12202",
+        "2017 E Broad St, Tampa, FL 33610"
+      ],
+      "factor": "1 Total Inqs 4-5 mo",
+      "color": "#212529",
+      "canonical_key": "1_total_inqs_4_5_mo--176803dfab",
+      "page": 0,
+      "bbox": [
+        382,
+        386,
+        477,
+        402
+      ],
+      "spans": [
+        {
+          "text": "1 Total Inqs 4-5 mo",
+          "rgb": [
+            33,
+            37,
+            41
+          ],
+          "hex": "#212529"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    }
+  ]
+}

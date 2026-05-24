@@ -1,0 +1,243 @@
+{
+  "source_gt": "data/pdf_analysis/user_1863_credit_summary_2025-09-17_130110.pdf.tmp_unvalidated.json",
+  "mapped": [
+    {
+      "input_file": "data/pdf_analysis/user_1863_credit_summary_2025-09-17_130110.pdf.tmp_unvalidated.json",
+      "filename": "user_1863_credit_summary_2025-09-17_130110.pdf",
+      "credit_score": 807,
+      "age": 61,
+      "address": [
+        "6 Tammer Ln, Hopkinton, MA 01748"
+      ],
+      "factor": "20k+ lines",
+      "color": "#428f4e",
+      "canonical_key": "20k_lines--c6ba40647f",
+      "page": 0,
+      "bbox": [
+        382,
+        165,
+        432,
+        180
+      ],
+      "spans": [
+        {
+          "text": "20k+ lines",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1863_credit_summary_2025-09-17_130110.pdf.tmp_unvalidated.json",
+      "filename": "user_1863_credit_summary_2025-09-17_130110.pdf",
+      "credit_score": 807,
+      "age": 61,
+      "address": [
+        "6 Tammer Ln, Hopkinton, MA 01748"
+      ],
+      "factor": "Ok Open Rev Depth",
+      "color": "#428f4e",
+      "canonical_key": "ok_open_rev_depth--edf7078316",
+      "page": 0,
+      "bbox": [
+        382,
+        182,
+        481,
+        197
+      ],
+      "spans": [
+        {
+          "text": "Ok Open Rev Depth",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1863_credit_summary_2025-09-17_130110.pdf.tmp_unvalidated.json",
+      "filename": "user_1863_credit_summary_2025-09-17_130110.pdf",
+      "credit_score": 807,
+      "age": 61,
+      "address": [
+        "6 Tammer Ln, Hopkinton, MA 01748"
+      ],
+      "factor": "3+ Closed Rev Accnts",
+      "color": "#428f4e",
+      "canonical_key": "3_closed_rev_accnts--b607705a41",
+      "page": 0,
+      "bbox": [
+        382,
+        199,
+        491,
+        214
+      ],
+      "spans": [
+        {
+          "text": "3+ Closed Rev Accnts",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1863_credit_summary_2025-09-17_130110.pdf.tmp_unvalidated.json",
+      "filename": "user_1863_credit_summary_2025-09-17_130110.pdf",
+      "credit_score": 807,
+      "age": 61,
+      "address": [
+        "6 Tammer Ln, Hopkinton, MA 01748"
+      ],
+      "factor": "Good Closed Rev Depth",
+      "color": "#428f4e",
+      "canonical_key": "good_closed_rev_depth--1f7cbe1452",
+      "page": 0,
+      "bbox": [
+        382,
+        216,
+        501,
+        231
+      ],
+      "spans": [
+        {
+          "text": "Good Closed Rev Depth",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1863_credit_summary_2025-09-17_130110.pdf.tmp_unvalidated.json",
+      "filename": "user_1863_credit_summary_2025-09-17_130110.pdf",
+      "credit_score": 807,
+      "age": 61,
+      "address": [
+        "6 Tammer Ln, Hopkinton, MA 01748"
+      ],
+      "factor": "Seasoned Closed Accounts",
+      "color": "#428f4e",
+      "canonical_key": "seasoned_closed_accounts--de9556a1be",
+      "page": 0,
+      "bbox": [
+        382,
+        233,
+        517,
+        248
+      ],
+      "spans": [
+        {
+          "text": "Seasoned Closed Accounts",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1863_credit_summary_2025-09-17_130110.pdf.tmp_unvalidated.json",
+      "filename": "user_1863_credit_summary_2025-09-17_130110.pdf",
+      "credit_score": 807,
+      "age": 61,
+      "address": [
+        "6 Tammer Ln, Hopkinton, MA 01748"
+      ],
+      "factor": "Closed Accnts Over 5k",
+      "color": "#428f4e",
+      "canonical_key": "closed_accnts_over_5k--5947e6c9c2",
+      "page": 0,
+      "bbox": [
+        382,
+        250,
+        494,
+        265
+      ],
+      "spans": [
+        {
+          "text": "Closed Accnts Over 5k",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1863_credit_summary_2025-09-17_130110.pdf.tmp_unvalidated.json",
+      "filename": "user_1863_credit_summary_2025-09-17_130110.pdf",
+      "credit_score": 807,
+      "age": 61,
+      "address": [
+        "6 Tammer Ln, Hopkinton, MA 01748"
+      ],
+      "factor": "No Open Mortgage",
+      "color": "#212529",
+      "canonical_key": "no_open_mortgage--ebe5b24987",
+      "page": 0,
+      "bbox": [
+        382,
+        267,
+        476,
+        282
+      ],
+      "spans": [
+        {
+          "text": "No Open Mortgage",
+          "rgb": [
+            33,
+            37,
+            41
+          ],
+          "hex": "#212529"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    }
+  ]
+}

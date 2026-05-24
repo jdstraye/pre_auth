@@ -1,0 +1,138 @@
+{
+  "credit_score": 621,
+  "credit_score_color": "red",
+  "monthly_payments_color": null,
+  "monthly_payments": 954,
+  "credit_freeze": 0,
+  "fraud_alert": 0,
+  "deceased": 0,
+  "age": 61,
+  "address": [
+    "14583 Evergreen Trl, Saint Paul, MN 55124",
+    "14583 Evergreen Trl, Apple Valley, MN 55124"
+  ],
+  "credit_card_open_totals": {
+    "balance": 20901,
+    "Percent": 107,
+    "limit": 19575,
+    "Payment": 928
+  },
+  "revolving_open_count": 11,
+  "revolving_open_total": 51813,
+  "real_estate_open_count": 0,
+  "real_estate_open_total": 0,
+  "line_of_credit_accounts_open_count": 0,
+  "line_of_credit_accounts_open_total": 0,
+  "installment_open_count": 9,
+  "installment_open_total": 86952,
+  "miscellaneous_accounts_open_count": 1,
+  "miscellaneous_accounts_open_total": 1091,
+  "public_records": 0,
+  "collections_open": 0,
+  "collections_closed": 0,
+  "inquiries_lt6mo": 1,
+  "late_pays_lt2yr": 11,
+  "late_pays_gt2yr": 0,
+  "credit_factors": [
+    {
+      "factor": "5 Rev Lates in 4-6 mo",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Current Lates (LEAD BANK, CREDIT ONE BAN",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "5 Over Limit Accnt",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Current Lates (POMELO INTERNATIONAL)",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Total Rev Usage > 90%",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Pay $19661 so Accts < 40%",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "5 Rev Lates in 0-3 mo",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "No Open Rev Credit Lines",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "No 3k+ Lines",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "1 Rev Late in 12-24 mo",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "Less than 5 yrs",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "Good Closed Rev Depth",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "3+ Closed Rev Accnts",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Seasoned Closed Accounts",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "No Open Mortgage",
+      "hex": "#212529",
+      "color": "black"
+    },
+    {
+      "factor": "Drop Bad Auth User (CAPITAL ONE BANK US",
+      "hex": "#212529",
+      "color": "black"
+    },
+    {
+      "factor": "No Rev Acct Open 10K 2yr",
+      "hex": "#212529",
+      "color": "black"
+    },
+    {
+      "factor": "1 Inq Last 4-5 mo",
+      "hex": "#212529",
+      "color": "black"
+    },
+    {
+      "factor": "1 Total Inqs 4-5 mo",
+      "hex": "#212529",
+      "color": "black"
+    }
+  ],
+  "red_credit_factors_count": 6,
+  "green_credit_factors_count": 8,
+  "black_credit_factors_count": 5,
+  "source": "data/pdf_analysis/user_738_credit_summary_2025-09-01_101831.pdf",
+  "filename": "user_738_credit_summary_2025-09-01_101831.pdf"
+}

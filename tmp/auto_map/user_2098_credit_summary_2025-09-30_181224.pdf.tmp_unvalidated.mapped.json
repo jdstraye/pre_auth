@@ -1,0 +1,413 @@
+{
+  "source_gt": "data/pdf_analysis/user_2098_credit_summary_2025-09-30_181224.pdf.tmp_unvalidated.json",
+  "mapped": [
+    {
+      "input_file": "data/pdf_analysis/user_2098_credit_summary_2025-09-30_181224.pdf.tmp_unvalidated.json",
+      "filename": "user_2098_credit_summary_2025-09-30_181224.pdf",
+      "credit_score": 701,
+      "age": 44,
+      "address": [
+        "617 W 18th St, The Dalles, OR 97058"
+      ],
+      "factor": "Total Rev Usage > 90%",
+      "color": "#428f4e",
+      "canonical_key": "total_rev_usage_90--217ef38a5f",
+      "page": 0,
+      "bbox": [
+        382,
+        165,
+        499,
+        180
+      ],
+      "spans": [
+        {
+          "text": "Total Rev Usage > 90%",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_2098_credit_summary_2025-09-30_181224.pdf.tmp_unvalidated.json",
+      "filename": "user_2098_credit_summary_2025-09-30_181224.pdf",
+      "credit_score": 701,
+      "age": 44,
+      "address": [
+        "617 W 18th St, The Dalles, OR 97058"
+      ],
+      "factor": "Pay $17318 so Accts < 40%",
+      "color": "#dc3545",
+      "canonical_key": "pay_17318_so_accts_40--8387a78911",
+      "page": 0,
+      "bbox": [
+        382,
+        182,
+        520,
+        197
+      ],
+      "spans": [
+        {
+          "text": "Pay $17318 so Accts < 40%",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_2098_credit_summary_2025-09-30_181224.pdf.tmp_unvalidated.json",
+      "filename": "user_2098_credit_summary_2025-09-30_181224.pdf",
+      "credit_score": 701,
+      "age": 44,
+      "address": [
+        "617 W 18th St, The Dalles, OR 97058"
+      ],
+      "factor": "7 Rev Lates in 2-4 yrs",
+      "color": "#dc3545",
+      "canonical_key": "7_rev_lates_in_2_4_yrs--e7752b2efd",
+      "page": 0,
+      "bbox": [
+        382,
+        199,
+        489,
+        214
+      ],
+      "spans": [
+        {
+          "text": "7 Rev Lates in 2-4 yrs",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_2098_credit_summary_2025-09-30_181224.pdf.tmp_unvalidated.json",
+      "filename": "user_2098_credit_summary_2025-09-30_181224.pdf",
+      "credit_score": 701,
+      "age": 44,
+      "address": [
+        "617 W 18th St, The Dalles, OR 97058"
+      ],
+      "factor": "Too Few Open Rev Accounts",
+      "color": "#dc3545",
+      "canonical_key": "too_few_open_rev_accounts--ec1b6ece80",
+      "page": 0,
+      "bbox": [
+        382,
+        216,
+        526,
+        231
+      ],
+      "spans": [
+        {
+          "text": "Too Few Open Rev Accounts",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_2098_credit_summary_2025-09-30_181224.pdf.tmp_unvalidated.json",
+      "filename": "user_2098_credit_summary_2025-09-30_181224.pdf",
+      "credit_score": 701,
+      "age": 44,
+      "address": [
+        "617 W 18th St, The Dalles, OR 97058"
+      ],
+      "factor": "7k+ line for 4+yrs",
+      "color": "#428f4e",
+      "canonical_key": "7k_line_for_4_yrs--0876b651c2",
+      "page": 0,
+      "bbox": [
+        382,
+        233,
+        467,
+        248
+      ],
+      "spans": [
+        {
+          "text": "7k+ line for 4+yrs",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_2098_credit_summary_2025-09-30_181224.pdf.tmp_unvalidated.json",
+      "filename": "user_2098_credit_summary_2025-09-30_181224.pdf",
+      "credit_score": 701,
+      "age": 44,
+      "address": [
+        "617 W 18th St, The Dalles, OR 97058"
+      ],
+      "factor": "Great Closed Rev Depth",
+      "color": "#428f4e",
+      "canonical_key": "great_closed_rev_depth--01b74bb769",
+      "page": 0,
+      "bbox": [
+        382,
+        250,
+        502,
+        265
+      ],
+      "spans": [
+        {
+          "text": "Great Closed Rev Depth",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_2098_credit_summary_2025-09-30_181224.pdf.tmp_unvalidated.json",
+      "filename": "user_2098_credit_summary_2025-09-30_181224.pdf",
+      "credit_score": 701,
+      "age": 44,
+      "address": [
+        "617 W 18th St, The Dalles, OR 97058"
+      ],
+      "factor": "Ok Open Rev Depth",
+      "color": "#428f4e",
+      "canonical_key": "ok_open_rev_depth--edf7078316",
+      "page": 0,
+      "bbox": [
+        382,
+        267,
+        481,
+        282
+      ],
+      "spans": [
+        {
+          "text": "Ok Open Rev Depth",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_2098_credit_summary_2025-09-30_181224.pdf.tmp_unvalidated.json",
+      "filename": "user_2098_credit_summary_2025-09-30_181224.pdf",
+      "credit_score": 701,
+      "age": 44,
+      "address": [
+        "617 W 18th St, The Dalles, OR 97058"
+      ],
+      "factor": "3+ Closed Rev Accnts",
+      "color": "#428f4e",
+      "canonical_key": "3_closed_rev_accnts--b607705a41",
+      "page": 0,
+      "bbox": [
+        382,
+        284,
+        491,
+        299
+      ],
+      "spans": [
+        {
+          "text": "3+ Closed Rev Accnts",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_2098_credit_summary_2025-09-30_181224.pdf.tmp_unvalidated.json",
+      "filename": "user_2098_credit_summary_2025-09-30_181224.pdf",
+      "credit_score": 701,
+      "age": 44,
+      "address": [
+        "617 W 18th St, The Dalles, OR 97058"
+      ],
+      "factor": "Seasoned Closed Accounts",
+      "color": "#428f4e",
+      "canonical_key": "seasoned_closed_accounts--de9556a1be",
+      "page": 0,
+      "bbox": [
+        382,
+        301,
+        517,
+        316
+      ],
+      "spans": [
+        {
+          "text": "Seasoned Closed Accounts",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_2098_credit_summary_2025-09-30_181224.pdf.tmp_unvalidated.json",
+      "filename": "user_2098_credit_summary_2025-09-30_181224.pdf",
+      "credit_score": 701,
+      "age": 44,
+      "address": [
+        "617 W 18th St, The Dalles, OR 97058"
+      ],
+      "factor": "Closed Accnts Over 10k",
+      "color": "#428f4e",
+      "canonical_key": "closed_accnts_over_10k--f836399f79",
+      "page": 0,
+      "bbox": [
+        382,
+        318,
+        500,
+        333
+      ],
+      "spans": [
+        {
+          "text": "Closed Accnts Over 10k",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_2098_credit_summary_2025-09-30_181224.pdf.tmp_unvalidated.json",
+      "filename": "user_2098_credit_summary_2025-09-30_181224.pdf",
+      "credit_score": 701,
+      "age": 44,
+      "address": [
+        "617 W 18th St, The Dalles, OR 97058"
+      ],
+      "factor": "Paid Off 200k+ RE/RE",
+      "color": "#428f4e",
+      "canonical_key": "paid_off_200k_re_re--737322e983",
+      "page": 0,
+      "bbox": [
+        382,
+        335,
+        492,
+        350
+      ],
+      "spans": [
+        {
+          "text": "Paid Off 200k+ RE/RE",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_2098_credit_summary_2025-09-30_181224.pdf.tmp_unvalidated.json",
+      "filename": "user_2098_credit_summary_2025-09-30_181224.pdf",
+      "credit_score": 701,
+      "age": 44,
+      "address": [
+        "617 W 18th St, The Dalles, OR 97058"
+      ],
+      "factor": "No Open Mortgage",
+      "color": "#212529",
+      "canonical_key": "no_open_mortgage--ebe5b24987",
+      "page": 0,
+      "bbox": [
+        382,
+        352,
+        476,
+        368
+      ],
+      "spans": [
+        {
+          "text": "No Open Mortgage",
+          "rgb": [
+            33,
+            37,
+            41
+          ],
+          "hex": "#212529"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    }
+  ]
+}

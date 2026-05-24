@@ -1,0 +1,91 @@
+{
+  "credit_score": 751,
+  "credit_score_color": "green",
+  "monthly_payments_color": null,
+  "monthly_payments": 287,
+  "credit_freeze": 0,
+  "fraud_alert": 0,
+  "deceased": 0,
+  "age": 60,
+  "address": [
+    "8112 Fairway Villa Dr, Gautier, MS 39553"
+  ],
+  "credit_card_open_totals": {
+    "balance": 38,
+    "limit": 35500,
+    "Payment": 24
+  },
+  "revolving_open_count": 3,
+  "revolving_open_total": 38,
+  "real_estate_open_count": 0,
+  "real_estate_open_total": 0,
+  "line_of_credit_accounts_open_count": 0,
+  "line_of_credit_accounts_open_total": 0,
+  "installment_open_count": 1,
+  "installment_open_total": 23584,
+  "miscellaneous_accounts_open_count": 0,
+  "miscellaneous_accounts_open_total": 0,
+  "public_records": 0,
+  "collections_open": 0,
+  "collections_closed": 0,
+  "inquiries_lt6mo": 0,
+  "late_pays_lt2yr": 0,
+  "late_pays_gt2yr": 4,
+  "credit_factors": [
+    {
+      "factor": "4 Rev Lates in 2-4 yrs",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "Too Few Open Rev Accounts",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "15k+ lines",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Ok Open Rev Depth",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "3+ Closed Rev Accnts",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Good Closed Rev Depth",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Seasoned Closed Accounts",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Closed Accnts Over 7.5k",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "12+ Closed RE Accounts",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "No Open Mortgage",
+      "hex": "#212529",
+      "color": "black"
+    }
+  ],
+  "red_credit_factors_count": 2,
+  "green_credit_factors_count": 7,
+  "black_credit_factors_count": 1,
+  "source": "https://assets.shifi.ai/prefi-credit-summaries/2025/10/user_2165_credit_summary_2025-10-06_140625.pdf",
+  "filename": "user_2165_credit_summary_2025-10-06_140625.pdf"
+}

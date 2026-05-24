@@ -1,0 +1,188 @@
+{
+  "credit_score": 652,
+  "credit_score_color": "neutral",
+  "credit_score_bbox": [
+    53,
+    71,
+    77,
+    90
+  ],
+  "credit_score_page": 0,
+  "credit_score_spans": [
+    {
+      "text": "652",
+      "rgb": [
+        232,
+        146,
+        62
+      ],
+      "hex": "#e8923e"
+    }
+  ],
+  "monthly_payments_color": "#212529",
+  "monthly_payments": 0,
+  "monthly_payments_bbox": [
+    167,
+    71,
+    207,
+    90
+  ],
+  "credit_freeze": 0,
+  "credit_freeze_color": "neutral",
+  "credit_freeze_bbox": [
+    53,
+    71,
+    77,
+    90
+  ],
+  "credit_freeze_page": 0,
+  "credit_freeze_spans": [
+    {
+      "text": "652",
+      "rgb": [
+        232,
+        146,
+        62
+      ],
+      "hex": "#e8923e"
+    }
+  ],
+  "fraud_alert": 0,
+  "fraud_alert_color": "neutral",
+  "fraud_alert_bbox": [
+    53,
+    71,
+    77,
+    90
+  ],
+  "fraud_alert_page": 0,
+  "fraud_alert_spans": [
+    {
+      "text": "652",
+      "rgb": [
+        232,
+        146,
+        62
+      ],
+      "hex": "#e8923e"
+    }
+  ],
+  "deceased": 0,
+  "deceased_color": "neutral",
+  "deceased_bbox": [
+    53,
+    71,
+    77,
+    90
+  ],
+  "deceased_page": 0,
+  "deceased_spans": [
+    {
+      "text": "652",
+      "rgb": [
+        232,
+        146,
+        62
+      ],
+      "hex": "#e8923e"
+    }
+  ],
+  "age": 47,
+  "address": [
+    "286 Durling Dr, Wadsworth, OH 44281",
+    "9997 Rittman Rd, Wadsworth, OH 44281"
+  ],
+  "revolving_open_count": 0,
+  "revolving_open_total": 0,
+  "real_estate_open_count": 0,
+  "real_estate_open_total": 0,
+  "line_of_credit_accounts_open_count": 0,
+  "line_of_credit_accounts_open_total": 0,
+  "installment_open_count": 2,
+  "installment_open_total": 1619,
+  "miscellaneous_accounts_open_count": 0,
+  "miscellaneous_accounts_open_total": 0,
+  "public_records": 2,
+  "public_records_details": {
+    "detail": "Bankruptcy Discharged CH-7 Discharged CH-7",
+    "date": "2019-02-15",
+    "color": "red"
+  },
+  "collections_open": 7,
+  "collections_closed": 1,
+  "inquiries_lt6mo": 0,
+  "late_pays_lt2yr": 0,
+  "late_pays_gt2yr": 0,
+  "credit_factors": [
+    {
+      "factor": "1 Unpaid Collection",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "C-7/11 BK in Last 7 yrs",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "No Open 1k+ Lines",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "No Open Rev Credit Lines",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "No Revolving Accounts",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "BK w/ Neg Credit",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "Wait for 6yr C-13 BK to be 7 yrs",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "Avg Age Open",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "No Closed Rev Depth",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "1 Chrgd Off Rev Acct",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "$991 Unpaid Collections",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "No Open Mortgage",
+      "hex": "#212529",
+      "color": "black"
+    },
+    {
+      "factor": "No Rev Acct Open 10K 2yr",
+      "hex": "#212529",
+      "color": "black"
+    }
+  ],
+  "red_credit_factors_count": 9,
+  "green_credit_factors_count": 2,
+  "black_credit_factors_count": 2,
+  "source": "https://assets.shifi.ai/prefi-credit-summaries/2025/09/user_1238_credit_summary_2025-09-01_092325.pdf",
+  "filename": "user_1238_credit_summary_2025-09-01_092325.pdf"
+}

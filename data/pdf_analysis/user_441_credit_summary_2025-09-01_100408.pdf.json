@@ -1,0 +1,81 @@
+{
+  "credit_score": 749,
+  "credit_score_color": "neutral",
+  "monthly_payments_color": null,
+  "monthly_payments": 3477,
+  "credit_freeze": 0,
+  "fraud_alert": 0,
+  "deceased": 0,
+  "age": 36,
+  "address": [
+    "3490 Summit Blvd, Pensacola, FL 32503"
+  ],
+  "credit_card_open_totals": {
+    "balance": 2731,
+    "limit": 48000,
+    "Payment": 40
+  },
+  "revolving_open_count": 2,
+  "revolving_open_total": 2731,
+  "real_estate_open_count": 1,
+  "real_estate_open_total": 267747,
+  "line_of_credit_accounts_open_count": 0,
+  "line_of_credit_accounts_open_total": 0,
+  "installment_open_count": 1,
+  "installment_open_total": 68932,
+  "miscellaneous_accounts_open_count": 0,
+  "miscellaneous_accounts_open_total": 0,
+  "public_records": 0,
+  "collections_open": 0,
+  "collections_closed": 0,
+  "inquiries_lt6mo": 0,
+  "late_pays_lt2yr": 1,
+  "late_pays_gt2yr": 0,
+  "credit_factors": [
+    {
+      "factor": "Too Few Open Rev Accounts",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "1 RE Late in 4-6 mo",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "7k+ line for 8+yrs",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Ok Open Rev Depth",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Good Closed Rev Depth",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "3+ Closed Rev Accnts",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Paid Off 200k+ RE/RE",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Seasoned Closed Accounts",
+      "hex": "#428f4e",
+      "color": "green"
+    }
+  ],
+  "red_credit_factors_count": 2,
+  "green_credit_factors_count": 6,
+  "black_credit_factors_count": 0,
+  "source": "data/pdf_analysis/user_441_credit_summary_2025-09-01_100408.pdf",
+  "filename": "user_441_credit_summary_2025-09-01_100408.pdf"
+}

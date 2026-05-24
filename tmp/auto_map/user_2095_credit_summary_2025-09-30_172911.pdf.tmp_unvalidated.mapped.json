@@ -1,0 +1,530 @@
+{
+  "source_gt": "data/pdf_analysis/user_2095_credit_summary_2025-09-30_172911.pdf.tmp_unvalidated.json",
+  "mapped": [
+    {
+      "input_file": "data/pdf_analysis/user_2095_credit_summary_2025-09-30_172911.pdf.tmp_unvalidated.json",
+      "filename": "user_2095_credit_summary_2025-09-30_172911.pdf",
+      "credit_score": 680,
+      "age": 59,
+      "address": [
+        "610 S Carlin Springs Rd Apt, Arlington, VA 22204",
+        "340, Arlington, VA 22204"
+      ],
+      "factor": "$23236 Unpaid Collection(s)",
+      "color": "#428f4e",
+      "canonical_key": "23236_unpaid_collection_s--afcdd0addd",
+      "page": 0,
+      "bbox": [
+        382,
+        165,
+        521,
+        180
+      ],
+      "spans": [
+        {
+          "text": "$23236 Unpaid Collection(s)",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_2095_credit_summary_2025-09-30_172911.pdf.tmp_unvalidated.json",
+      "filename": "user_2095_credit_summary_2025-09-30_172911.pdf",
+      "credit_score": 680,
+      "age": 59,
+      "address": [
+        "610 S Carlin Springs Rd Apt, Arlington, VA 22204",
+        "340, Arlington, VA 22204"
+      ],
+      "factor": "Past Due Not Late",
+      "color": "#428f4e",
+      "canonical_key": "past_due_not_late--30baf3a877",
+      "page": 0,
+      "bbox": [
+        382,
+        182,
+        472,
+        197
+      ],
+      "spans": [
+        {
+          "text": "Past Due Not Late",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_2095_credit_summary_2025-09-30_172911.pdf.tmp_unvalidated.json",
+      "filename": "user_2095_credit_summary_2025-09-30_172911.pdf",
+      "credit_score": 680,
+      "age": 59,
+      "address": [
+        "610 S Carlin Springs Rd Apt, Arlington, VA 22204",
+        "340, Arlington, VA 22204"
+      ],
+      "factor": "1 Charged Off Accts",
+      "color": "#dc3545",
+      "canonical_key": "1_charged_off_accts--2f71a7aa8a",
+      "page": 0,
+      "bbox": [
+        382,
+        199,
+        481,
+        214
+      ],
+      "spans": [
+        {
+          "text": "1 Charged Off Accts",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_2095_credit_summary_2025-09-30_172911.pdf.tmp_unvalidated.json",
+      "filename": "user_2095_credit_summary_2025-09-30_172911.pdf",
+      "credit_score": 680,
+      "age": 59,
+      "address": [
+        "610 S Carlin Springs Rd Apt, Arlington, VA 22204",
+        "340, Arlington, VA 22204"
+      ],
+      "factor": "Light Open Rev Depth",
+      "color": "#dc3545",
+      "canonical_key": "light_open_rev_depth--4cfd0227fb",
+      "page": 0,
+      "bbox": [
+        382,
+        216,
+        491,
+        231
+      ],
+      "spans": [
+        {
+          "text": "Light Open Rev Depth",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_2095_credit_summary_2025-09-30_172911.pdf.tmp_unvalidated.json",
+      "filename": "user_2095_credit_summary_2025-09-30_172911.pdf",
+      "credit_score": 680,
+      "age": 59,
+      "address": [
+        "610 S Carlin Springs Rd Apt, Arlington, VA 22204",
+        "340, Arlington, VA 22204"
+      ],
+      "factor": "Avg Age Open",
+      "color": "#dc3545",
+      "canonical_key": "avg_age_open--8f2357d36a",
+      "page": 0,
+      "bbox": [
+        382,
+        233,
+        454,
+        248
+      ],
+      "spans": [
+        {
+          "text": "Avg Age Open",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_2095_credit_summary_2025-09-30_172911.pdf.tmp_unvalidated.json",
+      "filename": "user_2095_credit_summary_2025-09-30_172911.pdf",
+      "credit_score": 680,
+      "age": 59,
+      "address": [
+        "610 S Carlin Springs Rd Apt, Arlington, VA 22204",
+        "340, Arlington, VA 22204"
+      ],
+      "factor": "No Closed Rev Depth",
+      "color": "#dc3545",
+      "canonical_key": "no_closed_rev_depth--fd24789bc0",
+      "page": 0,
+      "bbox": [
+        382,
+        250,
+        489,
+        265
+      ],
+      "spans": [
+        {
+          "text": "No Closed Rev Depth",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_2095_credit_summary_2025-09-30_172911.pdf.tmp_unvalidated.json",
+      "filename": "user_2095_credit_summary_2025-09-30_172911.pdf",
+      "credit_score": 680,
+      "age": 59,
+      "address": [
+        "610 S Carlin Springs Rd Apt, Arlington, VA 22204",
+        "340, Arlington, VA 22204"
+      ],
+      "factor": "3 Inqs Fall Off In 30 Days",
+      "color": "#dc3545",
+      "canonical_key": "3_inqs_fall_off_in_30_days--83d34abf6f",
+      "page": 0,
+      "bbox": [
+        382,
+        267,
+        506,
+        282
+      ],
+      "spans": [
+        {
+          "text": "3 Inqs Fall Off In 30 Days",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_2095_credit_summary_2025-09-30_172911.pdf.tmp_unvalidated.json",
+      "filename": "user_2095_credit_summary_2025-09-30_172911.pdf",
+      "credit_score": 680,
+      "age": 59,
+      "address": [
+        "610 S Carlin Springs Rd Apt, Arlington, VA 22204",
+        "340, Arlington, VA 22204"
+      ],
+      "factor": "No 7.5k+ Lines",
+      "color": "#dc3545",
+      "canonical_key": "no_7_5k_lines--da5a6c788f",
+      "page": 0,
+      "bbox": [
+        382,
+        284,
+        456,
+        299
+      ],
+      "spans": [
+        {
+          "text": "No 7.5k+ Lines",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_2095_credit_summary_2025-09-30_172911.pdf.tmp_unvalidated.json",
+      "filename": "user_2095_credit_summary_2025-09-30_172911.pdf",
+      "credit_score": 680,
+      "age": 59,
+      "address": [
+        "610 S Carlin Springs Rd Apt, Arlington, VA 22204",
+        "340, Arlington, VA 22204"
+      ],
+      "factor": "3 Total Inqs 5-6 mo",
+      "color": "#dc3545",
+      "canonical_key": "3_total_inqs_5_6_mo--676e5a6142",
+      "page": 0,
+      "bbox": [
+        382,
+        301,
+        477,
+        316
+      ],
+      "spans": [
+        {
+          "text": "3 Total Inqs 5-6 mo",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_2095_credit_summary_2025-09-30_172911.pdf.tmp_unvalidated.json",
+      "filename": "user_2095_credit_summary_2025-09-30_172911.pdf",
+      "credit_score": 680,
+      "age": 59,
+      "address": [
+        "610 S Carlin Springs Rd Apt, Arlington, VA 22204",
+        "340, Arlington, VA 22204"
+      ],
+      "factor": "3+ Closed Rev Accnts",
+      "color": "#428f4e",
+      "canonical_key": "3_closed_rev_accnts--b607705a41",
+      "page": 0,
+      "bbox": [
+        382,
+        318,
+        491,
+        333
+      ],
+      "spans": [
+        {
+          "text": "3+ Closed Rev Accnts",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_2095_credit_summary_2025-09-30_172911.pdf.tmp_unvalidated.json",
+      "filename": "user_2095_credit_summary_2025-09-30_172911.pdf",
+      "credit_score": 680,
+      "age": 59,
+      "address": [
+        "610 S Carlin Springs Rd Apt, Arlington, VA 22204",
+        "340, Arlington, VA 22204"
+      ],
+      "factor": "No Open Mortgage",
+      "color": "#212529",
+      "canonical_key": "no_open_mortgage--ebe5b24987",
+      "page": 0,
+      "bbox": [
+        382,
+        335,
+        476,
+        350
+      ],
+      "spans": [
+        {
+          "text": "No Open Mortgage",
+          "rgb": [
+            33,
+            37,
+            41
+          ],
+          "hex": "#212529"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_2095_credit_summary_2025-09-30_172911.pdf.tmp_unvalidated.json",
+      "filename": "user_2095_credit_summary_2025-09-30_172911.pdf",
+      "credit_score": 680,
+      "age": 59,
+      "address": [
+        "610 S Carlin Springs Rd Apt, Arlington, VA 22204",
+        "340, Arlington, VA 22204"
+      ],
+      "factor": "Seasoned Closed Accounts",
+      "color": "#212529",
+      "canonical_key": "seasoned_closed_accounts--de9556a1be",
+      "page": 0,
+      "bbox": [
+        382,
+        352,
+        517,
+        368
+      ],
+      "spans": [
+        {
+          "text": "Seasoned Closed Accounts",
+          "rgb": [
+            33,
+            37,
+            41
+          ],
+          "hex": "#212529"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_2095_credit_summary_2025-09-30_172911.pdf.tmp_unvalidated.json",
+      "filename": "user_2095_credit_summary_2025-09-30_172911.pdf",
+      "credit_score": 680,
+      "age": 59,
+      "address": [
+        "610 S Carlin Springs Rd Apt, Arlington, VA 22204",
+        "340, Arlington, VA 22204"
+      ],
+      "factor": "No Rev Acct Open 10K 2yr",
+      "color": "#212529",
+      "canonical_key": "no_rev_acct_open_10k_2yr--52bc04a72c",
+      "page": 0,
+      "bbox": [
+        382,
+        369,
+        514,
+        385
+      ],
+      "spans": [
+        {
+          "text": "No Rev Acct Open 10K 2yr",
+          "rgb": [
+            33,
+            37,
+            41
+          ],
+          "hex": "#212529"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_2095_credit_summary_2025-09-30_172911.pdf.tmp_unvalidated.json",
+      "filename": "user_2095_credit_summary_2025-09-30_172911.pdf",
+      "credit_score": 680,
+      "age": 59,
+      "address": [
+        "610 S Carlin Springs Rd Apt, Arlington, VA 22204",
+        "340, Arlington, VA 22204"
+      ],
+      "factor": "1 Inq Last 4-5 mo",
+      "color": "#212529",
+      "canonical_key": "1_inq_last_4_5_mo--c229100bb9",
+      "page": 0,
+      "bbox": [
+        382,
+        386,
+        468,
+        402
+      ],
+      "spans": [
+        {
+          "text": "1 Inq Last 4-5 mo",
+          "rgb": [
+            33,
+            37,
+            41
+          ],
+          "hex": "#212529"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_2095_credit_summary_2025-09-30_172911.pdf.tmp_unvalidated.json",
+      "filename": "user_2095_credit_summary_2025-09-30_172911.pdf",
+      "credit_score": 680,
+      "age": 59,
+      "address": [
+        "610 S Carlin Springs Rd Apt, Arlington, VA 22204",
+        "340, Arlington, VA 22204"
+      ],
+      "factor": "1 Total Inqs 4-5 mo",
+      "color": "#212529",
+      "canonical_key": "1_total_inqs_4_5_mo--176803dfab",
+      "page": 0,
+      "bbox": [
+        382,
+        403,
+        477,
+        419
+      ],
+      "spans": [
+        {
+          "text": "1 Total Inqs 4-5 mo",
+          "rgb": [
+            33,
+            37,
+            41
+          ],
+          "hex": "#212529"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    }
+  ]
+}

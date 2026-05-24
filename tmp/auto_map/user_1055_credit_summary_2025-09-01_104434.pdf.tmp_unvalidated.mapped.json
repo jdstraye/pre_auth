@@ -1,0 +1,530 @@
+{
+  "source_gt": "data/pdf_analysis/user_1055_credit_summary_2025-09-01_104434.pdf.tmp_unvalidated.json",
+  "mapped": [
+    {
+      "input_file": "data/pdf_analysis/user_1055_credit_summary_2025-09-01_104434.pdf.tmp_unvalidated.json",
+      "filename": "user_1055_credit_summary_2025-09-01_104434.pdf",
+      "credit_score": 723,
+      "age": 69,
+      "address": [
+        "850 Big Five Rd, Pahrump, NV 89048",
+        "850 Big Five Rd Spc 7, Pahrump, NV 89048"
+      ],
+      "factor": "Total Rev Usage > 40%",
+      "color": "#428f4e",
+      "canonical_key": "total_rev_usage_40--fa4eb8dfd5",
+      "page": 0,
+      "bbox": [
+        382,
+        165,
+        499,
+        180
+      ],
+      "spans": [
+        {
+          "text": "Total Rev Usage > 40%",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1055_credit_summary_2025-09-01_104434.pdf.tmp_unvalidated.json",
+      "filename": "user_1055_credit_summary_2025-09-01_104434.pdf",
+      "credit_score": 723,
+      "age": 69,
+      "address": [
+        "850 Big Five Rd, Pahrump, NV 89048",
+        "850 Big Five Rd Spc 7, Pahrump, NV 89048"
+      ],
+      "factor": "Pay $2909 so Accts < 40%",
+      "color": "#dc3545",
+      "canonical_key": "pay_2909_so_accts_40--526c6e46ca",
+      "page": 0,
+      "bbox": [
+        382,
+        182,
+        514,
+        197
+      ],
+      "spans": [
+        {
+          "text": "Pay $2909 so Accts < 40%",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1055_credit_summary_2025-09-01_104434.pdf.tmp_unvalidated.json",
+      "filename": "user_1055_credit_summary_2025-09-01_104434.pdf",
+      "credit_score": 723,
+      "age": 69,
+      "address": [
+        "850 Big Five Rd, Pahrump, NV 89048",
+        "850 Big Five Rd Spc 7, Pahrump, NV 89048"
+      ],
+      "factor": "1 Charged Off Acct 2-4",
+      "color": "#dc3545",
+      "canonical_key": "1_charged_off_acct_2_4--0b338f6317",
+      "page": 0,
+      "bbox": [
+        382,
+        199,
+        495,
+        214
+      ],
+      "spans": [
+        {
+          "text": "1 Charged Off Acct 2-4",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1055_credit_summary_2025-09-01_104434.pdf.tmp_unvalidated.json",
+      "filename": "user_1055_credit_summary_2025-09-01_104434.pdf",
+      "credit_score": 723,
+      "age": 69,
+      "address": [
+        "850 Big Five Rd, Pahrump, NV 89048",
+        "850 Big Five Rd Spc 7, Pahrump, NV 89048"
+      ],
+      "factor": "Avg Age Open",
+      "color": "#dc3545",
+      "canonical_key": "avg_age_open--8f2357d36a",
+      "page": 0,
+      "bbox": [
+        382,
+        216,
+        454,
+        231
+      ],
+      "spans": [
+        {
+          "text": "Avg Age Open",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1055_credit_summary_2025-09-01_104434.pdf.tmp_unvalidated.json",
+      "filename": "user_1055_credit_summary_2025-09-01_104434.pdf",
+      "credit_score": 723,
+      "age": 69,
+      "address": [
+        "850 Big Five Rd, Pahrump, NV 89048",
+        "850 Big Five Rd Spc 7, Pahrump, NV 89048"
+      ],
+      "factor": "1 Chrgd Off Rev Acct",
+      "color": "#dc3545",
+      "canonical_key": "1_chrgd_off_rev_acct--b46e49323f",
+      "page": 0,
+      "bbox": [
+        382,
+        233,
+        486,
+        248
+      ],
+      "spans": [
+        {
+          "text": "1 Chrgd Off Rev Acct",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1055_credit_summary_2025-09-01_104434.pdf.tmp_unvalidated.json",
+      "filename": "user_1055_credit_summary_2025-09-01_104434.pdf",
+      "credit_score": 723,
+      "age": 69,
+      "address": [
+        "850 Big Five Rd, Pahrump, NV 89048",
+        "850 Big Five Rd Spc 7, Pahrump, NV 89048"
+      ],
+      "factor": "1 Chrgd Off RE Acct",
+      "color": "#dc3545",
+      "canonical_key": "1_chrgd_off_re_acct--2f492781d4",
+      "page": 0,
+      "bbox": [
+        382,
+        250,
+        482,
+        265
+      ],
+      "spans": [
+        {
+          "text": "1 Chrgd Off RE Acct",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1055_credit_summary_2025-09-01_104434.pdf.tmp_unvalidated.json",
+      "filename": "user_1055_credit_summary_2025-09-01_104434.pdf",
+      "credit_score": 723,
+      "age": 69,
+      "address": [
+        "850 Big Five Rd, Pahrump, NV 89048",
+        "850 Big Five Rd Spc 7, Pahrump, NV 89048"
+      ],
+      "factor": "No 7.5k+ Lines",
+      "color": "#dc3545",
+      "canonical_key": "no_7_5k_lines--da5a6c788f",
+      "page": 0,
+      "bbox": [
+        382,
+        267,
+        456,
+        282
+      ],
+      "spans": [
+        {
+          "text": "No 7.5k+ Lines",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1055_credit_summary_2025-09-01_104434.pdf.tmp_unvalidated.json",
+      "filename": "user_1055_credit_summary_2025-09-01_104434.pdf",
+      "credit_score": 723,
+      "age": 69,
+      "address": [
+        "850 Big Five Rd, Pahrump, NV 89048",
+        "850 Big Five Rd Spc 7, Pahrump, NV 89048"
+      ],
+      "factor": "Seasoned Closed Accounts",
+      "color": "#428f4e",
+      "canonical_key": "seasoned_closed_accounts--de9556a1be",
+      "page": 0,
+      "bbox": [
+        382,
+        284,
+        517,
+        299
+      ],
+      "spans": [
+        {
+          "text": "Seasoned Closed Accounts",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1055_credit_summary_2025-09-01_104434.pdf.tmp_unvalidated.json",
+      "filename": "user_1055_credit_summary_2025-09-01_104434.pdf",
+      "credit_score": 723,
+      "age": 69,
+      "address": [
+        "850 Big Five Rd, Pahrump, NV 89048",
+        "850 Big Five Rd Spc 7, Pahrump, NV 89048"
+      ],
+      "factor": "Ok Open Rev Depth",
+      "color": "#428f4e",
+      "canonical_key": "ok_open_rev_depth--edf7078316",
+      "page": 0,
+      "bbox": [
+        382,
+        301,
+        481,
+        316
+      ],
+      "spans": [
+        {
+          "text": "Ok Open Rev Depth",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1055_credit_summary_2025-09-01_104434.pdf.tmp_unvalidated.json",
+      "filename": "user_1055_credit_summary_2025-09-01_104434.pdf",
+      "credit_score": 723,
+      "age": 69,
+      "address": [
+        "850 Big Five Rd, Pahrump, NV 89048",
+        "850 Big Five Rd Spc 7, Pahrump, NV 89048"
+      ],
+      "factor": "3+ Closed Rev Accnts",
+      "color": "#428f4e",
+      "canonical_key": "3_closed_rev_accnts--b607705a41",
+      "page": 0,
+      "bbox": [
+        382,
+        318,
+        491,
+        333
+      ],
+      "spans": [
+        {
+          "text": "3+ Closed Rev Accnts",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1055_credit_summary_2025-09-01_104434.pdf.tmp_unvalidated.json",
+      "filename": "user_1055_credit_summary_2025-09-01_104434.pdf",
+      "credit_score": 723,
+      "age": 69,
+      "address": [
+        "850 Big Five Rd, Pahrump, NV 89048",
+        "850 Big Five Rd Spc 7, Pahrump, NV 89048"
+      ],
+      "factor": "Good Closed Rev Depth",
+      "color": "#428f4e",
+      "canonical_key": "good_closed_rev_depth--1f7cbe1452",
+      "page": 0,
+      "bbox": [
+        382,
+        335,
+        501,
+        350
+      ],
+      "spans": [
+        {
+          "text": "Good Closed Rev Depth",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1055_credit_summary_2025-09-01_104434.pdf.tmp_unvalidated.json",
+      "filename": "user_1055_credit_summary_2025-09-01_104434.pdf",
+      "credit_score": 723,
+      "age": 69,
+      "address": [
+        "850 Big Five Rd, Pahrump, NV 89048",
+        "850 Big Five Rd Spc 7, Pahrump, NV 89048"
+      ],
+      "factor": "Military Affiliated",
+      "color": "#428f4e",
+      "canonical_key": "military_affiliated--06a26b528c",
+      "page": 0,
+      "bbox": [
+        382,
+        352,
+        462,
+        368
+      ],
+      "spans": [
+        {
+          "text": "Military Affiliated",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1055_credit_summary_2025-09-01_104434.pdf.tmp_unvalidated.json",
+      "filename": "user_1055_credit_summary_2025-09-01_104434.pdf",
+      "credit_score": 723,
+      "age": 69,
+      "address": [
+        "850 Big Five Rd, Pahrump, NV 89048",
+        "850 Big Five Rd Spc 7, Pahrump, NV 89048"
+      ],
+      "factor": "Paid Off 200k+ RE/RE",
+      "color": "#428f4e",
+      "canonical_key": "paid_off_200k_re_re--737322e983",
+      "page": 0,
+      "bbox": [
+        382,
+        369,
+        492,
+        385
+      ],
+      "spans": [
+        {
+          "text": "Paid Off 200k+ RE/RE",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1055_credit_summary_2025-09-01_104434.pdf.tmp_unvalidated.json",
+      "filename": "user_1055_credit_summary_2025-09-01_104434.pdf",
+      "credit_score": 723,
+      "age": 69,
+      "address": [
+        "850 Big Five Rd, Pahrump, NV 89048",
+        "850 Big Five Rd Spc 7, Pahrump, NV 89048"
+      ],
+      "factor": "No Open Mortgage",
+      "color": "#212529",
+      "canonical_key": "no_open_mortgage--ebe5b24987",
+      "page": 0,
+      "bbox": [
+        382,
+        386,
+        476,
+        402
+      ],
+      "spans": [
+        {
+          "text": "No Open Mortgage",
+          "rgb": [
+            33,
+            37,
+            41
+          ],
+          "hex": "#212529"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1055_credit_summary_2025-09-01_104434.pdf.tmp_unvalidated.json",
+      "filename": "user_1055_credit_summary_2025-09-01_104434.pdf",
+      "credit_score": 723,
+      "age": 69,
+      "address": [
+        "850 Big Five Rd, Pahrump, NV 89048",
+        "850 Big Five Rd Spc 7, Pahrump, NV 89048"
+      ],
+      "factor": "No Rev Acct Open 10K 2yr",
+      "color": "#212529",
+      "canonical_key": "no_rev_acct_open_10k_2yr--52bc04a72c",
+      "page": 0,
+      "bbox": [
+        382,
+        403,
+        514,
+        419
+      ],
+      "spans": [
+        {
+          "text": "No Rev Acct Open 10K 2yr",
+          "rgb": [
+            33,
+            37,
+            41
+          ],
+          "hex": "#212529"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    }
+  ]
+}

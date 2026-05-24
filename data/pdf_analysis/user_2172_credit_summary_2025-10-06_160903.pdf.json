@@ -1,0 +1,96 @@
+{
+  "credit_score": 739,
+  "credit_score_color": "neutral",
+  "monthly_payments_color": null,
+  "monthly_payments": 5241,
+  "credit_freeze": 0,
+  "fraud_alert": 0,
+  "deceased": 0,
+  "age": 57,
+  "address": [
+    "8636 Meadowcroft Dr, Houston, TX 77063"
+  ],
+  "credit_card_open_totals": {
+    "balance": 8416,
+    "limit": 70400,
+    "Payment": 162
+  },
+  "revolving_open_count": 12,
+  "revolving_open_total": 8767,
+  "real_estate_open_count": 0,
+  "real_estate_open_total": 0,
+  "line_of_credit_accounts_open_count": 0,
+  "line_of_credit_accounts_open_total": 0,
+  "installment_open_count": 9,
+  "installment_open_total": 312027,
+  "miscellaneous_accounts_open_count": 0,
+  "miscellaneous_accounts_open_total": 0,
+  "public_records": 0,
+  "collections_open": 0,
+  "collections_closed": 0,
+  "inquiries_lt6mo": 4,
+  "late_pays_lt2yr": 0,
+  "late_pays_gt2yr": 0,
+  "credit_factors": [
+    {
+      "factor": "4 Inq Last 4 Mo",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "4 Inqs last 2 Months",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "4 Total Inq 0-2 Mo",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "20k+ lines",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Seasoned Closed Accounts",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Great Closed Rev Depth",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Ok Open Rev Depth",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "3+ Closed Rev Accnts",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Closed Accnts Over 10k",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Paid Off 150k+ RE/RE",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "No Open Mortgage",
+      "hex": "#212529",
+      "color": "black"
+    }
+  ],
+  "red_credit_factors_count": 2,
+  "green_credit_factors_count": 8,
+  "black_credit_factors_count": 1,
+  "source": "data/pdf_analysis/user_2172_credit_summary_2025-10-06_160903.pdf",
+  "filename": "user_2172_credit_summary_2025-10-06_160903.pdf"
+}

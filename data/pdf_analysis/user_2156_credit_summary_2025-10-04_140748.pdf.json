@@ -1,0 +1,81 @@
+{
+  "credit_score": 798,
+  "credit_score_color": "green",
+  "monthly_payments_color": null,
+  "monthly_payments": 3365,
+  "credit_freeze": 0,
+  "fraud_alert": 0,
+  "deceased": 0,
+  "age": 44,
+  "address": [
+    "621 Saint Vincent Dr, Holly Springs, NC 27540"
+  ],
+  "credit_card_open_totals": {
+    "balance": 13269,
+    "limit": 38700,
+    "Payment": 325
+  },
+  "revolving_open_count": 11,
+  "revolving_open_total": 16205,
+  "real_estate_open_count": 0,
+  "real_estate_open_total": 0,
+  "line_of_credit_accounts_open_count": 0,
+  "line_of_credit_accounts_open_total": 0,
+  "installment_open_count": 1,
+  "installment_open_total": 18309,
+  "miscellaneous_accounts_open_count": 0,
+  "miscellaneous_accounts_open_total": 0,
+  "public_records": 0,
+  "collections_open": 0,
+  "collections_closed": 0,
+  "inquiries_lt6mo": 0,
+  "late_pays_lt2yr": 0,
+  "late_pays_gt2yr": 1,
+  "credit_factors": [
+    {
+      "factor": "No Closed Rev Depth",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "1 Rev Late in 2-4 yrs",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "1 Too Many Retail Accounts",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "7k+ line for 12+yrs",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Seasoned Closed Accounts",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Ok Open Rev Depth",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "1+ Closed Rev Accnts",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "8+ Closed RE Accounts",
+      "hex": "#428f4e",
+      "color": "green"
+    }
+  ],
+  "red_credit_factors_count": 3,
+  "green_credit_factors_count": 5,
+  "black_credit_factors_count": 0,
+  "source": "data/pdf_analysis/user_2156_credit_summary_2025-10-04_140748.pdf",
+  "filename": "user_2156_credit_summary_2025-10-04_140748.pdf"
+}

@@ -1,0 +1,87 @@
+{
+  "credit_score": 788,
+  "credit_score_color": "green",
+  "monthly_payments_color": null,
+  "monthly_payments": 4455,
+  "credit_freeze": 0,
+  "fraud_alert": 0,
+  "deceased": 0,
+  "age": 30,
+  "address": [
+    "157 Wedgewood Rd, Ridgeway, VA 24148",
+    "7052 Kings Lynn Loop, Fayetteville, NC 28304"
+  ],
+  "credit_card_open_totals": {
+    "balance": 20365,
+    "limit": 114421,
+    "Payment": 168
+  },
+  "revolving_open_count": 6,
+  "revolving_open_total": 2521,
+  "real_estate_open_count": 1,
+  "real_estate_open_total": 153829,
+  "line_of_credit_accounts_open_count": 0,
+  "line_of_credit_accounts_open_total": 0,
+  "installment_open_count": 3,
+  "installment_open_total": 125824,
+  "miscellaneous_accounts_open_count": 0,
+  "miscellaneous_accounts_open_total": 0,
+  "public_records": 0,
+  "collections_open": 0,
+  "collections_closed": 0,
+  "inquiries_lt6mo": 0,
+  "late_pays_lt2yr": 2,
+  "late_pays_gt2yr": 0,
+  "credit_factors": [
+    {
+      "factor": "2 RE Lates in 4-6 mo",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "7k+ line for 8+yrs",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Ok Open Rev Depth",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Good Closed Rev Depth",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Military Affiliated",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Seasoned Closed Accounts",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Closed Accnts Over 7.5k",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "1+ Closed Rev Accnts",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Paid Off 150k+ RE/RE",
+      "hex": "#428f4e",
+      "color": "green"
+    }
+  ],
+  "red_credit_factors_count": 1,
+  "green_credit_factors_count": 8,
+  "black_credit_factors_count": 0,
+  "source": "https://assets.shifi.ai/prefi-credit-summaries/2025/09/user_1553_credit_summary_2025-09-10_072249.pdf",
+  "filename": "user_1553_credit_summary_2025-09-10_072249.pdf"
+}

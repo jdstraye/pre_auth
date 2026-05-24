@@ -1,0 +1,107 @@
+{
+  "credit_score": 671,
+  "credit_score_color": "neutral",
+  "monthly_payments_color": null,
+  "monthly_payments": 4915,
+  "credit_freeze": 0,
+  "fraud_alert": 0,
+  "deceased": 0,
+  "age": 36,
+  "address": [
+    "794 San Mateo, New Braunfels, TX 78132",
+    "640 Community Dr, New Braunfels, TX 78132"
+  ],
+  "credit_card_open_totals": {
+    "balance": 3071,
+    "limit": 13150,
+    "Payment": 105
+  },
+  "revolving_open_count": 6,
+  "revolving_open_total": 1804,
+  "real_estate_open_count": 0,
+  "real_estate_open_total": 0,
+  "line_of_credit_accounts_open_count": 0,
+  "line_of_credit_accounts_open_total": 0,
+  "installment_open_count": 5,
+  "installment_open_total": 135175,
+  "miscellaneous_accounts_open_count": 0,
+  "miscellaneous_accounts_open_total": 0,
+  "public_records": 0,
+  "collections_open": 0,
+  "collections_closed": 0,
+  "inquiries_lt6mo": 5,
+  "late_pays_lt2yr": 1,
+  "late_pays_gt2yr": 1,
+  "credit_factors": [
+    {
+      "factor": "5 Inq Last 4 Mo",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "5 Inqs last 2 Months",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "1 Rev Late in 6-12 mo",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "No Closed Rev Depth",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "5 Total Inq 0-2 Mo",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "No 7.5k+ Lines",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "Less than 5 yrs",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "Ok Open Rev Depth",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "3+ Closed Rev Accnts",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Paid Off 200k+ RE/RE",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "No Open Mortgage",
+      "hex": "#212529",
+      "color": "black"
+    },
+    {
+      "factor": "1 Rev Late in 4+ yrs",
+      "hex": "#212529",
+      "color": "black"
+    },
+    {
+      "factor": "No Rev Acct Open 10K 2yr",
+      "hex": "#212529",
+      "color": "black"
+    }
+  ],
+  "red_credit_factors_count": 6,
+  "green_credit_factors_count": 4,
+  "black_credit_factors_count": 3,
+  "source": "data/pdf_analysis/user_817_credit_summary_2025-09-01_132241.pdf",
+  "filename": "user_817_credit_summary_2025-09-01_132241.pdf"
+}

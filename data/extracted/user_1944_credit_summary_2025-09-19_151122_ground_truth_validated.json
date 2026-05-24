@@ -1,0 +1,71 @@
+{
+  "credit_score": 808,
+  "credit_score_color": "green",
+  "monthly_payments_color": null,
+  "monthly_payments": 3942,
+  "credit_freeze": 0,
+  "fraud_alert": 0,
+  "deceased": 0,
+  "age": 38,
+  "address": [
+    "9205 Lynnhaven Ave, Lubbock, TX 79423"
+  ],
+  "credit_card_open_totals": {
+    "balance": 746,
+    "limit": 19200,
+    "Payment": 64
+  },
+  "revolving_open_count": 5,
+  "revolving_open_total": 1922,
+  "real_estate_open_count": 0,
+  "real_estate_open_total": 0,
+  "line_of_credit_accounts_open_count": 0,
+  "line_of_credit_accounts_open_total": 0,
+  "installment_open_count": 3,
+  "installment_open_total": 97464,
+  "miscellaneous_accounts_open_count": 0,
+  "miscellaneous_accounts_open_total": 0,
+  "public_records": 0,
+  "collections_open": 0,
+  "collections_closed": 0,
+  "inquiries_lt6mo": 0,
+  "late_pays_lt2yr": 0,
+  "late_pays_gt2yr": 0,
+  "credit_factors": [
+    {
+      "factor": "7k+ line for 10+yrs",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Ok Open Rev Depth",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "3+ Closed Rev Accnts",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Ok Closed Rev Depth",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Closed Accnts Over 5k",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Seasoned Closed Accounts",
+      "hex": "#212529",
+      "color": "black"
+    }
+  ],
+  "red_credit_factors_count": 0,
+  "green_credit_factors_count": 5,
+  "black_credit_factors_count": 1,
+  "source": "https://assets.shifi.ai/prefi-credit-summaries/2025/09/user_1944_credit_summary_2025-09-19_151122.pdf",
+  "filename": "user_1944_credit_summary_2025-09-19_151122.pdf"
+}

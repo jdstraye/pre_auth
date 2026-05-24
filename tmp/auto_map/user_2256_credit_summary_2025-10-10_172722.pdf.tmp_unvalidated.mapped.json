@@ -1,0 +1,425 @@
+{
+  "source_gt": "data/pdf_analysis/user_2256_credit_summary_2025-10-10_172722.pdf.tmp_unvalidated.json",
+  "mapped": [
+    {
+      "input_file": "data/pdf_analysis/user_2256_credit_summary_2025-10-10_172722.pdf.tmp_unvalidated.json",
+      "filename": "user_2256_credit_summary_2025-10-10_172722.pdf",
+      "credit_score": 720,
+      "age": 43,
+      "address": [
+        "12 Bennett Cir, Lynn, MA 01905",
+        "12 Bennett Cir Apt 2, Lynn, MA 01905"
+      ],
+      "factor": "2 Unpaid Collection(s)",
+      "color": "#428f4e",
+      "canonical_key": "2_unpaid_collection_s--97f83e4c17",
+      "page": 0,
+      "bbox": [
+        382,
+        165,
+        490,
+        180
+      ],
+      "spans": [
+        {
+          "text": "2 Unpaid Collection(s)",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_2256_credit_summary_2025-10-10_172722.pdf.tmp_unvalidated.json",
+      "filename": "user_2256_credit_summary_2025-10-10_172722.pdf",
+      "credit_score": 720,
+      "age": 43,
+      "address": [
+        "12 Bennett Cir, Lynn, MA 01905",
+        "12 Bennett Cir Apt 2, Lynn, MA 01905"
+      ],
+      "factor": "Total Rev Usage > 55%",
+      "color": "#428f4e",
+      "canonical_key": "total_rev_usage_55--51a7b2c3c7",
+      "page": 0,
+      "bbox": [
+        382,
+        182,
+        499,
+        197
+      ],
+      "spans": [
+        {
+          "text": "Total Rev Usage > 55%",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_2256_credit_summary_2025-10-10_172722.pdf.tmp_unvalidated.json",
+      "filename": "user_2256_credit_summary_2025-10-10_172722.pdf",
+      "credit_score": 720,
+      "age": 43,
+      "address": [
+        "12 Bennett Cir, Lynn, MA 01905",
+        "12 Bennett Cir Apt 2, Lynn, MA 01905"
+      ],
+      "factor": "Pay $8140 so Accts < 40%",
+      "color": "#dc3545",
+      "canonical_key": "pay_8140_so_accts_40--108909cbe1",
+      "page": 0,
+      "bbox": [
+        382,
+        199,
+        514,
+        214
+      ],
+      "spans": [
+        {
+          "text": "Pay $8140 so Accts < 40%",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_2256_credit_summary_2025-10-10_172722.pdf.tmp_unvalidated.json",
+      "filename": "user_2256_credit_summary_2025-10-10_172722.pdf",
+      "credit_score": 720,
+      "age": 43,
+      "address": [
+        "12 Bennett Cir, Lynn, MA 01905",
+        "12 Bennett Cir Apt 2, Lynn, MA 01905"
+      ],
+      "factor": "$2103 Unpaid Collections",
+      "color": "#dc3545",
+      "canonical_key": "2103_unpaid_collections--ab79415d66",
+      "page": 0,
+      "bbox": [
+        382,
+        216,
+        508,
+        231
+      ],
+      "spans": [
+        {
+          "text": "$2103 Unpaid Collections",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_2256_credit_summary_2025-10-10_172722.pdf.tmp_unvalidated.json",
+      "filename": "user_2256_credit_summary_2025-10-10_172722.pdf",
+      "credit_score": 720,
+      "age": 43,
+      "address": [
+        "12 Bennett Cir, Lynn, MA 01905",
+        "12 Bennett Cir Apt 2, Lynn, MA 01905"
+      ],
+      "factor": "1 RE Late in 2-4 yrs",
+      "color": "#dc3545",
+      "canonical_key": "1_re_late_in_2_4_yrs--9617f3cc2f",
+      "page": 0,
+      "bbox": [
+        382,
+        233,
+        479,
+        248
+      ],
+      "spans": [
+        {
+          "text": "1 RE Late in 2-4 yrs",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_2256_credit_summary_2025-10-10_172722.pdf.tmp_unvalidated.json",
+      "filename": "user_2256_credit_summary_2025-10-10_172722.pdf",
+      "credit_score": 720,
+      "age": 43,
+      "address": [
+        "12 Bennett Cir, Lynn, MA 01905",
+        "12 Bennett Cir Apt 2, Lynn, MA 01905"
+      ],
+      "factor": "7k+ line for 8+yrs",
+      "color": "#428f4e",
+      "canonical_key": "7k_line_for_8_yrs--fcd8da119a",
+      "page": 0,
+      "bbox": [
+        382,
+        250,
+        467,
+        265
+      ],
+      "spans": [
+        {
+          "text": "7k+ line for 8+yrs",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_2256_credit_summary_2025-10-10_172722.pdf.tmp_unvalidated.json",
+      "filename": "user_2256_credit_summary_2025-10-10_172722.pdf",
+      "credit_score": 720,
+      "age": 43,
+      "address": [
+        "12 Bennett Cir, Lynn, MA 01905",
+        "12 Bennett Cir Apt 2, Lynn, MA 01905"
+      ],
+      "factor": "Existing Open Mortgage",
+      "color": "#428f4e",
+      "canonical_key": "existing_open_mortgage--9205da8f64",
+      "page": 0,
+      "bbox": [
+        382,
+        267,
+        500,
+        282
+      ],
+      "spans": [
+        {
+          "text": "Existing Open Mortgage",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_2256_credit_summary_2025-10-10_172722.pdf.tmp_unvalidated.json",
+      "filename": "user_2256_credit_summary_2025-10-10_172722.pdf",
+      "credit_score": 720,
+      "age": 43,
+      "address": [
+        "12 Bennett Cir, Lynn, MA 01905",
+        "12 Bennett Cir Apt 2, Lynn, MA 01905"
+      ],
+      "factor": "Seasoned Closed Accounts",
+      "color": "#428f4e",
+      "canonical_key": "seasoned_closed_accounts--de9556a1be",
+      "page": 0,
+      "bbox": [
+        382,
+        284,
+        517,
+        299
+      ],
+      "spans": [
+        {
+          "text": "Seasoned Closed Accounts",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_2256_credit_summary_2025-10-10_172722.pdf.tmp_unvalidated.json",
+      "filename": "user_2256_credit_summary_2025-10-10_172722.pdf",
+      "credit_score": 720,
+      "age": 43,
+      "address": [
+        "12 Bennett Cir, Lynn, MA 01905",
+        "12 Bennett Cir Apt 2, Lynn, MA 01905"
+      ],
+      "factor": "Ok Open Rev Depth",
+      "color": "#428f4e",
+      "canonical_key": "ok_open_rev_depth--edf7078316",
+      "page": 0,
+      "bbox": [
+        382,
+        301,
+        481,
+        316
+      ],
+      "spans": [
+        {
+          "text": "Ok Open Rev Depth",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_2256_credit_summary_2025-10-10_172722.pdf.tmp_unvalidated.json",
+      "filename": "user_2256_credit_summary_2025-10-10_172722.pdf",
+      "credit_score": 720,
+      "age": 43,
+      "address": [
+        "12 Bennett Cir, Lynn, MA 01905",
+        "12 Bennett Cir Apt 2, Lynn, MA 01905"
+      ],
+      "factor": "Good Closed Rev Depth",
+      "color": "#428f4e",
+      "canonical_key": "good_closed_rev_depth--1f7cbe1452",
+      "page": 0,
+      "bbox": [
+        382,
+        318,
+        501,
+        333
+      ],
+      "spans": [
+        {
+          "text": "Good Closed Rev Depth",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_2256_credit_summary_2025-10-10_172722.pdf.tmp_unvalidated.json",
+      "filename": "user_2256_credit_summary_2025-10-10_172722.pdf",
+      "credit_score": 720,
+      "age": 43,
+      "address": [
+        "12 Bennett Cir, Lynn, MA 01905",
+        "12 Bennett Cir Apt 2, Lynn, MA 01905"
+      ],
+      "factor": "3+ Closed Rev Accnts",
+      "color": "#428f4e",
+      "canonical_key": "3_closed_rev_accnts--b607705a41",
+      "page": 0,
+      "bbox": [
+        382,
+        335,
+        491,
+        350
+      ],
+      "spans": [
+        {
+          "text": "3+ Closed Rev Accnts",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_2256_credit_summary_2025-10-10_172722.pdf.tmp_unvalidated.json",
+      "filename": "user_2256_credit_summary_2025-10-10_172722.pdf",
+      "credit_score": 720,
+      "age": 43,
+      "address": [
+        "12 Bennett Cir, Lynn, MA 01905",
+        "12 Bennett Cir Apt 2, Lynn, MA 01905"
+      ],
+      "factor": "Paid Off 200k+ RE/RE",
+      "color": "#428f4e",
+      "canonical_key": "paid_off_200k_re_re--737322e983",
+      "page": 0,
+      "bbox": [
+        382,
+        352,
+        492,
+        368
+      ],
+      "spans": [
+        {
+          "text": "Paid Off 200k+ RE/RE",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    }
+  ]
+}

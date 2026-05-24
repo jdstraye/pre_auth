@@ -1,0 +1,116 @@
+{
+  "credit_score": 712,
+  "credit_score_color": "neutral",
+  "monthly_payments_color": null,
+  "monthly_payments": 4758,
+  "credit_freeze": 0,
+  "fraud_alert": 0,
+  "deceased": 0,
+  "age": 30,
+  "address": [
+    "6778 S Majestic Loop Rd, West Jordan, UT 84081"
+  ],
+  "credit_card_open_totals": {
+    "balance": 15806,
+    "limit": 16000,
+    "Payment": 398
+  },
+  "revolving_open_count": 3,
+  "revolving_open_total": 15806,
+  "real_estate_open_count": 0,
+  "real_estate_open_total": 0,
+  "line_of_credit_accounts_open_count": 0,
+  "line_of_credit_accounts_open_total": 0,
+  "installment_open_count": 2,
+  "installment_open_total": 14963,
+  "miscellaneous_accounts_open_count": 0,
+  "miscellaneous_accounts_open_total": 0,
+  "public_records": 0,
+  "collections_open": 0,
+  "collections_closed": 1,
+  "inquiries_lt6mo": 0,
+  "late_pays_lt2yr": 4,
+  "late_pays_gt2yr": 12,
+  "credit_factors": [
+    {
+      "factor": "Total Rev Usage > 90%",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Pay $9406 so Accts < 40%",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "9 Rev Lates in 2-4 yrs",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "1 Chrgd Off Rev Acct",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "2 RE Lates in 6-12 mo",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "1 Rev Late in 6-12 mo",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "1 RE Late in 12-24 mo",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "2 RE Lates in 2-4 yrs",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "1 Too Many Retail Accounts",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "7k+ line for 10+yrs",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Ok Open Rev Depth",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "3+ Closed Rev Accnts",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Seasoned Closed Accounts",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "1 Rev Late in 4+ yrs",
+      "hex": "#212529",
+      "color": "black"
+    },
+    {
+      "factor": "Light Closed RevDepth",
+      "hex": "#212529",
+      "color": "black"
+    }
+  ],
+  "red_credit_factors_count": 8,
+  "green_credit_factors_count": 5,
+  "black_credit_factors_count": 2,
+  "source": "data/pdf_analysis/user_721_credit_summary_2025-09-01_132213.pdf",
+  "filename": "user_721_credit_summary_2025-09-01_132213.pdf"
+}

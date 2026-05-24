@@ -1,0 +1,102 @@
+{
+  "credit_score": 819,
+  "credit_score_color": "green",
+  "monthly_payments_color": null,
+  "monthly_payments": 1574,
+  "credit_freeze": 0,
+  "fraud_alert": 0,
+  "deceased": 0,
+  "age": 34,
+  "address": [
+    "5983 Silver Charms Way, New Albany, OH 43054",
+    "5983 Silver Charms Way Unit 31, New Albany, OH 43054"
+  ],
+  "credit_card_open_totals": {
+    "balance": 2924,
+    "limit": 7600,
+    "Payment": 30
+  },
+  "revolving_open_count": 4,
+  "revolving_open_total": 2924,
+  "real_estate_open_count": 1,
+  "real_estate_open_total": 70817,
+  "line_of_credit_accounts_open_count": 0,
+  "line_of_credit_accounts_open_total": 0,
+  "installment_open_count": 1,
+  "installment_open_total": 28591,
+  "miscellaneous_accounts_open_count": 0,
+  "miscellaneous_accounts_open_total": 0,
+  "public_records": 0,
+  "collections_open": 0,
+  "collections_closed": 0,
+  "inquiries_lt6mo": 1,
+  "late_pays_lt2yr": 0,
+  "late_pays_gt2yr": 0,
+  "credit_factors": [
+    {
+      "factor": "No 5k+ Lines",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "Existing Open Mortgage",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Ok Open Rev Depth",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "3+ Closed Rev Accnts",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Good Closed Rev Depth",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Closed Accnts Over 7.5k",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Paid Off 100k+ RE/RE",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Seasoned Closed Accounts",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Fraud Alert",
+      "hex": "#212529",
+      "color": "black"
+    },
+    {
+      "factor": "No Rev Acct Open 10K 2yr",
+      "hex": "#212529",
+      "color": "black"
+    },
+    {
+      "factor": "1 Inqs Fall Off In 30 Days",
+      "hex": "#212529",
+      "color": "black"
+    },
+    {
+      "factor": "1 Total Inqs 5-6 mo",
+      "hex": "#212529",
+      "color": "black"
+    }
+  ],
+  "red_credit_factors_count": 1,
+  "green_credit_factors_count": 7,
+  "black_credit_factors_count": 4,
+  "source": "https://assets.shifi.ai/prefi-credit-summaries/2025/09/user_1904_credit_summary_2025-09-18_185218.pdf",
+  "filename": "user_1904_credit_summary_2025-09-18_185218.pdf"
+}

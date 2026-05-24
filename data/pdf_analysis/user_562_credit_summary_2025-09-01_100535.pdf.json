@@ -1,0 +1,82 @@
+{
+  "credit_score": 648,
+  "credit_score_color": "red",
+  "monthly_payments_color": null,
+  "monthly_payments": 882,
+  "credit_freeze": 0,
+  "fraud_alert": 0,
+  "deceased": 0,
+  "age": 22,
+  "address": [
+    "12739 State Highway 11, Greenbush, MN 56726",
+    "38909 Beach St, Warroad, MN 56763"
+  ],
+  "credit_card_open_totals": {
+    "balance": 28070,
+    "limit": 29100,
+    "Payment": 498
+  },
+  "revolving_open_count": 3,
+  "revolving_open_total": 28070,
+  "real_estate_open_count": 0,
+  "real_estate_open_total": 0,
+  "line_of_credit_accounts_open_count": 0,
+  "line_of_credit_accounts_open_total": 0,
+  "installment_open_count": 2,
+  "installment_open_total": 12135,
+  "miscellaneous_accounts_open_count": 0,
+  "miscellaneous_accounts_open_total": 0,
+  "public_records": 0,
+  "collections_open": 0,
+  "collections_closed": 0,
+  "inquiries_lt6mo": 0,
+  "late_pays_lt2yr": 0,
+  "late_pays_gt2yr": 0,
+  "credit_factors": [
+    {
+      "factor": "Total Rev Usage > 90%",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Pay $16430 so Accts < 40%",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "Avg Age Open",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "No Closed Rev Depth",
+      "hex": "#dc3545",
+      "color": "red"
+    },
+    {
+      "factor": "15k+ lines",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Ok Open Rev Depth",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "No Open Mortgage",
+      "hex": "#212529",
+      "color": "black"
+    },
+    {
+      "factor": "No Rev Acct Open 10K 2yr",
+      "hex": "#212529",
+      "color": "black"
+    }
+  ],
+  "red_credit_factors_count": 3,
+  "green_credit_factors_count": 3,
+  "black_credit_factors_count": 2,
+  "source": "data/pdf_analysis/user_562_credit_summary_2025-09-01_100535.pdf",
+  "filename": "user_562_credit_summary_2025-09-01_100535.pdf"
+}

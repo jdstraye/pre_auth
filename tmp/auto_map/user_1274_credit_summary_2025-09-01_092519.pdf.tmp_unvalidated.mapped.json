@@ -1,0 +1,277 @@
+{
+  "source_gt": "data/pdf_analysis/user_1274_credit_summary_2025-09-01_092519.pdf.tmp_unvalidated.json",
+  "mapped": [
+    {
+      "input_file": "data/pdf_analysis/user_1274_credit_summary_2025-09-01_092519.pdf.tmp_unvalidated.json",
+      "filename": "user_1274_credit_summary_2025-09-01_092519.pdf",
+      "credit_score": 702,
+      "age": 21,
+      "address": [
+        "409 Bishop Ave, Syracuse, NY 13207"
+      ],
+      "factor": "No Open Rev Credit Lines",
+      "color": "#dc3545",
+      "canonical_key": "no_open_rev_credit_lines--2b0765cfbd",
+      "page": 0,
+      "bbox": [
+        382,
+        165,
+        511,
+        180
+      ],
+      "spans": [
+        {
+          "text": "No Open Rev Credit Lines",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1274_credit_summary_2025-09-01_092519.pdf.tmp_unvalidated.json",
+      "filename": "user_1274_credit_summary_2025-09-01_092519.pdf",
+      "credit_score": 702,
+      "age": 21,
+      "address": [
+        "409 Bishop Ave, Syracuse, NY 13207"
+      ],
+      "factor": "No 3k+ Lines",
+      "color": "#dc3545",
+      "canonical_key": "no_3k_lines--b92861114e",
+      "page": 0,
+      "bbox": [
+        382,
+        182,
+        447,
+        197
+      ],
+      "spans": [
+        {
+          "text": "No 3k+ Lines",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1274_credit_summary_2025-09-01_092519.pdf.tmp_unvalidated.json",
+      "filename": "user_1274_credit_summary_2025-09-01_092519.pdf",
+      "credit_score": 702,
+      "age": 21,
+      "address": [
+        "409 Bishop Ave, Syracuse, NY 13207"
+      ],
+      "factor": "Avg Age Open",
+      "color": "#dc3545",
+      "canonical_key": "avg_age_open--8f2357d36a",
+      "page": 0,
+      "bbox": [
+        382,
+        199,
+        454,
+        214
+      ],
+      "spans": [
+        {
+          "text": "Avg Age Open",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1274_credit_summary_2025-09-01_092519.pdf.tmp_unvalidated.json",
+      "filename": "user_1274_credit_summary_2025-09-01_092519.pdf",
+      "credit_score": 702,
+      "age": 21,
+      "address": [
+        "409 Bishop Ave, Syracuse, NY 13207"
+      ],
+      "factor": "No Closed Rev Depth",
+      "color": "#dc3545",
+      "canonical_key": "no_closed_rev_depth--fd24789bc0",
+      "page": 0,
+      "bbox": [
+        382,
+        216,
+        489,
+        231
+      ],
+      "spans": [
+        {
+          "text": "No Closed Rev Depth",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1274_credit_summary_2025-09-01_092519.pdf.tmp_unvalidated.json",
+      "filename": "user_1274_credit_summary_2025-09-01_092519.pdf",
+      "credit_score": 702,
+      "age": 21,
+      "address": [
+        "409 Bishop Ave, Syracuse, NY 13207"
+      ],
+      "factor": "Too Few Open Rev Accounts",
+      "color": "#dc3545",
+      "canonical_key": "too_few_open_rev_accounts--ec1b6ece80",
+      "page": 0,
+      "bbox": [
+        382,
+        233,
+        526,
+        248
+      ],
+      "spans": [
+        {
+          "text": "Too Few Open Rev Accounts",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1274_credit_summary_2025-09-01_092519.pdf.tmp_unvalidated.json",
+      "filename": "user_1274_credit_summary_2025-09-01_092519.pdf",
+      "credit_score": 702,
+      "age": 21,
+      "address": [
+        "409 Bishop Ave, Syracuse, NY 13207"
+      ],
+      "factor": "Accounts Too New",
+      "color": "#dc3545",
+      "canonical_key": "accounts_too_new--7cd91ff6ba",
+      "page": 0,
+      "bbox": [
+        382,
+        250,
+        474,
+        265
+      ],
+      "spans": [
+        {
+          "text": "Accounts Too New",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1274_credit_summary_2025-09-01_092519.pdf.tmp_unvalidated.json",
+      "filename": "user_1274_credit_summary_2025-09-01_092519.pdf",
+      "credit_score": 702,
+      "age": 21,
+      "address": [
+        "409 Bishop Ave, Syracuse, NY 13207"
+      ],
+      "factor": "No Open Mortgage",
+      "color": "#212529",
+      "canonical_key": "no_open_mortgage--ebe5b24987",
+      "page": 0,
+      "bbox": [
+        382,
+        267,
+        476,
+        282
+      ],
+      "spans": [
+        {
+          "text": "No Open Mortgage",
+          "rgb": [
+            33,
+            37,
+            41
+          ],
+          "hex": "#212529"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1274_credit_summary_2025-09-01_092519.pdf.tmp_unvalidated.json",
+      "filename": "user_1274_credit_summary_2025-09-01_092519.pdf",
+      "credit_score": 702,
+      "age": 21,
+      "address": [
+        "409 Bishop Ave, Syracuse, NY 13207"
+      ],
+      "factor": "No Rev Acct Open 10K 2yr",
+      "color": "#212529",
+      "canonical_key": "no_rev_acct_open_10k_2yr--52bc04a72c",
+      "page": 0,
+      "bbox": [
+        382,
+        284,
+        514,
+        299
+      ],
+      "spans": [
+        {
+          "text": "No Rev Acct Open 10K 2yr",
+          "rgb": [
+            33,
+            37,
+            41
+          ],
+          "hex": "#212529"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    }
+  ]
+}

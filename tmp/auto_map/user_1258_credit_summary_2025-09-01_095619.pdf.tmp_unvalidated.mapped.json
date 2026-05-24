@@ -1,0 +1,950 @@
+{
+  "source_gt": "data/pdf_analysis/user_1258_credit_summary_2025-09-01_095619.pdf.tmp_unvalidated.json",
+  "mapped": [
+    {
+      "input_file": "data/pdf_analysis/user_1258_credit_summary_2025-09-01_095619.pdf.tmp_unvalidated.json",
+      "filename": "user_1258_credit_summary_2025-09-01_095619.pdf",
+      "credit_score": 522,
+      "age": 69,
+      "address": [
+        "480 Ferry St, New Haven, CT 06513",
+        "480 Ferry St Apt 203, New Haven, CT 06513"
+      ],
+      "factor": "13 Charged Off Accts",
+      "color": "#428f4e",
+      "canonical_key": "13_charged_off_accts--5e3cee4c25",
+      "page": 0,
+      "bbox": [
+        382,
+        165,
+        487,
+        180
+      ],
+      "spans": [
+        {
+          "text": "13 Charged Off Accts",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1258_credit_summary_2025-09-01_095619.pdf.tmp_unvalidated.json",
+      "filename": "user_1258_credit_summary_2025-09-01_095619.pdf",
+      "credit_score": 522,
+      "age": 69,
+      "address": [
+        "480 Ferry St, New Haven, CT 06513",
+        "480 Ferry St Apt 203, New Haven, CT 06513"
+      ],
+      "factor": "5 Charged Off Accts",
+      "color": "#428f4e",
+      "canonical_key": "5_charged_off_accts--798c7a098a",
+      "page": 0,
+      "bbox": [
+        382,
+        182,
+        481,
+        197
+      ],
+      "spans": [
+        {
+          "text": "5 Charged Off Accts",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1258_credit_summary_2025-09-01_095619.pdf.tmp_unvalidated.json",
+      "filename": "user_1258_credit_summary_2025-09-01_095619.pdf",
+      "credit_score": 522,
+      "age": 69,
+      "address": [
+        "480 Ferry St, New Haven, CT 06513",
+        "480 Ferry St Apt 203, New Haven, CT 06513"
+      ],
+      "factor": "14 Unpaid Collection(s)",
+      "color": "#428f4e",
+      "canonical_key": "14_unpaid_collection_s--a5acf4ff8c",
+      "page": 0,
+      "bbox": [
+        382,
+        199,
+        496,
+        214
+      ],
+      "spans": [
+        {
+          "text": "14 Unpaid Collection(s)",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1258_credit_summary_2025-09-01_095619.pdf.tmp_unvalidated.json",
+      "filename": "user_1258_credit_summary_2025-09-01_095619.pdf",
+      "credit_score": 522,
+      "age": 69,
+      "address": [
+        "480 Ferry St, New Haven, CT 06513",
+        "480 Ferry St Apt 203, New Haven, CT 06513"
+      ],
+      "factor": "$21544 Unpaid Collection(s)",
+      "color": "#428f4e",
+      "canonical_key": "21544_unpaid_collection_s--6ee08b3e88",
+      "page": 0,
+      "bbox": [
+        382,
+        216,
+        521,
+        231
+      ],
+      "spans": [
+        {
+          "text": "$21544 Unpaid Collection(s)",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1258_credit_summary_2025-09-01_095619.pdf.tmp_unvalidated.json",
+      "filename": "user_1258_credit_summary_2025-09-01_095619.pdf",
+      "credit_score": 522,
+      "age": 69,
+      "address": [
+        "480 Ferry St, New Haven, CT 06513",
+        "480 Ferry St Apt 203, New Haven, CT 06513"
+      ],
+      "factor": "10 Over Limit Accnt",
+      "color": "#428f4e",
+      "canonical_key": "10_over_limit_accnt--7703f13fab",
+      "page": 0,
+      "bbox": [
+        382,
+        233,
+        478,
+        248
+      ],
+      "spans": [
+        {
+          "text": "10 Over Limit Accnt",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1258_credit_summary_2025-09-01_095619.pdf.tmp_unvalidated.json",
+      "filename": "user_1258_credit_summary_2025-09-01_095619.pdf",
+      "credit_score": 522,
+      "age": 69,
+      "address": [
+        "480 Ferry St, New Haven, CT 06513",
+        "480 Ferry St Apt 203, New Haven, CT 06513"
+      ],
+      "factor": "Total Rev Usage > 90%",
+      "color": "#428f4e",
+      "canonical_key": "total_rev_usage_90--217ef38a5f",
+      "page": 0,
+      "bbox": [
+        382,
+        250,
+        499,
+        265
+      ],
+      "spans": [
+        {
+          "text": "Total Rev Usage > 90%",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1258_credit_summary_2025-09-01_095619.pdf.tmp_unvalidated.json",
+      "filename": "user_1258_credit_summary_2025-09-01_095619.pdf",
+      "credit_score": 522,
+      "age": 69,
+      "address": [
+        "480 Ferry St, New Haven, CT 06513",
+        "480 Ferry St Apt 203, New Haven, CT 06513"
+      ],
+      "factor": "Past Due Not Late",
+      "color": "#428f4e",
+      "canonical_key": "past_due_not_late--30baf3a877",
+      "page": 0,
+      "bbox": [
+        382,
+        267,
+        472,
+        282
+      ],
+      "spans": [
+        {
+          "text": "Past Due Not Late",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1258_credit_summary_2025-09-01_095619.pdf.tmp_unvalidated.json",
+      "filename": "user_1258_credit_summary_2025-09-01_095619.pdf",
+      "credit_score": 522,
+      "age": 69,
+      "address": [
+        "480 Ferry St, New Haven, CT 06513",
+        "480 Ferry St Apt 203, New Haven, CT 06513"
+      ],
+      "factor": "Pay $9281 so Accts < 40%",
+      "color": "#dc3545",
+      "canonical_key": "pay_9281_so_accts_40--0ca8a56341",
+      "page": 0,
+      "bbox": [
+        382,
+        284,
+        514,
+        299
+      ],
+      "spans": [
+        {
+          "text": "Pay $9281 so Accts < 40%",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1258_credit_summary_2025-09-01_095619.pdf.tmp_unvalidated.json",
+      "filename": "user_1258_credit_summary_2025-09-01_095619.pdf",
+      "credit_score": 522,
+      "age": 69,
+      "address": [
+        "480 Ferry St, New Haven, CT 06513",
+        "480 Ferry St Apt 203, New Haven, CT 06513"
+      ],
+      "factor": "12 Chrgd Off Rev Accts",
+      "color": "#dc3545",
+      "canonical_key": "12_chrgd_off_rev_accts--77dbfdad8e",
+      "page": 0,
+      "bbox": [
+        382,
+        301,
+        498,
+        316
+      ],
+      "spans": [
+        {
+          "text": "12 Chrgd Off Rev Accts",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1258_credit_summary_2025-09-01_095619.pdf.tmp_unvalidated.json",
+      "filename": "user_1258_credit_summary_2025-09-01_095619.pdf",
+      "credit_score": 522,
+      "age": 69,
+      "address": [
+        "480 Ferry St, New Haven, CT 06513",
+        "480 Ferry St Apt 203, New Haven, CT 06513"
+      ],
+      "factor": "No Open Rev Credit Lines",
+      "color": "#dc3545",
+      "canonical_key": "no_open_rev_credit_lines--2b0765cfbd",
+      "page": 0,
+      "bbox": [
+        382,
+        318,
+        511,
+        333
+      ],
+      "spans": [
+        {
+          "text": "No Open Rev Credit Lines",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1258_credit_summary_2025-09-01_095619.pdf.tmp_unvalidated.json",
+      "filename": "user_1258_credit_summary_2025-09-01_095619.pdf",
+      "credit_score": 522,
+      "age": 69,
+      "address": [
+        "480 Ferry St, New Haven, CT 06513",
+        "480 Ferry St Apt 203, New Haven, CT 06513"
+      ],
+      "factor": "2 Inq Last 4 Mo",
+      "color": "#dc3545",
+      "canonical_key": "2_inq_last_4_mo--34519752db",
+      "page": 0,
+      "bbox": [
+        382,
+        335,
+        458,
+        350
+      ],
+      "spans": [
+        {
+          "text": "2 Inq Last 4 Mo",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1258_credit_summary_2025-09-01_095619.pdf.tmp_unvalidated.json",
+      "filename": "user_1258_credit_summary_2025-09-01_095619.pdf",
+      "credit_score": 522,
+      "age": 69,
+      "address": [
+        "480 Ferry St, New Haven, CT 06513",
+        "480 Ferry St Apt 203, New Haven, CT 06513"
+      ],
+      "factor": "1 Charged Off Acct",
+      "color": "#dc3545",
+      "canonical_key": "1_charged_off_acct--ce0f6d7de1",
+      "page": 0,
+      "bbox": [
+        382,
+        352,
+        476,
+        368
+      ],
+      "spans": [
+        {
+          "text": "1 Charged Off Acct",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1258_credit_summary_2025-09-01_095619.pdf.tmp_unvalidated.json",
+      "filename": "user_1258_credit_summary_2025-09-01_095619.pdf",
+      "credit_score": 522,
+      "age": 69,
+      "address": [
+        "480 Ferry St, New Haven, CT 06513",
+        "480 Ferry St Apt 203, New Haven, CT 06513"
+      ],
+      "factor": "$11900 Unpaid Collections",
+      "color": "#dc3545",
+      "canonical_key": "11900_unpaid_collections--ccbf55e56a",
+      "page": 0,
+      "bbox": [
+        382,
+        369,
+        514,
+        385
+      ],
+      "spans": [
+        {
+          "text": "$11900 Unpaid Collections",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1258_credit_summary_2025-09-01_095619.pdf.tmp_unvalidated.json",
+      "filename": "user_1258_credit_summary_2025-09-01_095619.pdf",
+      "credit_score": 522,
+      "age": 69,
+      "address": [
+        "480 Ferry St, New Haven, CT 06513",
+        "480 Ferry St Apt 203, New Haven, CT 06513"
+      ],
+      "factor": "No 3k+ Lines",
+      "color": "#dc3545",
+      "canonical_key": "no_3k_lines--b92861114e",
+      "page": 0,
+      "bbox": [
+        382,
+        386,
+        447,
+        402
+      ],
+      "spans": [
+        {
+          "text": "No 3k+ Lines",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1258_credit_summary_2025-09-01_095619.pdf.tmp_unvalidated.json",
+      "filename": "user_1258_credit_summary_2025-09-01_095619.pdf",
+      "credit_score": 522,
+      "age": 69,
+      "address": [
+        "480 Ferry St, New Haven, CT 06513",
+        "480 Ferry St Apt 203, New Haven, CT 06513"
+      ],
+      "factor": "3 Rev Lates in 2-4 yrs",
+      "color": "#dc3545",
+      "canonical_key": "3_rev_lates_in_2_4_yrs--f884b45498",
+      "page": 0,
+      "bbox": [
+        382,
+        403,
+        489,
+        419
+      ],
+      "spans": [
+        {
+          "text": "3 Rev Lates in 2-4 yrs",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1258_credit_summary_2025-09-01_095619.pdf.tmp_unvalidated.json",
+      "filename": "user_1258_credit_summary_2025-09-01_095619.pdf",
+      "credit_score": 522,
+      "age": 69,
+      "address": [
+        "480 Ferry St, New Haven, CT 06513",
+        "480 Ferry St Apt 203, New Haven, CT 06513"
+      ],
+      "factor": "1 Chrgd Off Rev Acct",
+      "color": "#dc3545",
+      "canonical_key": "1_chrgd_off_rev_acct--b46e49323f",
+      "page": 0,
+      "bbox": [
+        382,
+        420,
+        486,
+        436
+      ],
+      "spans": [
+        {
+          "text": "1 Chrgd Off Rev Acct",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1258_credit_summary_2025-09-01_095619.pdf.tmp_unvalidated.json",
+      "filename": "user_1258_credit_summary_2025-09-01_095619.pdf",
+      "credit_score": 522,
+      "age": 69,
+      "address": [
+        "480 Ferry St, New Haven, CT 06513",
+        "480 Ferry St Apt 203, New Haven, CT 06513"
+      ],
+      "factor": "1 Paid Collection",
+      "color": "#dc3545",
+      "canonical_key": "1_paid_collection--828bda01cb",
+      "page": 0,
+      "bbox": [
+        382,
+        437,
+        465,
+        453
+      ],
+      "spans": [
+        {
+          "text": "1 Paid Collection",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1258_credit_summary_2025-09-01_095619.pdf.tmp_unvalidated.json",
+      "filename": "user_1258_credit_summary_2025-09-01_095619.pdf",
+      "credit_score": 522,
+      "age": 69,
+      "address": [
+        "480 Ferry St, New Haven, CT 06513",
+        "480 Ferry St Apt 203, New Haven, CT 06513"
+      ],
+      "factor": "Less than 5 yrs",
+      "color": "#dc3545",
+      "canonical_key": "less_than_5_yrs--49d01eded4",
+      "page": 0,
+      "bbox": [
+        382,
+        454,
+        457,
+        470
+      ],
+      "spans": [
+        {
+          "text": "Less than 5 yrs",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1258_credit_summary_2025-09-01_095619.pdf.tmp_unvalidated.json",
+      "filename": "user_1258_credit_summary_2025-09-01_095619.pdf",
+      "credit_score": 522,
+      "age": 69,
+      "address": [
+        "480 Ferry St, New Haven, CT 06513",
+        "480 Ferry St Apt 203, New Haven, CT 06513"
+      ],
+      "factor": "3+ Closed Rev Accnts",
+      "color": "#428f4e",
+      "canonical_key": "3_closed_rev_accnts--b607705a41",
+      "page": 0,
+      "bbox": [
+        382,
+        471,
+        491,
+        487
+      ],
+      "spans": [
+        {
+          "text": "3+ Closed Rev Accnts",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1258_credit_summary_2025-09-01_095619.pdf.tmp_unvalidated.json",
+      "filename": "user_1258_credit_summary_2025-09-01_095619.pdf",
+      "credit_score": 522,
+      "age": 69,
+      "address": [
+        "480 Ferry St, New Haven, CT 06513",
+        "480 Ferry St Apt 203, New Haven, CT 06513"
+      ],
+      "factor": "8+ Rev Accnts with Balances",
+      "color": "#212529",
+      "canonical_key": "8_rev_accnts_with_balances--f42352413b",
+      "page": 0,
+      "bbox": [
+        382,
+        488,
+        524,
+        504
+      ],
+      "spans": [
+        {
+          "text": "8+ Rev Accnts with Balances",
+          "rgb": [
+            33,
+            37,
+            41
+          ],
+          "hex": "#212529"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1258_credit_summary_2025-09-01_095619.pdf.tmp_unvalidated.json",
+      "filename": "user_1258_credit_summary_2025-09-01_095619.pdf",
+      "credit_score": 522,
+      "age": 69,
+      "address": [
+        "480 Ferry St, New Haven, CT 06513",
+        "480 Ferry St Apt 203, New Haven, CT 06513"
+      ],
+      "factor": "No Open Mortgage",
+      "color": "#212529",
+      "canonical_key": "no_open_mortgage--ebe5b24987",
+      "page": 0,
+      "bbox": [
+        382,
+        505,
+        476,
+        521
+      ],
+      "spans": [
+        {
+          "text": "No Open Mortgage",
+          "rgb": [
+            33,
+            37,
+            41
+          ],
+          "hex": "#212529"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1258_credit_summary_2025-09-01_095619.pdf.tmp_unvalidated.json",
+      "filename": "user_1258_credit_summary_2025-09-01_095619.pdf",
+      "credit_score": 522,
+      "age": 69,
+      "address": [
+        "480 Ferry St, New Haven, CT 06513",
+        "480 Ferry St Apt 203, New Haven, CT 06513"
+      ],
+      "factor": "Seasoned Closed Accounts",
+      "color": "#212529",
+      "canonical_key": "seasoned_closed_accounts--de9556a1be",
+      "page": 0,
+      "bbox": [
+        382,
+        522,
+        517,
+        538
+      ],
+      "spans": [
+        {
+          "text": "Seasoned Closed Accounts",
+          "rgb": [
+            33,
+            37,
+            41
+          ],
+          "hex": "#212529"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1258_credit_summary_2025-09-01_095619.pdf.tmp_unvalidated.json",
+      "filename": "user_1258_credit_summary_2025-09-01_095619.pdf",
+      "credit_score": 522,
+      "age": 69,
+      "address": [
+        "480 Ferry St, New Haven, CT 06513",
+        "480 Ferry St Apt 203, New Haven, CT 06513"
+      ],
+      "factor": "Light Closed Rev Depth",
+      "color": "#212529",
+      "canonical_key": "light_closed_rev_depth--a5ac0c5d70",
+      "page": 0,
+      "bbox": [
+        382,
+        539,
+        498,
+        555
+      ],
+      "spans": [
+        {
+          "text": "Light Closed Rev Depth",
+          "rgb": [
+            33,
+            37,
+            41
+          ],
+          "hex": "#212529"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1258_credit_summary_2025-09-01_095619.pdf.tmp_unvalidated.json",
+      "filename": "user_1258_credit_summary_2025-09-01_095619.pdf",
+      "credit_score": 522,
+      "age": 69,
+      "address": [
+        "480 Ferry St, New Haven, CT 06513",
+        "480 Ferry St Apt 203, New Haven, CT 06513"
+      ],
+      "factor": "No Rev Acct Open 10K 2yr",
+      "color": "#212529",
+      "canonical_key": "no_rev_acct_open_10k_2yr--52bc04a72c",
+      "page": 0,
+      "bbox": [
+        382,
+        556,
+        514,
+        572
+      ],
+      "spans": [
+        {
+          "text": "No Rev Acct Open 10K 2yr",
+          "rgb": [
+            33,
+            37,
+            41
+          ],
+          "hex": "#212529"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1258_credit_summary_2025-09-01_095619.pdf.tmp_unvalidated.json",
+      "filename": "user_1258_credit_summary_2025-09-01_095619.pdf",
+      "credit_score": 522,
+      "age": 69,
+      "address": [
+        "480 Ferry St, New Haven, CT 06513",
+        "480 Ferry St Apt 203, New Haven, CT 06513"
+      ],
+      "factor": "1 Inq last 2-4 Mo",
+      "color": "#212529",
+      "canonical_key": "1_inq_last_2_4_mo--dd71172d55",
+      "page": 0,
+      "bbox": [
+        382,
+        573,
+        464,
+        589
+      ],
+      "spans": [
+        {
+          "text": "1 Inq last 2-4 Mo",
+          "rgb": [
+            33,
+            37,
+            41
+          ],
+          "hex": "#212529"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1258_credit_summary_2025-09-01_095619.pdf.tmp_unvalidated.json",
+      "filename": "user_1258_credit_summary_2025-09-01_095619.pdf",
+      "credit_score": 522,
+      "age": 69,
+      "address": [
+        "480 Ferry St, New Haven, CT 06513",
+        "480 Ferry St Apt 203, New Haven, CT 06513"
+      ],
+      "factor": "1 Total Inq 0-2 Mo",
+      "color": "#212529",
+      "canonical_key": "1_total_inq_0_2_mo--207824d926",
+      "page": 0,
+      "bbox": [
+        382,
+        591,
+        471,
+        606
+      ],
+      "spans": [
+        {
+          "text": "1 Total Inq 0-2 Mo",
+          "rgb": [
+            33,
+            37,
+            41
+          ],
+          "hex": "#212529"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1258_credit_summary_2025-09-01_095619.pdf.tmp_unvalidated.json",
+      "filename": "user_1258_credit_summary_2025-09-01_095619.pdf",
+      "credit_score": 522,
+      "age": 69,
+      "address": [
+        "480 Ferry St, New Haven, CT 06513",
+        "480 Ferry St Apt 203, New Haven, CT 06513"
+      ],
+      "factor": "1 Total Inq 2-4 Mo",
+      "color": "#212529",
+      "canonical_key": "1_total_inq_2_4_mo--da7cb86507",
+      "page": 0,
+      "bbox": [
+        382,
+        608,
+        471,
+        623
+      ],
+      "spans": [
+        {
+          "text": "1 Total Inq 2-4 Mo",
+          "rgb": [
+            33,
+            37,
+            41
+          ],
+          "hex": "#212529"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    }
+  ]
+}

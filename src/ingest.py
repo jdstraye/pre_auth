@@ -372,12 +372,39 @@ def parse_json(file_path: Path, schema: List[Dict[str, Any]]) -> pd.DataFrame:
     missing_cols = test_columns - set(df.columns)
     if missing_cols:
         logger.debug(f"Adding missing sentinel columns to flattened DataFrame: {missing_cols}")
+        # Create defaults for missing columns using suffix heuristics
+        numeric_suffixes = ['_Score', '_Amount', '_DebtToIncome', '_PayD', '_Collections']
+        defaults = {}
         for c in missing_cols:
-            # Numeric-style features use -1 sentinel, others get 'NA'
-            if any(suf in c for suf in ['_Score', '_Amount', '_DebtToIncome', '_PayD', '_Collections']):
-                df[c] = -1
-            else:
-                df[c] = 'NA'
+            defaults[c] = -1 if any(suf in c for suf in numeric_suffixes) else 'NA'
+
+        # Efficiently add all sentinel columns in one concat to avoid DataFrame fragmentation
+        if len(df) == 0:
+            # If df is empty, create empty columns with appropriate dtypes
+            for c, v in defaults.items():
+                df[c] = pd.Series(dtype=('int64' if isinstance(v, int) else 'object'))
+        else:
+            sentinel_df = pd.DataFrame({c: [v] * len(df) for c, v in defaults.items()}, index=df.index)
+            df = pd.concat([df, sentinel_df], axis=1)
+
+        # Coerce numeric sentinel columns to integer dtype
+        for c, v in defaults.items():
+            if isinstance(v, int) and c in df.columns:
+                df[c] = pd.to_numeric(df[c], errors='coerce').fillna(-1).astype(int)
+
+    # Fill NaNs in existing source columns using the same suffix heuristics
+    numeric_suffixes = ['_Score', '_Amount', '_DebtToIncome', '_PayD', '_Collections']
+    existing_test_cols = set(test_columns) & set(df.columns)
+    if existing_test_cols:
+        for c in existing_test_cols:
+            try:
+                if any(suf in c for suf in numeric_suffixes) or c == 'DebtToIncome':
+                    df[c] = pd.to_numeric(df[c], errors='coerce').fillna(-1)
+                else:
+                    df[c] = df[c].fillna('NA')
+            except Exception:
+                # Best-effort fill for unexpected types
+                df[c] = df[c].fillna('NA')
 
     if not check_df_columns(df, list(test_columns)):
         logger.critical("DataFrame columns do not match schema.")
@@ -402,6 +429,26 @@ def merge_pdf_features(df: pd.DataFrame, pdf_features_csv: Path) -> pd.DataFrame
         raise ValueError("PDF features CSV missing required 'source' column")
 
     merged = df.merge(pdf_df, how='left', left_on='pdf_source', right_on='source')
+
+    # Ensure presence flags from the PDF features are explicit (0/1) even when no PDF row matched
+    present_cols = [c for c in pdf_df.columns if c.endswith('_present')]
+    for c in present_cols:
+        if c not in merged.columns:
+            merged[c] = 0
+        else:
+            merged[c] = merged[c].fillna(0)
+            # Coerce to int 0/1 safely
+            try:
+                merged[c] = merged[c].astype(int)
+            except Exception:
+                merged[c] = (merged[c].astype(str) == '1').astype(int)
+
+    # Ensure aggregate numeric counts exist and are filled with 0
+    aggregate_counts = ['total_factors_count', 'red_credit_factors_count', 'green_credit_factors_count', 'black_credit_factors_count']
+    for a in aggregate_counts:
+        if a in merged.columns:
+            merged[a] = pd.to_numeric(merged[a], errors='coerce').fillna(0).astype(int)
+
     # drop duplicate 'source' column to avoid confusion (we keep pdf_source)
     if 'source' in merged.columns:
         merged = merged.drop(columns=['source'])

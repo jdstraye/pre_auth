@@ -1,0 +1,250 @@
+{
+  "source_gt": "data/pdf_analysis/user_1678_credit_summary_2025-09-04_182011.pdf.tmp_unvalidated.json",
+  "mapped": [
+    {
+      "input_file": "data/pdf_analysis/user_1678_credit_summary_2025-09-04_182011.pdf.tmp_unvalidated.json",
+      "filename": "user_1678_credit_summary_2025-09-04_182011.pdf",
+      "credit_score": 645,
+      "age": 26,
+      "address": [
+        "3 White Water Dr, Corona Del Mar, CA 92625",
+        "3 White Water Dr, Corona Dl Mar, CA 92625"
+      ],
+      "factor": "Total Rev Usage > 75%",
+      "color": "#428f4e",
+      "canonical_key": "total_rev_usage_75--b8486f74de",
+      "page": 0,
+      "bbox": [
+        382,
+        165,
+        499,
+        180
+      ],
+      "spans": [
+        {
+          "text": "Total Rev Usage > 75%",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1678_credit_summary_2025-09-04_182011.pdf.tmp_unvalidated.json",
+      "filename": "user_1678_credit_summary_2025-09-04_182011.pdf",
+      "credit_score": 645,
+      "age": 26,
+      "address": [
+        "3 White Water Dr, Corona Del Mar, CA 92625",
+        "3 White Water Dr, Corona Dl Mar, CA 92625"
+      ],
+      "factor": "Pay $7064 so Accts < 40%",
+      "color": "#dc3545",
+      "canonical_key": "pay_7064_so_accts_40--f4e47abf2a",
+      "page": 0,
+      "bbox": [
+        382,
+        182,
+        514,
+        197
+      ],
+      "spans": [
+        {
+          "text": "Pay $7064 so Accts < 40%",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1678_credit_summary_2025-09-04_182011.pdf.tmp_unvalidated.json",
+      "filename": "user_1678_credit_summary_2025-09-04_182011.pdf",
+      "credit_score": 645,
+      "age": 26,
+      "address": [
+        "3 White Water Dr, Corona Del Mar, CA 92625",
+        "3 White Water Dr, Corona Dl Mar, CA 92625"
+      ],
+      "factor": "No Closed Rev Depth",
+      "color": "#dc3545",
+      "canonical_key": "no_closed_rev_depth--fd24789bc0",
+      "page": 0,
+      "bbox": [
+        382,
+        199,
+        489,
+        214
+      ],
+      "spans": [
+        {
+          "text": "No Closed Rev Depth",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1678_credit_summary_2025-09-04_182011.pdf.tmp_unvalidated.json",
+      "filename": "user_1678_credit_summary_2025-09-04_182011.pdf",
+      "credit_score": 645,
+      "age": 26,
+      "address": [
+        "3 White Water Dr, Corona Del Mar, CA 92625",
+        "3 White Water Dr, Corona Dl Mar, CA 92625"
+      ],
+      "factor": "Less than 5 yrs",
+      "color": "#dc3545",
+      "canonical_key": "less_than_5_yrs--49d01eded4",
+      "page": 0,
+      "bbox": [
+        382,
+        216,
+        457,
+        231
+      ],
+      "spans": [
+        {
+          "text": "Less than 5 yrs",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1678_credit_summary_2025-09-04_182011.pdf.tmp_unvalidated.json",
+      "filename": "user_1678_credit_summary_2025-09-04_182011.pdf",
+      "credit_score": 645,
+      "age": 26,
+      "address": [
+        "3 White Water Dr, Corona Del Mar, CA 92625",
+        "3 White Water Dr, Corona Dl Mar, CA 92625"
+      ],
+      "factor": "7k+ line for 4+yrs",
+      "color": "#428f4e",
+      "canonical_key": "7k_line_for_4_yrs--0876b651c2",
+      "page": 0,
+      "bbox": [
+        382,
+        233,
+        467,
+        248
+      ],
+      "spans": [
+        {
+          "text": "7k+ line for 4+yrs",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1678_credit_summary_2025-09-04_182011.pdf.tmp_unvalidated.json",
+      "filename": "user_1678_credit_summary_2025-09-04_182011.pdf",
+      "credit_score": 645,
+      "age": 26,
+      "address": [
+        "3 White Water Dr, Corona Del Mar, CA 92625",
+        "3 White Water Dr, Corona Dl Mar, CA 92625"
+      ],
+      "factor": "Ok Open Rev Depth",
+      "color": "#428f4e",
+      "canonical_key": "ok_open_rev_depth--edf7078316",
+      "page": 0,
+      "bbox": [
+        382,
+        250,
+        481,
+        265
+      ],
+      "spans": [
+        {
+          "text": "Ok Open Rev Depth",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1678_credit_summary_2025-09-04_182011.pdf.tmp_unvalidated.json",
+      "filename": "user_1678_credit_summary_2025-09-04_182011.pdf",
+      "credit_score": 645,
+      "age": 26,
+      "address": [
+        "3 White Water Dr, Corona Del Mar, CA 92625",
+        "3 White Water Dr, Corona Dl Mar, CA 92625"
+      ],
+      "factor": "No Open Mortgage",
+      "color": "#212529",
+      "canonical_key": "no_open_mortgage--ebe5b24987",
+      "page": 0,
+      "bbox": [
+        382,
+        267,
+        476,
+        282
+      ],
+      "spans": [
+        {
+          "text": "No Open Mortgage",
+          "rgb": [
+            33,
+            37,
+            41
+          ],
+          "hex": "#212529"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    }
+  ]
+}

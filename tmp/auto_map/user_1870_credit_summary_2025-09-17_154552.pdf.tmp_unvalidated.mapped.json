@@ -1,0 +1,277 @@
+{
+  "source_gt": "data/pdf_analysis/user_1870_credit_summary_2025-09-17_154552.pdf.tmp_unvalidated.json",
+  "mapped": [
+    {
+      "input_file": "data/pdf_analysis/user_1870_credit_summary_2025-09-17_154552.pdf.tmp_unvalidated.json",
+      "filename": "user_1870_credit_summary_2025-09-17_154552.pdf",
+      "credit_score": 849,
+      "age": 40,
+      "address": [
+        "11115 Marbel Ave, Downey, CA 90241"
+      ],
+      "factor": "7k+ line for 10+yrs",
+      "color": "#428f4e",
+      "canonical_key": "7k_line_for_10_yrs--10a26015a6",
+      "page": 0,
+      "bbox": [
+        382,
+        165,
+        473,
+        180
+      ],
+      "spans": [
+        {
+          "text": "7k+ line for 10+yrs",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1870_credit_summary_2025-09-17_154552.pdf.tmp_unvalidated.json",
+      "filename": "user_1870_credit_summary_2025-09-17_154552.pdf",
+      "credit_score": 849,
+      "age": 40,
+      "address": [
+        "11115 Marbel Ave, Downey, CA 90241"
+      ],
+      "factor": "Great Closed Rev Depth",
+      "color": "#428f4e",
+      "canonical_key": "great_closed_rev_depth--01b74bb769",
+      "page": 0,
+      "bbox": [
+        382,
+        182,
+        502,
+        197
+      ],
+      "spans": [
+        {
+          "text": "Great Closed Rev Depth",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1870_credit_summary_2025-09-17_154552.pdf.tmp_unvalidated.json",
+      "filename": "user_1870_credit_summary_2025-09-17_154552.pdf",
+      "credit_score": 849,
+      "age": 40,
+      "address": [
+        "11115 Marbel Ave, Downey, CA 90241"
+      ],
+      "factor": "Existing Open Mortgage",
+      "color": "#428f4e",
+      "canonical_key": "existing_open_mortgage--9205da8f64",
+      "page": 0,
+      "bbox": [
+        382,
+        199,
+        500,
+        214
+      ],
+      "spans": [
+        {
+          "text": "Existing Open Mortgage",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1870_credit_summary_2025-09-17_154552.pdf.tmp_unvalidated.json",
+      "filename": "user_1870_credit_summary_2025-09-17_154552.pdf",
+      "credit_score": 849,
+      "age": 40,
+      "address": [
+        "11115 Marbel Ave, Downey, CA 90241"
+      ],
+      "factor": "Ok Open Rev Depth",
+      "color": "#428f4e",
+      "canonical_key": "ok_open_rev_depth--edf7078316",
+      "page": 0,
+      "bbox": [
+        382,
+        216,
+        481,
+        231
+      ],
+      "spans": [
+        {
+          "text": "Ok Open Rev Depth",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1870_credit_summary_2025-09-17_154552.pdf.tmp_unvalidated.json",
+      "filename": "user_1870_credit_summary_2025-09-17_154552.pdf",
+      "credit_score": 849,
+      "age": 40,
+      "address": [
+        "11115 Marbel Ave, Downey, CA 90241"
+      ],
+      "factor": "3+ Closed Rev Accnts",
+      "color": "#428f4e",
+      "canonical_key": "3_closed_rev_accnts--b607705a41",
+      "page": 0,
+      "bbox": [
+        382,
+        233,
+        491,
+        248
+      ],
+      "spans": [
+        {
+          "text": "3+ Closed Rev Accnts",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1870_credit_summary_2025-09-17_154552.pdf.tmp_unvalidated.json",
+      "filename": "user_1870_credit_summary_2025-09-17_154552.pdf",
+      "credit_score": 849,
+      "age": 40,
+      "address": [
+        "11115 Marbel Ave, Downey, CA 90241"
+      ],
+      "factor": "Seasoned Closed Accounts",
+      "color": "#428f4e",
+      "canonical_key": "seasoned_closed_accounts--de9556a1be",
+      "page": 0,
+      "bbox": [
+        382,
+        250,
+        517,
+        265
+      ],
+      "spans": [
+        {
+          "text": "Seasoned Closed Accounts",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1870_credit_summary_2025-09-17_154552.pdf.tmp_unvalidated.json",
+      "filename": "user_1870_credit_summary_2025-09-17_154552.pdf",
+      "credit_score": 849,
+      "age": 40,
+      "address": [
+        "11115 Marbel Ave, Downey, CA 90241"
+      ],
+      "factor": "Closed Accnts Over 10k",
+      "color": "#428f4e",
+      "canonical_key": "closed_accnts_over_10k--f836399f79",
+      "page": 0,
+      "bbox": [
+        382,
+        267,
+        500,
+        282
+      ],
+      "spans": [
+        {
+          "text": "Closed Accnts Over 10k",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1870_credit_summary_2025-09-17_154552.pdf.tmp_unvalidated.json",
+      "filename": "user_1870_credit_summary_2025-09-17_154552.pdf",
+      "credit_score": 849,
+      "age": 40,
+      "address": [
+        "11115 Marbel Ave, Downey, CA 90241"
+      ],
+      "factor": "Paid Off 200k+ RE/RE",
+      "color": "#428f4e",
+      "canonical_key": "paid_off_200k_re_re--737322e983",
+      "page": 0,
+      "bbox": [
+        382,
+        284,
+        492,
+        299
+      ],
+      "spans": [
+        {
+          "text": "Paid Off 200k+ RE/RE",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    }
+  ]
+}

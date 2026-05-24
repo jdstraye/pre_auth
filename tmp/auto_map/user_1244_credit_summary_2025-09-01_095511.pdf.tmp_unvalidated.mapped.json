@@ -1,0 +1,549 @@
+{
+  "source_gt": "data/pdf_analysis/user_1244_credit_summary_2025-09-01_095511.pdf.tmp_unvalidated.json",
+  "mapped": [
+    {
+      "input_file": "data/pdf_analysis/user_1244_credit_summary_2025-09-01_095511.pdf.tmp_unvalidated.json",
+      "filename": "user_1244_credit_summary_2025-09-01_095511.pdf",
+      "credit_score": 736,
+      "age": 23,
+      "address": [
+        "10028 Farralone Ave, Chatsworth, CA 91311"
+      ],
+      "factor": "3 Unpaid Collection(s)",
+      "color": "#428f4e",
+      "canonical_key": "3_unpaid_collection_s--81d275c100",
+      "page": 0,
+      "bbox": [
+        382,
+        165,
+        490,
+        180
+      ],
+      "spans": [
+        {
+          "text": "3 Unpaid Collection(s)",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1244_credit_summary_2025-09-01_095511.pdf.tmp_unvalidated.json",
+      "filename": "user_1244_credit_summary_2025-09-01_095511.pdf",
+      "credit_score": 736,
+      "age": 23,
+      "address": [
+        "10028 Farralone Ave, Chatsworth, CA 91311"
+      ],
+      "factor": "$300 Unpaid Collection(s)",
+      "color": "#428f4e",
+      "canonical_key": "300_unpaid_collection_s--daf1eb8d7f",
+      "page": 0,
+      "bbox": [
+        382,
+        182,
+        509,
+        197
+      ],
+      "spans": [
+        {
+          "text": "$300 Unpaid Collection(s)",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1244_credit_summary_2025-09-01_095511.pdf.tmp_unvalidated.json",
+      "filename": "user_1244_credit_summary_2025-09-01_095511.pdf",
+      "credit_score": 736,
+      "age": 23,
+      "address": [
+        "10028 Farralone Ave, Chatsworth, CA 91311"
+      ],
+      "factor": "Past Due Not Late",
+      "color": "#428f4e",
+      "canonical_key": "past_due_not_late--30baf3a877",
+      "page": 0,
+      "bbox": [
+        382,
+        199,
+        472,
+        214
+      ],
+      "spans": [
+        {
+          "text": "Past Due Not Late",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1244_credit_summary_2025-09-01_095511.pdf.tmp_unvalidated.json",
+      "filename": "user_1244_credit_summary_2025-09-01_095511.pdf",
+      "credit_score": 736,
+      "age": 23,
+      "address": [
+        "10028 Farralone Ave, Chatsworth, CA 91311"
+      ],
+      "factor": "No Open 1k+ Lines",
+      "color": "#dc3545",
+      "canonical_key": "no_open_1k_lines--2ec57c8e70",
+      "page": 0,
+      "bbox": [
+        382,
+        216,
+        477,
+        231
+      ],
+      "spans": [
+        {
+          "text": "No Open 1k+ Lines",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1244_credit_summary_2025-09-01_095511.pdf.tmp_unvalidated.json",
+      "filename": "user_1244_credit_summary_2025-09-01_095511.pdf",
+      "credit_score": 736,
+      "age": 23,
+      "address": [
+        "10028 Farralone Ave, Chatsworth, CA 91311"
+      ],
+      "factor": "No Open Rev Credit Lines",
+      "color": "#dc3545",
+      "canonical_key": "no_open_rev_credit_lines--2b0765cfbd",
+      "page": 0,
+      "bbox": [
+        382,
+        233,
+        511,
+        248
+      ],
+      "spans": [
+        {
+          "text": "No Open Rev Credit Lines",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1244_credit_summary_2025-09-01_095511.pdf.tmp_unvalidated.json",
+      "filename": "user_1244_credit_summary_2025-09-01_095511.pdf",
+      "credit_score": 736,
+      "age": 23,
+      "address": [
+        "10028 Farralone Ave, Chatsworth, CA 91311"
+      ],
+      "factor": "1 Charged Off Accts",
+      "color": "#dc3545",
+      "canonical_key": "1_charged_off_accts--2f71a7aa8a",
+      "page": 0,
+      "bbox": [
+        382,
+        250,
+        481,
+        265
+      ],
+      "spans": [
+        {
+          "text": "1 Charged Off Accts",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1244_credit_summary_2025-09-01_095511.pdf.tmp_unvalidated.json",
+      "filename": "user_1244_credit_summary_2025-09-01_095511.pdf",
+      "credit_score": 736,
+      "age": 23,
+      "address": [
+        "10028 Farralone Ave, Chatsworth, CA 91311"
+      ],
+      "factor": "2 Inq Last 4 Mo",
+      "color": "#dc3545",
+      "canonical_key": "2_inq_last_4_mo--34519752db",
+      "page": 0,
+      "bbox": [
+        382,
+        267,
+        458,
+        282
+      ],
+      "spans": [
+        {
+          "text": "2 Inq Last 4 Mo",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1244_credit_summary_2025-09-01_095511.pdf.tmp_unvalidated.json",
+      "filename": "user_1244_credit_summary_2025-09-01_095511.pdf",
+      "credit_score": 736,
+      "age": 23,
+      "address": [
+        "10028 Farralone Ave, Chatsworth, CA 91311"
+      ],
+      "factor": "$24703 Unpaid Collections",
+      "color": "#dc3545",
+      "canonical_key": "24703_unpaid_collections--8c7a66c333",
+      "page": 0,
+      "bbox": [
+        382,
+        284,
+        514,
+        299
+      ],
+      "spans": [
+        {
+          "text": "$24703 Unpaid Collections",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1244_credit_summary_2025-09-01_095511.pdf.tmp_unvalidated.json",
+      "filename": "user_1244_credit_summary_2025-09-01_095511.pdf",
+      "credit_score": 736,
+      "age": 23,
+      "address": [
+        "10028 Farralone Ave, Chatsworth, CA 91311"
+      ],
+      "factor": "Too Few Open Rev Accounts",
+      "color": "#dc3545",
+      "canonical_key": "too_few_open_rev_accounts--ec1b6ece80",
+      "page": 0,
+      "bbox": [
+        382,
+        301,
+        526,
+        316
+      ],
+      "spans": [
+        {
+          "text": "Too Few Open Rev Accounts",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1244_credit_summary_2025-09-01_095511.pdf.tmp_unvalidated.json",
+      "filename": "user_1244_credit_summary_2025-09-01_095511.pdf",
+      "credit_score": 736,
+      "age": 23,
+      "address": [
+        "10028 Farralone Ave, Chatsworth, CA 91311"
+      ],
+      "factor": "Avg Age Open",
+      "color": "#dc3545",
+      "canonical_key": "avg_age_open--8f2357d36a",
+      "page": 0,
+      "bbox": [
+        382,
+        318,
+        454,
+        333
+      ],
+      "spans": [
+        {
+          "text": "Avg Age Open",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1244_credit_summary_2025-09-01_095511.pdf.tmp_unvalidated.json",
+      "filename": "user_1244_credit_summary_2025-09-01_095511.pdf",
+      "credit_score": 736,
+      "age": 23,
+      "address": [
+        "10028 Farralone Ave, Chatsworth, CA 91311"
+      ],
+      "factor": "No Closed Rev Depth",
+      "color": "#dc3545",
+      "canonical_key": "no_closed_rev_depth--fd24789bc0",
+      "page": 0,
+      "bbox": [
+        382,
+        335,
+        489,
+        350
+      ],
+      "spans": [
+        {
+          "text": "No Closed Rev Depth",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1244_credit_summary_2025-09-01_095511.pdf.tmp_unvalidated.json",
+      "filename": "user_1244_credit_summary_2025-09-01_095511.pdf",
+      "credit_score": 736,
+      "age": 23,
+      "address": [
+        "10028 Farralone Ave, Chatsworth, CA 91311"
+      ],
+      "factor": "2 Inqs last 2-4 Mo",
+      "color": "#dc3545",
+      "canonical_key": "2_inqs_last_2_4_mo--5c41730385",
+      "page": 0,
+      "bbox": [
+        382,
+        352,
+        470,
+        368
+      ],
+      "spans": [
+        {
+          "text": "2 Inqs last 2-4 Mo",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1244_credit_summary_2025-09-01_095511.pdf.tmp_unvalidated.json",
+      "filename": "user_1244_credit_summary_2025-09-01_095511.pdf",
+      "credit_score": 736,
+      "age": 23,
+      "address": [
+        "10028 Farralone Ave, Chatsworth, CA 91311"
+      ],
+      "factor": "2 Total Inq 2-4 Mo",
+      "color": "#dc3545",
+      "canonical_key": "2_total_inq_2_4_mo--c3db1df669",
+      "page": 0,
+      "bbox": [
+        382,
+        369,
+        471,
+        385
+      ],
+      "spans": [
+        {
+          "text": "2 Total Inq 2-4 Mo",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1244_credit_summary_2025-09-01_095511.pdf.tmp_unvalidated.json",
+      "filename": "user_1244_credit_summary_2025-09-01_095511.pdf",
+      "credit_score": 736,
+      "age": 23,
+      "address": [
+        "10028 Farralone Ave, Chatsworth, CA 91311"
+      ],
+      "factor": "Accounts Too New",
+      "color": "#dc3545",
+      "canonical_key": "accounts_too_new--7cd91ff6ba",
+      "page": 0,
+      "bbox": [
+        382,
+        386,
+        474,
+        402
+      ],
+      "spans": [
+        {
+          "text": "Accounts Too New",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1244_credit_summary_2025-09-01_095511.pdf.tmp_unvalidated.json",
+      "filename": "user_1244_credit_summary_2025-09-01_095511.pdf",
+      "credit_score": 736,
+      "age": 23,
+      "address": [
+        "10028 Farralone Ave, Chatsworth, CA 91311"
+      ],
+      "factor": "No Open Mortgage",
+      "color": "#212529",
+      "canonical_key": "no_open_mortgage--ebe5b24987",
+      "page": 0,
+      "bbox": [
+        382,
+        403,
+        476,
+        419
+      ],
+      "spans": [
+        {
+          "text": "No Open Mortgage",
+          "rgb": [
+            33,
+            37,
+            41
+          ],
+          "hex": "#212529"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1244_credit_summary_2025-09-01_095511.pdf.tmp_unvalidated.json",
+      "filename": "user_1244_credit_summary_2025-09-01_095511.pdf",
+      "credit_score": 736,
+      "age": 23,
+      "address": [
+        "10028 Farralone Ave, Chatsworth, CA 91311"
+      ],
+      "factor": "No Rev Acct Open 10K 2yr",
+      "color": "#212529",
+      "canonical_key": "no_rev_acct_open_10k_2yr--52bc04a72c",
+      "page": 0,
+      "bbox": [
+        382,
+        420,
+        514,
+        436
+      ],
+      "spans": [
+        {
+          "text": "No Rev Acct Open 10K 2yr",
+          "rgb": [
+            33,
+            37,
+            41
+          ],
+          "hex": "#212529"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    }
+  ]
+}

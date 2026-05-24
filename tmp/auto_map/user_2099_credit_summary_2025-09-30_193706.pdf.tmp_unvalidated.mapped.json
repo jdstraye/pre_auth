@@ -1,0 +1,379 @@
+{
+  "source_gt": "data/pdf_analysis/user_2099_credit_summary_2025-09-30_193706.pdf.tmp_unvalidated.json",
+  "mapped": [
+    {
+      "input_file": "data/pdf_analysis/user_2099_credit_summary_2025-09-30_193706.pdf.tmp_unvalidated.json",
+      "filename": "user_2099_credit_summary_2025-09-30_193706.pdf",
+      "credit_score": 644,
+      "age": 37,
+      "address": [
+        "7484 Toccoa Cir, Union City, GA 30291"
+      ],
+      "factor": "Current Lates (TRUIST MORTGAGE)",
+      "color": "#428f4e",
+      "canonical_key": "current_lates_truist_mortgage--f0304b914f",
+      "page": 0,
+      "bbox": [
+        382,
+        165,
+        566,
+        180
+      ],
+      "spans": [
+        {
+          "text": "Current Lates (TRUIST MORTGAGE)",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_2099_credit_summary_2025-09-30_193706.pdf.tmp_unvalidated.json",
+      "filename": "user_2099_credit_summary_2025-09-30_193706.pdf",
+      "credit_score": 644,
+      "age": 37,
+      "address": [
+        "7484 Toccoa Cir, Union City, GA 30291"
+      ],
+      "factor": "1 RE Late in 0-3 mo",
+      "color": "#dc3545",
+      "canonical_key": "1_re_late_in_0_3_mo--29ba2e2183",
+      "page": 0,
+      "bbox": [
+        382,
+        182,
+        480,
+        197
+      ],
+      "spans": [
+        {
+          "text": "1 RE Late in 0-3 mo",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_2099_credit_summary_2025-09-30_193706.pdf.tmp_unvalidated.json",
+      "filename": "user_2099_credit_summary_2025-09-30_193706.pdf",
+      "credit_score": 644,
+      "age": 37,
+      "address": [
+        "7484 Toccoa Cir, Union City, GA 30291"
+      ],
+      "factor": "1 Rev Late in 12-24 mo",
+      "color": "#dc3545",
+      "canonical_key": "1_rev_late_in_12_24_mo--ea4ad1f17b",
+      "page": 0,
+      "bbox": [
+        382,
+        199,
+        497,
+        214
+      ],
+      "spans": [
+        {
+          "text": "1 Rev Late in 12-24 mo",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_2099_credit_summary_2025-09-30_193706.pdf.tmp_unvalidated.json",
+      "filename": "user_2099_credit_summary_2025-09-30_193706.pdf",
+      "credit_score": 644,
+      "age": 37,
+      "address": [
+        "7484 Toccoa Cir, Union City, GA 30291"
+      ],
+      "factor": "Less than 5 yrs",
+      "color": "#dc3545",
+      "canonical_key": "less_than_5_yrs--49d01eded4",
+      "page": 0,
+      "bbox": [
+        382,
+        216,
+        457,
+        231
+      ],
+      "spans": [
+        {
+          "text": "Less than 5 yrs",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_2099_credit_summary_2025-09-30_193706.pdf.tmp_unvalidated.json",
+      "filename": "user_2099_credit_summary_2025-09-30_193706.pdf",
+      "credit_score": 644,
+      "age": 37,
+      "address": [
+        "7484 Toccoa Cir, Union City, GA 30291"
+      ],
+      "factor": "15k+ lines",
+      "color": "#428f4e",
+      "canonical_key": "15k_lines--d3bac27112",
+      "page": 0,
+      "bbox": [
+        382,
+        233,
+        432,
+        248
+      ],
+      "spans": [
+        {
+          "text": "15k+ lines",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_2099_credit_summary_2025-09-30_193706.pdf.tmp_unvalidated.json",
+      "filename": "user_2099_credit_summary_2025-09-30_193706.pdf",
+      "credit_score": 644,
+      "age": 37,
+      "address": [
+        "7484 Toccoa Cir, Union City, GA 30291"
+      ],
+      "factor": "Ok Open Rev Depth",
+      "color": "#428f4e",
+      "canonical_key": "ok_open_rev_depth--edf7078316",
+      "page": 0,
+      "bbox": [
+        382,
+        250,
+        481,
+        265
+      ],
+      "spans": [
+        {
+          "text": "Ok Open Rev Depth",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_2099_credit_summary_2025-09-30_193706.pdf.tmp_unvalidated.json",
+      "filename": "user_2099_credit_summary_2025-09-30_193706.pdf",
+      "credit_score": 644,
+      "age": 37,
+      "address": [
+        "7484 Toccoa Cir, Union City, GA 30291"
+      ],
+      "factor": "3+ Closed Rev Accnts",
+      "color": "#428f4e",
+      "canonical_key": "3_closed_rev_accnts--b607705a41",
+      "page": 0,
+      "bbox": [
+        382,
+        267,
+        491,
+        282
+      ],
+      "spans": [
+        {
+          "text": "3+ Closed Rev Accnts",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_2099_credit_summary_2025-09-30_193706.pdf.tmp_unvalidated.json",
+      "filename": "user_2099_credit_summary_2025-09-30_193706.pdf",
+      "credit_score": 644,
+      "age": 37,
+      "address": [
+        "7484 Toccoa Cir, Union City, GA 30291"
+      ],
+      "factor": "Good Closed Rev Depth",
+      "color": "#428f4e",
+      "canonical_key": "good_closed_rev_depth--1f7cbe1452",
+      "page": 0,
+      "bbox": [
+        382,
+        284,
+        501,
+        299
+      ],
+      "spans": [
+        {
+          "text": "Good Closed Rev Depth",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_2099_credit_summary_2025-09-30_193706.pdf.tmp_unvalidated.json",
+      "filename": "user_2099_credit_summary_2025-09-30_193706.pdf",
+      "credit_score": 644,
+      "age": 37,
+      "address": [
+        "7484 Toccoa Cir, Union City, GA 30291"
+      ],
+      "factor": "Seasoned Closed Accounts",
+      "color": "#428f4e",
+      "canonical_key": "seasoned_closed_accounts--de9556a1be",
+      "page": 0,
+      "bbox": [
+        382,
+        301,
+        517,
+        316
+      ],
+      "spans": [
+        {
+          "text": "Seasoned Closed Accounts",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_2099_credit_summary_2025-09-30_193706.pdf.tmp_unvalidated.json",
+      "filename": "user_2099_credit_summary_2025-09-30_193706.pdf",
+      "credit_score": 644,
+      "age": 37,
+      "address": [
+        "7484 Toccoa Cir, Union City, GA 30291"
+      ],
+      "factor": "Military Affiliated",
+      "color": "#428f4e",
+      "canonical_key": "military_affiliated--06a26b528c",
+      "page": 0,
+      "bbox": [
+        382,
+        318,
+        462,
+        333
+      ],
+      "spans": [
+        {
+          "text": "Military Affiliated",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_2099_credit_summary_2025-09-30_193706.pdf.tmp_unvalidated.json",
+      "filename": "user_2099_credit_summary_2025-09-30_193706.pdf",
+      "credit_score": 644,
+      "age": 37,
+      "address": [
+        "7484 Toccoa Cir, Union City, GA 30291"
+      ],
+      "factor": "7+ Closed RE Accounts",
+      "color": "#428f4e",
+      "canonical_key": "7_closed_re_accounts--54db9a6579",
+      "page": 0,
+      "bbox": [
+        382,
+        335,
+        499,
+        350
+      ],
+      "spans": [
+        {
+          "text": "7+ Closed RE Accounts",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    }
+  ]
+}

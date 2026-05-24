@@ -1,0 +1,753 @@
+{
+  "source_gt": "data/pdf_analysis/user_1873_credit_summary_2025-09-17_182705.pdf.tmp_unvalidated.json",
+  "mapped": [
+    {
+      "input_file": "data/pdf_analysis/user_1873_credit_summary_2025-09-17_182705.pdf.tmp_unvalidated.json",
+      "filename": "user_1873_credit_summary_2025-09-17_182705.pdf",
+      "credit_score": 524,
+      "age": 41,
+      "address": [
+        "7200 Plantation Forest Dr, Spotsylvania, VA 22553"
+      ],
+      "factor": "2 Unpaid Collection(s)",
+      "color": "#428f4e",
+      "canonical_key": "2_unpaid_collection_s--97f83e4c17",
+      "page": 0,
+      "bbox": [
+        382,
+        165,
+        490,
+        180
+      ],
+      "spans": [
+        {
+          "text": "2 Unpaid Collection(s)",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1873_credit_summary_2025-09-17_182705.pdf.tmp_unvalidated.json",
+      "filename": "user_1873_credit_summary_2025-09-17_182705.pdf",
+      "credit_score": 524,
+      "age": 41,
+      "address": [
+        "7200 Plantation Forest Dr, Spotsylvania, VA 22553"
+      ],
+      "factor": "$44528 Unpaid Collection(s)",
+      "color": "#428f4e",
+      "canonical_key": "44528_unpaid_collection_s--c7f00abe95",
+      "page": 0,
+      "bbox": [
+        382,
+        182,
+        521,
+        197
+      ],
+      "spans": [
+        {
+          "text": "$44528 Unpaid Collection(s)",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1873_credit_summary_2025-09-17_182705.pdf.tmp_unvalidated.json",
+      "filename": "user_1873_credit_summary_2025-09-17_182705.pdf",
+      "credit_score": 524,
+      "age": 41,
+      "address": [
+        "7200 Plantation Forest Dr, Spotsylvania, VA 22553"
+      ],
+      "factor": "2 Over Limit Accnt",
+      "color": "#428f4e",
+      "canonical_key": "2_over_limit_accnt--2a103e3f1f",
+      "page": 0,
+      "bbox": [
+        382,
+        199,
+        472,
+        214
+      ],
+      "spans": [
+        {
+          "text": "2 Over Limit Accnt",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1873_credit_summary_2025-09-17_182705.pdf.tmp_unvalidated.json",
+      "filename": "user_1873_credit_summary_2025-09-17_182705.pdf",
+      "credit_score": 524,
+      "age": 41,
+      "address": [
+        "7200 Plantation Forest Dr, Spotsylvania, VA 22553"
+      ],
+      "factor": "Total Rev Usage > 90%",
+      "color": "#428f4e",
+      "canonical_key": "total_rev_usage_90--217ef38a5f",
+      "page": 0,
+      "bbox": [
+        382,
+        216,
+        499,
+        231
+      ],
+      "spans": [
+        {
+          "text": "Total Rev Usage > 90%",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1873_credit_summary_2025-09-17_182705.pdf.tmp_unvalidated.json",
+      "filename": "user_1873_credit_summary_2025-09-17_182705.pdf",
+      "credit_score": 524,
+      "age": 41,
+      "address": [
+        "7200 Plantation Forest Dr, Spotsylvania, VA 22553"
+      ],
+      "factor": "Past Due Not Late",
+      "color": "#428f4e",
+      "canonical_key": "past_due_not_late--30baf3a877",
+      "page": 0,
+      "bbox": [
+        382,
+        233,
+        472,
+        248
+      ],
+      "spans": [
+        {
+          "text": "Past Due Not Late",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1873_credit_summary_2025-09-17_182705.pdf.tmp_unvalidated.json",
+      "filename": "user_1873_credit_summary_2025-09-17_182705.pdf",
+      "credit_score": 524,
+      "age": 41,
+      "address": [
+        "7200 Plantation Forest Dr, Spotsylvania, VA 22553"
+      ],
+      "factor": "Pay $829 so Accts < 40%",
+      "color": "#dc3545",
+      "canonical_key": "pay_829_so_accts_40--1c1816531f",
+      "page": 0,
+      "bbox": [
+        382,
+        250,
+        508,
+        265
+      ],
+      "spans": [
+        {
+          "text": "Pay $829 so Accts < 40%",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1873_credit_summary_2025-09-17_182705.pdf.tmp_unvalidated.json",
+      "filename": "user_1873_credit_summary_2025-09-17_182705.pdf",
+      "credit_score": 524,
+      "age": 41,
+      "address": [
+        "7200 Plantation Forest Dr, Spotsylvania, VA 22553"
+      ],
+      "factor": "1 Rev Late in 0-3 mo",
+      "color": "#dc3545",
+      "canonical_key": "1_rev_late_in_0_3_mo--703fa42499",
+      "page": 0,
+      "bbox": [
+        382,
+        267,
+        484,
+        282
+      ],
+      "spans": [
+        {
+          "text": "1 Rev Late in 0-3 mo",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1873_credit_summary_2025-09-17_182705.pdf.tmp_unvalidated.json",
+      "filename": "user_1873_credit_summary_2025-09-17_182705.pdf",
+      "credit_score": 524,
+      "age": 41,
+      "address": [
+        "7200 Plantation Forest Dr, Spotsylvania, VA 22553"
+      ],
+      "factor": "1 Chrgd Off Rev Acct",
+      "color": "#dc3545",
+      "canonical_key": "1_chrgd_off_rev_acct--b46e49323f",
+      "page": 0,
+      "bbox": [
+        382,
+        284,
+        486,
+        299
+      ],
+      "spans": [
+        {
+          "text": "1 Chrgd Off Rev Acct",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1873_credit_summary_2025-09-17_182705.pdf.tmp_unvalidated.json",
+      "filename": "user_1873_credit_summary_2025-09-17_182705.pdf",
+      "credit_score": 524,
+      "age": 41,
+      "address": [
+        "7200 Plantation Forest Dr, Spotsylvania, VA 22553"
+      ],
+      "factor": "No Open 1k+ Lines",
+      "color": "#dc3545",
+      "canonical_key": "no_open_1k_lines--2ec57c8e70",
+      "page": 0,
+      "bbox": [
+        382,
+        301,
+        477,
+        316
+      ],
+      "spans": [
+        {
+          "text": "No Open 1k+ Lines",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1873_credit_summary_2025-09-17_182705.pdf.tmp_unvalidated.json",
+      "filename": "user_1873_credit_summary_2025-09-17_182705.pdf",
+      "credit_score": 524,
+      "age": 41,
+      "address": [
+        "7200 Plantation Forest Dr, Spotsylvania, VA 22553"
+      ],
+      "factor": "No Open Rev Credit Lines",
+      "color": "#dc3545",
+      "canonical_key": "no_open_rev_credit_lines--2b0765cfbd",
+      "page": 0,
+      "bbox": [
+        382,
+        318,
+        511,
+        333
+      ],
+      "spans": [
+        {
+          "text": "No Open Rev Credit Lines",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1873_credit_summary_2025-09-17_182705.pdf.tmp_unvalidated.json",
+      "filename": "user_1873_credit_summary_2025-09-17_182705.pdf",
+      "credit_score": 524,
+      "age": 41,
+      "address": [
+        "7200 Plantation Forest Dr, Spotsylvania, VA 22553"
+      ],
+      "factor": "1 Charged Off Accts",
+      "color": "#dc3545",
+      "canonical_key": "1_charged_off_accts--2f71a7aa8a",
+      "page": 0,
+      "bbox": [
+        382,
+        335,
+        481,
+        350
+      ],
+      "spans": [
+        {
+          "text": "1 Charged Off Accts",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1873_credit_summary_2025-09-17_182705.pdf.tmp_unvalidated.json",
+      "filename": "user_1873_credit_summary_2025-09-17_182705.pdf",
+      "credit_score": 524,
+      "age": 41,
+      "address": [
+        "7200 Plantation Forest Dr, Spotsylvania, VA 22553"
+      ],
+      "factor": "1 Charged Off Acct",
+      "color": "#dc3545",
+      "canonical_key": "1_charged_off_acct--ce0f6d7de1",
+      "page": 0,
+      "bbox": [
+        382,
+        352,
+        476,
+        368
+      ],
+      "spans": [
+        {
+          "text": "1 Charged Off Acct",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1873_credit_summary_2025-09-17_182705.pdf.tmp_unvalidated.json",
+      "filename": "user_1873_credit_summary_2025-09-17_182705.pdf",
+      "credit_score": 524,
+      "age": 41,
+      "address": [
+        "7200 Plantation Forest Dr, Spotsylvania, VA 22553"
+      ],
+      "factor": "No Closed Rev Depth",
+      "color": "#dc3545",
+      "canonical_key": "no_closed_rev_depth--fd24789bc0",
+      "page": 0,
+      "bbox": [
+        382,
+        369,
+        489,
+        385
+      ],
+      "spans": [
+        {
+          "text": "No Closed Rev Depth",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1873_credit_summary_2025-09-17_182705.pdf.tmp_unvalidated.json",
+      "filename": "user_1873_credit_summary_2025-09-17_182705.pdf",
+      "credit_score": 524,
+      "age": 41,
+      "address": [
+        "7200 Plantation Forest Dr, Spotsylvania, VA 22553"
+      ],
+      "factor": "$1051 Unpaid Collections",
+      "color": "#dc3545",
+      "canonical_key": "1051_unpaid_collections--df58ff60d3",
+      "page": 0,
+      "bbox": [
+        382,
+        386,
+        508,
+        402
+      ],
+      "spans": [
+        {
+          "text": "$1051 Unpaid Collections",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1873_credit_summary_2025-09-17_182705.pdf.tmp_unvalidated.json",
+      "filename": "user_1873_credit_summary_2025-09-17_182705.pdf",
+      "credit_score": 524,
+      "age": 41,
+      "address": [
+        "7200 Plantation Forest Dr, Spotsylvania, VA 22553"
+      ],
+      "factor": "Avg Age Open",
+      "color": "#dc3545",
+      "canonical_key": "avg_age_open--8f2357d36a",
+      "page": 0,
+      "bbox": [
+        382,
+        403,
+        454,
+        419
+      ],
+      "spans": [
+        {
+          "text": "Avg Age Open",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1873_credit_summary_2025-09-17_182705.pdf.tmp_unvalidated.json",
+      "filename": "user_1873_credit_summary_2025-09-17_182705.pdf",
+      "credit_score": 524,
+      "age": 41,
+      "address": [
+        "7200 Plantation Forest Dr, Spotsylvania, VA 22553"
+      ],
+      "factor": "1 Inq Last 4 Mo",
+      "color": "#dc3545",
+      "canonical_key": "1_inq_last_4_mo--d59a8bb4c9",
+      "page": 0,
+      "bbox": [
+        382,
+        420,
+        458,
+        436
+      ],
+      "spans": [
+        {
+          "text": "1 Inq Last 4 Mo",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1873_credit_summary_2025-09-17_182705.pdf.tmp_unvalidated.json",
+      "filename": "user_1873_credit_summary_2025-09-17_182705.pdf",
+      "credit_score": 524,
+      "age": 41,
+      "address": [
+        "7200 Plantation Forest Dr, Spotsylvania, VA 22553"
+      ],
+      "factor": "41 RE Lates in 4+ yrs",
+      "color": "#dc3545",
+      "canonical_key": "41_re_lates_in_4_yrs--b4093ab136",
+      "page": 0,
+      "bbox": [
+        382,
+        437,
+        488,
+        453
+      ],
+      "spans": [
+        {
+          "text": "41 RE Lates in 4+ yrs",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1873_credit_summary_2025-09-17_182705.pdf.tmp_unvalidated.json",
+      "filename": "user_1873_credit_summary_2025-09-17_182705.pdf",
+      "credit_score": 524,
+      "age": 41,
+      "address": [
+        "7200 Plantation Forest Dr, Spotsylvania, VA 22553"
+      ],
+      "factor": "No Open Mortgage",
+      "color": "#212529",
+      "canonical_key": "no_open_mortgage--ebe5b24987",
+      "page": 0,
+      "bbox": [
+        382,
+        454,
+        476,
+        470
+      ],
+      "spans": [
+        {
+          "text": "No Open Mortgage",
+          "rgb": [
+            33,
+            37,
+            41
+          ],
+          "hex": "#212529"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1873_credit_summary_2025-09-17_182705.pdf.tmp_unvalidated.json",
+      "filename": "user_1873_credit_summary_2025-09-17_182705.pdf",
+      "credit_score": 524,
+      "age": 41,
+      "address": [
+        "7200 Plantation Forest Dr, Spotsylvania, VA 22553"
+      ],
+      "factor": "No Rev Acct Open 10K 2yr",
+      "color": "#212529",
+      "canonical_key": "no_rev_acct_open_10k_2yr--52bc04a72c",
+      "page": 0,
+      "bbox": [
+        382,
+        471,
+        514,
+        487
+      ],
+      "spans": [
+        {
+          "text": "No Rev Acct Open 10K 2yr",
+          "rgb": [
+            33,
+            37,
+            41
+          ],
+          "hex": "#212529"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1873_credit_summary_2025-09-17_182705.pdf.tmp_unvalidated.json",
+      "filename": "user_1873_credit_summary_2025-09-17_182705.pdf",
+      "credit_score": 524,
+      "age": 41,
+      "address": [
+        "7200 Plantation Forest Dr, Spotsylvania, VA 22553"
+      ],
+      "factor": "1 Inqs Fall Off In 30 Days",
+      "color": "#212529",
+      "canonical_key": "1_inqs_fall_off_in_30_days--5b15f481a2",
+      "page": 0,
+      "bbox": [
+        382,
+        488,
+        506,
+        504
+      ],
+      "spans": [
+        {
+          "text": "1 Inqs Fall Off In 30 Days",
+          "rgb": [
+            33,
+            37,
+            41
+          ],
+          "hex": "#212529"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1873_credit_summary_2025-09-17_182705.pdf.tmp_unvalidated.json",
+      "filename": "user_1873_credit_summary_2025-09-17_182705.pdf",
+      "credit_score": 524,
+      "age": 41,
+      "address": [
+        "7200 Plantation Forest Dr, Spotsylvania, VA 22553"
+      ],
+      "factor": "1 Total Inq 0-2 Mo",
+      "color": "#212529",
+      "canonical_key": "1_total_inq_0_2_mo--207824d926",
+      "page": 0,
+      "bbox": [
+        382,
+        505,
+        471,
+        521
+      ],
+      "spans": [
+        {
+          "text": "1 Total Inq 0-2 Mo",
+          "rgb": [
+            33,
+            37,
+            41
+          ],
+          "hex": "#212529"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1873_credit_summary_2025-09-17_182705.pdf.tmp_unvalidated.json",
+      "filename": "user_1873_credit_summary_2025-09-17_182705.pdf",
+      "credit_score": 524,
+      "age": 41,
+      "address": [
+        "7200 Plantation Forest Dr, Spotsylvania, VA 22553"
+      ],
+      "factor": "1 Total Inqs 5-6 mo",
+      "color": "#212529",
+      "canonical_key": "1_total_inqs_5_6_mo--30b89942cc",
+      "page": 0,
+      "bbox": [
+        382,
+        522,
+        477,
+        538
+      ],
+      "spans": [
+        {
+          "text": "1 Total Inqs 5-6 mo",
+          "rgb": [
+            33,
+            37,
+            41
+          ],
+          "hex": "#212529"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    }
+  ]
+}

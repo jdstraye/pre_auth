@@ -1,0 +1,460 @@
+{
+  "source_gt": "data/pdf_analysis/user_1238_credit_summary_2025-09-01_092325.pdf.tmp_unvalidated.json",
+  "mapped": [
+    {
+      "input_file": "data/pdf_analysis/user_1238_credit_summary_2025-09-01_092325.pdf.tmp_unvalidated.json",
+      "filename": "user_1238_credit_summary_2025-09-01_092325.pdf",
+      "credit_score": 652,
+      "age": 47,
+      "address": [
+        "286 Durling Dr, Wadsworth, OH 44281",
+        "9997 Rittman Rd, Wadsworth, OH 44281"
+      ],
+      "factor": "1 Unpaid Collection",
+      "color": "#428f4e",
+      "canonical_key": "1_unpaid_collection--dd8a490603",
+      "page": 0,
+      "bbox": [
+        382,
+        165,
+        478,
+        180
+      ],
+      "spans": [
+        {
+          "text": "1 Unpaid Collection",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1238_credit_summary_2025-09-01_092325.pdf.tmp_unvalidated.json",
+      "filename": "user_1238_credit_summary_2025-09-01_092325.pdf",
+      "credit_score": 652,
+      "age": 47,
+      "address": [
+        "286 Durling Dr, Wadsworth, OH 44281",
+        "9997 Rittman Rd, Wadsworth, OH 44281"
+      ],
+      "factor": "C-7/11 BK in Last 7 yrs",
+      "color": "#428f4e",
+      "canonical_key": "c_7_11_bk_in_last_7_yrs--c918a19bf9",
+      "page": 0,
+      "bbox": [
+        382,
+        182,
+        495,
+        197
+      ],
+      "spans": [
+        {
+          "text": "C-7/11 BK in Last 7 yrs",
+          "rgb": [
+            66,
+            143,
+            78
+          ],
+          "hex": "#428f4e"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1238_credit_summary_2025-09-01_092325.pdf.tmp_unvalidated.json",
+      "filename": "user_1238_credit_summary_2025-09-01_092325.pdf",
+      "credit_score": 652,
+      "age": 47,
+      "address": [
+        "286 Durling Dr, Wadsworth, OH 44281",
+        "9997 Rittman Rd, Wadsworth, OH 44281"
+      ],
+      "factor": "No Open 1k+ Lines",
+      "color": "#dc3545",
+      "canonical_key": "no_open_1k_lines--2ec57c8e70",
+      "page": 0,
+      "bbox": [
+        382,
+        199,
+        477,
+        214
+      ],
+      "spans": [
+        {
+          "text": "No Open 1k+ Lines",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1238_credit_summary_2025-09-01_092325.pdf.tmp_unvalidated.json",
+      "filename": "user_1238_credit_summary_2025-09-01_092325.pdf",
+      "credit_score": 652,
+      "age": 47,
+      "address": [
+        "286 Durling Dr, Wadsworth, OH 44281",
+        "9997 Rittman Rd, Wadsworth, OH 44281"
+      ],
+      "factor": "No Open Rev Credit Lines",
+      "color": "#dc3545",
+      "canonical_key": "no_open_rev_credit_lines--2b0765cfbd",
+      "page": 0,
+      "bbox": [
+        382,
+        216,
+        511,
+        231
+      ],
+      "spans": [
+        {
+          "text": "No Open Rev Credit Lines",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1238_credit_summary_2025-09-01_092325.pdf.tmp_unvalidated.json",
+      "filename": "user_1238_credit_summary_2025-09-01_092325.pdf",
+      "credit_score": 652,
+      "age": 47,
+      "address": [
+        "286 Durling Dr, Wadsworth, OH 44281",
+        "9997 Rittman Rd, Wadsworth, OH 44281"
+      ],
+      "factor": "No Revolving Accounts",
+      "color": "#dc3545",
+      "canonical_key": "no_revolving_accounts--045de45d14",
+      "page": 0,
+      "bbox": [
+        382,
+        233,
+        496,
+        248
+      ],
+      "spans": [
+        {
+          "text": "No Revolving Accounts",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1238_credit_summary_2025-09-01_092325.pdf.tmp_unvalidated.json",
+      "filename": "user_1238_credit_summary_2025-09-01_092325.pdf",
+      "credit_score": 652,
+      "age": 47,
+      "address": [
+        "286 Durling Dr, Wadsworth, OH 44281",
+        "9997 Rittman Rd, Wadsworth, OH 44281"
+      ],
+      "factor": "BK w/ Neg Credit",
+      "color": "#dc3545",
+      "canonical_key": "bk_w_neg_credit--21be8b3580",
+      "page": 0,
+      "bbox": [
+        382,
+        250,
+        467,
+        265
+      ],
+      "spans": [
+        {
+          "text": "BK w/ Neg Credit",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1238_credit_summary_2025-09-01_092325.pdf.tmp_unvalidated.json",
+      "filename": "user_1238_credit_summary_2025-09-01_092325.pdf",
+      "credit_score": 652,
+      "age": 47,
+      "address": [
+        "286 Durling Dr, Wadsworth, OH 44281",
+        "9997 Rittman Rd, Wadsworth, OH 44281"
+      ],
+      "factor": "Wait for 6yr C-13 BK to be 7 yrs",
+      "color": "#dc3545",
+      "canonical_key": "wait_for_6yr_c_13_bk_to_be_7_yrs--4fee4c8b24",
+      "page": 0,
+      "bbox": [
+        382,
+        267,
+        537,
+        282
+      ],
+      "spans": [
+        {
+          "text": "Wait for 6yr C-13 BK to be 7 yrs",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1238_credit_summary_2025-09-01_092325.pdf.tmp_unvalidated.json",
+      "filename": "user_1238_credit_summary_2025-09-01_092325.pdf",
+      "credit_score": 652,
+      "age": 47,
+      "address": [
+        "286 Durling Dr, Wadsworth, OH 44281",
+        "9997 Rittman Rd, Wadsworth, OH 44281"
+      ],
+      "factor": "Avg Age Open",
+      "color": "#dc3545",
+      "canonical_key": "avg_age_open--8f2357d36a",
+      "page": 0,
+      "bbox": [
+        382,
+        284,
+        454,
+        299
+      ],
+      "spans": [
+        {
+          "text": "Avg Age Open",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1238_credit_summary_2025-09-01_092325.pdf.tmp_unvalidated.json",
+      "filename": "user_1238_credit_summary_2025-09-01_092325.pdf",
+      "credit_score": 652,
+      "age": 47,
+      "address": [
+        "286 Durling Dr, Wadsworth, OH 44281",
+        "9997 Rittman Rd, Wadsworth, OH 44281"
+      ],
+      "factor": "No Closed Rev Depth",
+      "color": "#dc3545",
+      "canonical_key": "no_closed_rev_depth--fd24789bc0",
+      "page": 0,
+      "bbox": [
+        382,
+        301,
+        489,
+        316
+      ],
+      "spans": [
+        {
+          "text": "No Closed Rev Depth",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1238_credit_summary_2025-09-01_092325.pdf.tmp_unvalidated.json",
+      "filename": "user_1238_credit_summary_2025-09-01_092325.pdf",
+      "credit_score": 652,
+      "age": 47,
+      "address": [
+        "286 Durling Dr, Wadsworth, OH 44281",
+        "9997 Rittman Rd, Wadsworth, OH 44281"
+      ],
+      "factor": "1 Chrgd Off Rev Acct",
+      "color": "#dc3545",
+      "canonical_key": "1_chrgd_off_rev_acct--b46e49323f",
+      "page": 0,
+      "bbox": [
+        382,
+        318,
+        486,
+        333
+      ],
+      "spans": [
+        {
+          "text": "1 Chrgd Off Rev Acct",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1238_credit_summary_2025-09-01_092325.pdf.tmp_unvalidated.json",
+      "filename": "user_1238_credit_summary_2025-09-01_092325.pdf",
+      "credit_score": 652,
+      "age": 47,
+      "address": [
+        "286 Durling Dr, Wadsworth, OH 44281",
+        "9997 Rittman Rd, Wadsworth, OH 44281"
+      ],
+      "factor": "$991 Unpaid Collections",
+      "color": "#dc3545",
+      "canonical_key": "991_unpaid_collections--a03566b48e",
+      "page": 0,
+      "bbox": [
+        382,
+        335,
+        501,
+        350
+      ],
+      "spans": [
+        {
+          "text": "$991 Unpaid Collections",
+          "rgb": [
+            220,
+            53,
+            69
+          ],
+          "hex": "#dc3545"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1238_credit_summary_2025-09-01_092325.pdf.tmp_unvalidated.json",
+      "filename": "user_1238_credit_summary_2025-09-01_092325.pdf",
+      "credit_score": 652,
+      "age": 47,
+      "address": [
+        "286 Durling Dr, Wadsworth, OH 44281",
+        "9997 Rittman Rd, Wadsworth, OH 44281"
+      ],
+      "factor": "No Open Mortgage",
+      "color": "#212529",
+      "canonical_key": "no_open_mortgage--ebe5b24987",
+      "page": 0,
+      "bbox": [
+        382,
+        352,
+        476,
+        368
+      ],
+      "spans": [
+        {
+          "text": "No Open Mortgage",
+          "rgb": [
+            33,
+            37,
+            41
+          ],
+          "hex": "#212529"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    },
+    {
+      "input_file": "data/pdf_analysis/user_1238_credit_summary_2025-09-01_092325.pdf.tmp_unvalidated.json",
+      "filename": "user_1238_credit_summary_2025-09-01_092325.pdf",
+      "credit_score": 652,
+      "age": 47,
+      "address": [
+        "286 Durling Dr, Wadsworth, OH 44281",
+        "9997 Rittman Rd, Wadsworth, OH 44281"
+      ],
+      "factor": "No Rev Acct Open 10K 2yr",
+      "color": "#212529",
+      "canonical_key": "no_rev_acct_open_10k_2yr--52bc04a72c",
+      "page": 0,
+      "bbox": [
+        382,
+        369,
+        514,
+        385
+      ],
+      "spans": [
+        {
+          "text": "No Rev Acct Open 10K 2yr",
+          "rgb": [
+            33,
+            37,
+            41
+          ],
+          "hex": "#212529"
+        }
+      ],
+      "match_type": "exact",
+      "match_score": 1.0,
+      "notes": "",
+      "color_match": true
+    }
+  ]
+}

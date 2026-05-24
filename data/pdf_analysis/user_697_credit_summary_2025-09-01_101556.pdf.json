@@ -1,0 +1,86 @@
+{
+  "credit_score": 780,
+  "credit_score_color": "green",
+  "monthly_payments_color": null,
+  "monthly_payments": 2802,
+  "credit_freeze": 0,
+  "fraud_alert": 0,
+  "deceased": 0,
+  "age": 26,
+  "address": [
+    "7034 Brass Bugle Pl, Clover, SC 29710"
+  ],
+  "credit_card_open_totals": {
+    "balance": 18513,
+    "limit": 55100,
+    "Payment": 545
+  },
+  "revolving_open_count": 5,
+  "revolving_open_total": 18513,
+  "real_estate_open_count": 1,
+  "real_estate_open_total": 367851,
+  "line_of_credit_accounts_open_count": 0,
+  "line_of_credit_accounts_open_total": 0,
+  "installment_open_count": 4,
+  "installment_open_total": 100320,
+  "miscellaneous_accounts_open_count": 0,
+  "miscellaneous_accounts_open_total": 0,
+  "public_records": 0,
+  "collections_open": 0,
+  "collections_closed": 0,
+  "inquiries_lt6mo": 0,
+  "late_pays_lt2yr": 0,
+  "late_pays_gt2yr": 0,
+  "credit_factors": [
+    {
+      "factor": "7k+ line for 4+yrs",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Existing Open Mortgage",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Ok Open Rev Depth",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Good Closed Rev Depth",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Seasoned Closed Accounts",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "1+ Closed Rev Accnts",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "6+ Closed RE Accounts",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Paid Off 200k+ RE/RE",
+      "hex": "#428f4e",
+      "color": "green"
+    },
+    {
+      "factor": "Closed Accnts Over 5k",
+      "hex": "#428f4e",
+      "color": "green"
+    }
+  ],
+  "red_credit_factors_count": 0,
+  "green_credit_factors_count": 9,
+  "black_credit_factors_count": 0,
+  "source": "data/pdf_analysis/user_697_credit_summary_2025-09-01_101556.pdf",
+  "filename": "user_697_credit_summary_2025-09-01_101556.pdf"
+}
